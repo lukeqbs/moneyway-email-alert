@@ -1,12 +1,32 @@
 {
-  "aktualizacja_utc": "2026-11-28 21:22",
+  "aktualizacja_utc": "2026-11-28 22:13",
   "liczba_zdarzen": 86,
   "zdarzenia": [
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Nov 28, 21:00 Guatemalan Liga Nacional Suchitepequez — CSD Municipal",
+      "typ": "2 LIVE",
+      "kurs": "1.05",
+      "procent": 96.5,
+      "kwota": 4360.0,
+      "przyrost": 4199.0,
+      "alert": true
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Nov 28, 21:00 Guatemalan Liga Nacional Deportivo San Pedro — Guastatoya",
+      "typ": "1 LIVE",
+      "kurs": "1.03",
+      "procent": 90.6,
+      "kwota": 3154.0,
+      "przyrost": 1714.0,
+      "alert": true
+    },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Nov 29, 07:00 Japanese J League FC Machida — Tokyo-V",
       "typ": "O 2.5",
-      "kurs": "2.2",
+      "kurs": "2.22",
       "procent": 100.0,
       "kwota": 382.0,
       "przyrost": 0.0,
@@ -16,10 +36,10 @@
       "rynek": "1X2 HT (Pre)",
       "mecz": "Nov 28, 23:30 Bolivian Liga de Futbol Profesional Nacional Potosi — Oriente Petrolero",
       "typ": "1 HT",
-      "kurs": "1.22",
+      "kurs": "1.23",
       "procent": 100.0,
-      "kwota": 126.0,
-      "przyrost": 0.0,
+      "kwota": 222.0,
+      "przyrost": 96.0,
       "alert": false
     },
     {
@@ -28,28 +48,8 @@
       "typ": "1",
       "kurs": "1.27",
       "procent": 99.5,
-      "kwota": 337.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Nov 29, 05:00 Japanese J League 3 Kanazawa — FC Gifu",
-      "typ": "2",
-      "kurs": "2.46",
-      "procent": 99.4,
-      "kwota": 253.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Nov 28, 23:00 Argentinian Primera Division Velez Sarsfield — CA Independiente",
-      "typ": "O 1.5",
-      "kurs": "1.47",
-      "procent": 99.3,
-      "kwota": 257.0,
-      "przyrost": 0.0,
+      "kwota": 340.0,
+      "przyrost": 3.0,
       "alert": false
     },
     {
@@ -59,7 +59,7 @@
       "kurs": "1.44",
       "procent": 99.1,
       "kwota": 4312.0,
-      "przyrost": 5.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -116,7 +116,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Nov 29, 01:30 Salvadoran Primera Division CD Fas — CD Platense",
       "typ": "O 2.5",
-      "kurs": "1.7",
+      "kurs": "1.75",
       "procent": 99.0,
       "kwota": 2278.0,
       "przyrost": 0.0,
@@ -126,7 +126,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Nov 29, 01:00 Honduras Liga Nacional CD Choloma — Real Espana",
       "typ": "O 2.5",
-      "kurs": "1.61",
+      "kurs": "1.58",
       "procent": 98.9,
       "kwota": 1457.0,
       "przyrost": 0.0,
@@ -136,7 +136,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Nov 29, 12:00 Indonesian Super League Pusamania Borneo FC — Persik Kediri",
       "typ": "O 2.5",
-      "kurs": "1.69",
+      "kurs": "1.71",
       "procent": 98.9,
       "kwota": 685.0,
       "przyrost": 0.0,
@@ -154,32 +154,12 @@
     },
     {
       "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Nov 29, 16:00 South African Premier Division Sekhukhune United — Siwelele FC",
-      "typ": "O 2.5",
-      "kurs": "2.48",
-      "procent": 98.9,
-      "kwota": 218.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
       "mecz": "Nov 29, 14:50 Saudi 1st Division Al-Saqer FC — Al Orubah",
       "typ": "O 2.5",
-      "kurs": "1.97",
+      "kurs": "2.0",
       "procent": 98.9,
       "kwota": 183.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Nov 29, 21:15 Bolivian Liga de Futbol Profesional Bolivar — Always Ready",
-      "typ": "1",
-      "kurs": "2.04",
-      "procent": 98.8,
-      "kwota": 3921.0,
-      "przyrost": 5.0,
       "alert": false
     },
     {
@@ -196,7 +176,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Nov 29, 05:00 Japanese J League 3 Fukushima Utd — Tottori",
       "typ": "O 2.5",
-      "kurs": "1.58",
+      "kurs": "1.57",
       "procent": 98.8,
       "kwota": 1661.0,
       "przyrost": 0.0,
@@ -206,7 +186,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Nov 29, 05:00 Japanese J League 3 Kanazawa — FC Gifu",
       "typ": "O 2.5",
-      "kurs": "1.89",
+      "kurs": "1.86",
       "procent": 98.7,
       "kwota": 1508.0,
       "przyrost": 0.0,
@@ -217,9 +197,9 @@
       "mecz": "Nov 29, 07:30 South Korean K1 League Incheon Utd — Gangwon",
       "typ": "X",
       "kurs": "3.15",
-      "procent": 98.6,
-      "kwota": 144.0,
-      "przyrost": 0.0,
+      "procent": 98.7,
+      "kwota": 146.0,
+      "przyrost": 2.0,
       "alert": false
     },
     {
@@ -236,20 +216,10 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Nov 29, 15:00 Bahraini Premier Al Hidd — Al Khalidiyah",
       "typ": "O 2.5",
-      "kurs": "1.76",
+      "kurs": "1.78",
       "procent": 98.4,
       "kwota": 1076.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Nov 29, 05:00 South Korean K1 League Ulsan Hyundai Horang-i — Jeonbuk Motors",
-      "typ": "1",
-      "kurs": "2.18",
-      "procent": 98.4,
-      "kwota": 109.0,
-      "przyrost": 2.0,
       "alert": false
     },
     {
@@ -263,16 +233,6 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Nov 29, 19:00 Bolivian Liga de Futbol Profesional Aurora — The Strongest",
-      "typ": "1",
-      "kurs": "2.06",
-      "procent": 98.2,
-      "kwota": 7290.0,
-      "przyrost": 9.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Nov 29, 11:30 Thai League 2 Muang Loei United F.C. — Satun United FC",
       "typ": "O 3.5",
@@ -280,6 +240,16 @@
       "procent": 98.2,
       "kwota": 2384.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Nov 29, 05:00 South Korean K1 League Ulsan Hyundai Horang-i — Jeonbuk Motors",
+      "typ": "1",
+      "kurs": "2.18",
+      "procent": 98.2,
+      "kwota": 115.0,
+      "przyrost": 6.0,
       "alert": false
     },
     {
@@ -326,19 +296,9 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Nov 29, 05:00 Japanese J League Yokohama FM — FC Tokyo",
       "typ": "O 2.5",
-      "kurs": "1.83",
+      "kurs": "1.81",
       "procent": 98.1,
       "kwota": 647.0,
-      "przyrost": 4.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Nov 29, 22:30 Brazilian Serie A Atletico MG — Vasco da Gama",
-      "typ": "O 1.5",
-      "kurs": "1.29",
-      "procent": 98.1,
-      "kwota": 530.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -373,12 +333,22 @@
       "alert": false
     },
     {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Nov 29, 01:30 Salvadoran Primera Division CD Fas — CD Platense",
-      "typ": "O 3.5",
-      "kurs": "2.74",
+      "rynek": "1X2 (Pre)",
+      "mecz": "Nov 29, 19:00 Bolivian Liga de Futbol Profesional Aurora — The Strongest",
+      "typ": "1",
+      "kurs": "2.08",
       "procent": 97.8,
-      "kwota": 2071.0,
+      "kwota": 7297.0,
+      "przyrost": 7.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Nov 29, 01:00 Honduras Liga Nacional CD Marathon — Genesis Huracan",
+      "typ": "O 3.5",
+      "kurs": "2.84",
+      "procent": 97.8,
+      "kwota": 3208.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -396,20 +366,30 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Nov 29, 01:00 Honduras Liga Nacional CD Olimpia — Estrella Roja",
       "typ": "O 3.5",
-      "kurs": "2.38",
+      "kurs": "2.4",
       "procent": 97.8,
       "kwota": 1262.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Nov 28, 23:30 Bolivian Liga de Futbol Profesional Nacional Potosi — Oriente Petrolero",
-      "typ": "1",
-      "kurs": "1.08",
-      "procent": 97.6,
-      "kwota": 5928.0,
-      "przyrost": 16.0,
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Nov 29, 16:00 CAF Confederation Cup Club Sportif Sfaxien — Black Bulls",
+      "typ": "O 1.5",
+      "kurs": "1.31",
+      "procent": 97.8,
+      "kwota": 650.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Nov 29, 01:30 Salvadoran Primera Division CD Fas — CD Platense",
+      "typ": "O 3.5",
+      "kurs": "2.94",
+      "procent": 97.7,
+      "kwota": 2073.0,
+      "przyrost": 2.0,
       "alert": false
     },
     {
@@ -446,7 +426,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Nov 29, 12:00 Indonesian Super League Pusamania Borneo FC — Persik Kediri",
       "typ": "O 3.5",
-      "kurs": "2.8",
+      "kurs": "2.88",
       "procent": 97.6,
       "kwota": 1272.0,
       "przyrost": 0.0,
@@ -466,7 +446,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Nov 29, 05:00 Japanese J League 3 Fukushima Utd — Tottori",
       "typ": "O 3.5",
-      "kurs": "2.44",
+      "kurs": "2.32",
       "procent": 97.5,
       "kwota": 1514.0,
       "przyrost": 0.0,
@@ -486,7 +466,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Nov 29, 05:00 Japanese J League 3 Kagoshima Utd — Kamatamare Sanuki",
       "typ": "O 3.5",
-      "kurs": "3.1",
+      "kurs": "3.05",
       "procent": 97.4,
       "kwota": 976.0,
       "przyrost": 0.0,
@@ -496,9 +476,29 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Nov 29, 05:00 Japanese J League 3 Mio Biwako Shiga — Ehime",
       "typ": "O 2.5",
-      "kurs": "1.71",
+      "kurs": "1.7",
       "procent": 97.4,
       "kwota": 369.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Nov 28, 23:30 Bolivian Liga de Futbol Profesional Nacional Potosi — Oriente Petrolero",
+      "typ": "1",
+      "kurs": "1.08",
+      "procent": 97.2,
+      "kwota": 6274.0,
+      "przyrost": 346.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Nov 29, 01:30 Salvadoran Primera Division CD Fas — CD Platense",
+      "typ": "U 1.5",
+      "kurs": "4.7",
+      "procent": 97.2,
+      "kwota": 978.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -516,7 +516,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Nov 29, 01:00 Honduras Liga Nacional Olancho — CD Motagua",
       "typ": "O 3.5",
-      "kurs": "3.0",
+      "kurs": "3.05",
       "procent": 97.2,
       "kwota": 748.0,
       "przyrost": 0.0,
@@ -540,16 +540,6 @@
       "procent": 97.1,
       "kwota": 710.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Nov 28, 23:00 Brazilian Serie B Fortaleza EC — Criciuma",
-      "typ": "U 2.5",
-      "kurs": "1.41",
-      "procent": 97.1,
-      "kwota": 396.0,
-      "przyrost": 134.0,
       "alert": false
     },
     {
@@ -583,33 +573,43 @@
       "alert": false
     },
     {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Nov 29, 20:00 Argentinian Primera C Canuelas — Estrella del Sur",
+      "typ": "U 1.5",
+      "kurs": "2.26",
+      "procent": 97.0,
+      "kwota": 523.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Nov 29, 21:15 Bolivian Liga de Futbol Profesional Bolivar — Always Ready",
+      "typ": "1",
+      "kurs": "1.88",
+      "procent": 96.7,
+      "kwota": 4567.0,
+      "przyrost": 646.0,
+      "alert": false
+    },
+    {
       "rynek": "1X2 (Pre)",
       "mecz": "Nov 29, 06:00 Japanese J League 2 Iwaki SC — Sapporo",
       "typ": "1",
-      "kurs": "2.16",
-      "procent": 96.6,
-      "kwota": 542.0,
-      "przyrost": 4.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Nov 28, 23:00 Brazilian Serie B Fortaleza EC — Criciuma",
-      "typ": "U 3.5",
-      "kurs": "1.14",
-      "procent": 96.6,
-      "kwota": 321.0,
-      "przyrost": 90.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Nov 29, 16:00 South African Premier Division Sekhukhune United — Siwelele FC",
-      "typ": "U 1.5",
-      "kurs": "2.86",
+      "kurs": "2.1",
       "procent": 96.5,
-      "kwota": 1111.0,
-      "przyrost": 0.0,
+      "kwota": 573.0,
+      "przyrost": 31.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Nov 29, 05:00 Japanese J League 3 Kanazawa — FC Gifu",
+      "typ": "2",
+      "kurs": "2.18",
+      "procent": 96.1,
+      "kwota": 259.0,
+      "przyrost": 6.0,
       "alert": false
     },
     {
@@ -617,48 +617,8 @@
       "mecz": "Nov 29, 21:30 Brazilian Serie A Mirassol — Athletico-PR",
       "typ": "1",
       "kurs": "1.97",
-      "procent": 96.4,
+      "procent": 95.5,
       "kwota": 721.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Nov 28, 23:30 Bolivian Liga de Futbol Profesional Nacional Potosi — Oriente Petrolero",
-      "typ": "O 2.5",
-      "kurs": "1.14",
-      "procent": 96.1,
-      "kwota": 1171.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Nov 29, 15:00 Bahraini Premier Al Najma (BRN) — Al-Muharraq",
-      "typ": "U 1.5",
-      "kurs": "6.0",
-      "procent": 96.1,
-      "kwota": 1023.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Nov 29, 11:00 Vietnamese V-League Hai Phong — Viettel FC",
-      "typ": "U 1.5",
-      "kurs": "3.35",
-      "procent": 96.1,
-      "kwota": 593.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Nov 29, 05:00 Japanese J League 3 Nagano Parceiro — Kitakyushu",
-      "typ": "U 1.5",
-      "kurs": "3.85",
-      "procent": 96.0,
-      "kwota": 525.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -666,10 +626,10 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Nov 29, 19:00 Brazilian Serie A Coritiba — Flamengo",
       "typ": "2",
-      "kurs": "1.77",
+      "kurs": "1.76",
       "procent": 95.4,
-      "kwota": 2712.0,
-      "przyrost": 678.0,
+      "kwota": 2755.0,
+      "przyrost": 43.0,
       "alert": false
     },
     {
@@ -686,10 +646,10 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Nov 28, 23:30 Bolivian Liga de Futbol Profesional Nacional Potosi — Oriente Petrolero",
       "typ": "O 3.5",
-      "kurs": "1.31",
-      "procent": 95.2,
-      "kwota": 1304.0,
-      "przyrost": 19.0,
+      "kurs": "1.3",
+      "procent": 94.7,
+      "kwota": 1544.0,
+      "przyrost": 240.0,
       "alert": false
     },
     {
@@ -703,23 +663,13 @@
       "alert": false
     },
     {
-      "rynek": "1X2 HT (Pre)",
+      "rynek": "O/U 3.5 (Pre)",
       "mecz": "Nov 28, 23:00 Brazilian Serie B Fortaleza EC — Criciuma",
-      "typ": "X HT",
-      "kurs": "1.94",
-      "procent": 90.6,
-      "kwota": 164.0,
-      "przyrost": 35.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Nov 29, 06:00 Japanese J League Kawasaki — G-Osaka",
-      "typ": "1",
-      "kurs": "1.94",
-      "procent": 89.4,
-      "kwota": 741.0,
-      "przyrost": 46.0,
+      "typ": "U 3.5",
+      "kurs": "1.14",
+      "procent": 92.5,
+      "kwota": 352.0,
+      "przyrost": 31.0,
       "alert": false
     },
     {
@@ -733,12 +683,22 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Nov 28, 21:00 Guatemalan Liga Nacional Deportivo San Pedro — Guastatoya",
-      "typ": "1 LIVE",
-      "kurs": "1.11",
-      "procent": 86.9,
-      "kwota": 1440.0,
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Nov 28, 21:30 Colombian Primera B Quindio — Boca Juniors de Cali",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.66",
+      "procent": 83.9,
+      "kwota": 330.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Nov 28, 21:00 Guatemalan Liga Nacional Antigua GFC — Deportivo Mixco",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.14",
+      "procent": 82.0,
+      "kwota": 123.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -746,29 +706,59 @@
       "rynek": "1X2 (LIVE)",
       "mecz": "Nov 28, 21:00 Chilean Primera Division Coquimbo Unido — Deportes Limache",
       "typ": "1 LIVE",
-      "kurs": "1.39",
-      "procent": 83.8,
-      "kwota": 15458.0,
+      "kurs": "2.36",
+      "procent": 77.0,
+      "kwota": 18489.0,
+      "przyrost": 3031.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Nov 28, 23:00 Brazilian Serie B Fortaleza EC — Criciuma",
+      "typ": "X HT",
+      "kurs": "1.92",
+      "procent": 75.1,
+      "kwota": 192.0,
+      "przyrost": 28.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Nov 28, 21:00 Guatemalan Liga Nacional Aurora FC — Coban Imperial",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.36",
+      "procent": 73.3,
+      "kwota": 454.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Nov 28, 21:15 Bolivian Liga de Futbol Profesional Guabira — Universitario de Vinto",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.53",
+      "procent": 73.1,
+      "kwota": 681.0,
+      "przyrost": 534.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Nov 28, 21:30 CONCACAF Women's Matches Mexico (W) — Haiti (W)",
+      "typ": "1 LIVE",
+      "kurs": "1.63",
+      "procent": 71.6,
+      "kwota": 2363.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Nov 28, 21:00 Guatemalan Liga Nacional Comunicaciones — Xelaju",
-      "typ": "2 LIVE",
-      "kurs": "3.55",
-      "procent": 82.5,
-      "kwota": 345.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Nov 28, 21:00 Guatemalan Liga Nacional Suchitepequez — CSD Municipal",
-      "typ": "2 LIVE",
-      "kurs": "1.25",
-      "procent": 69.0,
-      "kwota": 161.0,
+      "mecz": "Nov 28, 21:30 Colombian Primera B Quindio — Boca Juniors de Cali",
+      "typ": "1 LIVE",
+      "kurs": "3.85",
+      "procent": 68.0,
+      "kwota": 1399.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -784,12 +774,22 @@
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Nov 28, 19:30 Swiss Super League Servette — Lausanne",
+      "mecz": "Nov 28, 21:00 Guatemalan Liga Nacional Comunicaciones — Xelaju",
       "typ": "U 2.5 LIVE",
-      "kurs": "2.0",
-      "procent": 64.1,
-      "kwota": 24131.0,
-      "przyrost": 15671.0,
+      "kurs": "1.15",
+      "procent": 65.0,
+      "kwota": 120.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Nov 28, 21:00 Guatemalan Liga Nacional Suchitepequez — CSD Municipal",
+      "typ": "U 2.5 LIVE",
+      "kurs": "3.8",
+      "procent": 64.4,
+      "kwota": 95.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -804,61 +804,61 @@
     },
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Nov 28, 19:30 Swiss Super League Servette — Lausanne",
+      "mecz": "Nov 28, 21:00 Guatemalan Liga Nacional Malacateco — Marquense",
       "typ": "1 LIVE",
-      "kurs": "1.01",
-      "procent": 59.2,
-      "kwota": 56096.0,
-      "przyrost": 10660.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Nov 28, 21:00 Guatemalan Liga Nacional Deportivo San Pedro — Guastatoya",
-      "typ": "U 2.5 LIVE",
-      "kurs": "2.88",
-      "procent": 58.2,
-      "kwota": 111.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Nov 28, 21:15 Bolivian Liga de Futbol Profesional Guabira — Universitario de Vinto",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.49",
-      "procent": 57.7,
-      "kwota": 147.0,
-      "przyrost": 0.0,
+      "kurs": "6.0",
+      "procent": 62.7,
+      "kwota": 240.0,
+      "przyrost": 91.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Nov 28, 21:00 Guatemalan Liga Nacional Malacateco — Marquense",
-      "typ": "1 LIVE",
-      "kurs": "2.22",
-      "procent": 55.7,
-      "kwota": 149.0,
-      "przyrost": 0.0,
+      "mecz": "Nov 28, 21:00 Guatemalan Liga Nacional Aurora FC — Coban Imperial",
+      "typ": "X LIVE",
+      "kurs": "4.0",
+      "procent": 62.1,
+      "kwota": 519.0,
+      "przyrost": 401.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Nov 28, 21:00 Chilean Primera Division Coquimbo Unido — Deportes Limache",
       "typ": "O 2.5 LIVE",
-      "kurs": "1.38",
-      "procent": 52.1,
-      "kwota": 4026.0,
-      "przyrost": 0.0,
+      "kurs": "1.24",
+      "procent": 61.5,
+      "kwota": 7735.0,
+      "przyrost": 3709.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Nov 28, 21:00 Guatemalan Liga Nacional Deportivo San Pedro — Guastatoya",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.25",
+      "procent": 56.4,
+      "kwota": 160.0,
+      "przyrost": 80.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Nov 28, 21:00 Salvadoran Primera Division CD Aguila — Internacional Santa Tecla",
-      "typ": "X LIVE",
-      "kurs": "3.45",
-      "procent": 50.5,
-      "kwota": 247.0,
+      "mecz": "Nov 28, 21:00 Guatemalan Liga Nacional Comunicaciones — Xelaju",
+      "typ": "2 LIVE",
+      "kurs": "3.4",
+      "procent": 56.3,
+      "kwota": 499.0,
+      "przyrost": 154.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Nov 28, 21:30 CONCACAF Women's Matches Mexico (W) — Haiti (W)",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.14",
+      "procent": 52.5,
+      "kwota": 3767.0,
       "przyrost": 0.0,
       "alert": false
     }
