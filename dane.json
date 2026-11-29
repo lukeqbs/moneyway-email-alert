@@ -1,7 +1,27 @@
 {
-  "aktualizacja_utc": "2026-11-29 13:44",
+  "aktualizacja_utc": "2026-11-29 14:30",
   "liczba_zdarzen": 50,
   "zdarzenia": [
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Nov 29, 19:00 Bolivian Liga de Futbol Profesional Aurora — The Strongest",
+      "typ": "1",
+      "kurs": "2.24",
+      "procent": 96.2,
+      "kwota": 9323.0,
+      "przyrost": 1138.0,
+      "alert": true
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Nov 29, 21:15 Bolivian Liga de Futbol Profesional Bolivar — Always Ready",
+      "typ": "1",
+      "kurs": "1.85",
+      "procent": 94.8,
+      "kwota": 7621.0,
+      "przyrost": 1609.0,
+      "alert": true
+    },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Nov 29, 21:00 Chilean Primera Division Univ Catolica (Chile) — Huachipato",
@@ -9,16 +29,6 @@
       "kurs": "1.62",
       "procent": 100.0,
       "kwota": 150.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Nov 29, 23:30 Chilean Primera Division Union La Calera — Univ de Concepcion",
-      "typ": "O 2.5",
-      "kurs": "1.83",
-      "procent": 99.6,
-      "kwota": 506.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -39,16 +49,6 @@
       "kurs": "1.27",
       "procent": 99.1,
       "kwota": 1031.0,
-      "przyrost": 2.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Nov 29, 14:50 Saudi 1st Division Al-Saqer FC — Al Orubah",
-      "typ": "O 2.5",
-      "kurs": "2.02",
-      "procent": 98.9,
-      "kwota": 183.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -63,13 +63,23 @@
       "alert": false
     },
     {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Nov 29, 23:30 Chilean Primera Division Union La Calera — Univ de Concepcion",
+      "typ": "O 2.5",
+      "kurs": "1.84",
+      "procent": 98.7,
+      "kwota": 506.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Nov 29, 23:30 Chilean Primera Division Union La Calera — Univ de Concepcion",
       "typ": "U 3.5",
       "kurs": "1.45",
       "procent": 98.6,
       "kwota": 1013.0,
-      "przyrost": 2.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -79,14 +89,14 @@
       "kurs": "1.96",
       "procent": 98.4,
       "kwota": 604.0,
-      "przyrost": 2.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Nov 29, 16:00 South African Premier Division Sekhukhune United — Siwelele FC",
       "typ": "O 2.5",
-      "kurs": "2.52",
+      "kurs": "2.5",
       "procent": 98.4,
       "kwota": 220.0,
       "przyrost": 0.0,
@@ -119,7 +129,7 @@
       "kurs": "1.54",
       "procent": 97.6,
       "kwota": 1356.0,
-      "przyrost": 2.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -139,16 +149,6 @@
       "kurs": "1.42",
       "procent": 97.0,
       "kwota": 680.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Nov 29, 14:50 Saudi 1st Division Al-Saqer FC — Al Orubah",
-      "typ": "O 3.5",
-      "kurs": "3.7",
-      "procent": 97.0,
-      "kwota": 576.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -183,16 +183,6 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Nov 29, 19:00 Bolivian Liga de Futbol Profesional Aurora — The Strongest",
-      "typ": "1",
-      "kurs": "2.28",
-      "procent": 96.0,
-      "kwota": 8185.0,
-      "przyrost": 27.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Nov 29, 23:30 Argentinian Primera Division Boca Juniors — Gimnasia La Plata",
       "typ": "U 3.5",
@@ -206,7 +196,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Nov 29, 20:00 Moroccan Botola Pro 1 Union de Touarga — Kawkab Marrakech",
       "typ": "U 1.5",
-      "kurs": "2.22",
+      "kurs": "2.26",
       "procent": 95.9,
       "kwota": 509.0,
       "przyrost": 0.0,
@@ -224,31 +214,11 @@
     },
     {
       "rynek": "1X2 (Pre)",
-      "mecz": "Nov 29, 21:15 Bolivian Liga de Futbol Profesional Bolivar — Always Ready",
-      "typ": "1",
-      "kurs": "1.89",
-      "procent": 95.0,
-      "kwota": 6012.0,
-      "przyrost": 200.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
       "mecz": "Nov 29, 15:00 Bahraini Premier Al Najma (BRN) — Al-Muharraq",
       "typ": "2",
-      "kurs": "1.46",
+      "kurs": "1.47",
       "procent": 94.1,
       "kwota": 118.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Nov 29, 21:00 Chilean Primera Division Univ Catolica (Chile) — Huachipato",
-      "typ": "O 3.5",
-      "kurs": "2.58",
-      "procent": 93.9,
-      "kwota": 116.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -266,19 +236,9 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Nov 29, 15:00 Bahraini Premier Al Najma (BRN) — Al-Muharraq",
       "typ": "U 1.5",
-      "kurs": "5.5",
+      "kurs": "5.6",
       "procent": 93.3,
       "kwota": 1025.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Nov 29, 23:30 Colombian Primera A Ind Medellin — Once Caldas",
-      "typ": "U 2.5",
-      "kurs": "1.72",
-      "procent": 93.2,
-      "kwota": 137.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -286,7 +246,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Nov 29, 15:00 Bahraini Premier Al Hidd — Al Khalidiyah",
       "typ": "O 3.5",
-      "kurs": "2.96",
+      "kurs": "3.0",
       "procent": 92.7,
       "kwota": 1491.0,
       "przyrost": 0.0,
@@ -303,13 +263,23 @@
       "alert": false
     },
     {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Nov 29, 23:30 Colombian Primera A Ind Medellin — Once Caldas",
+      "typ": "U 2.5",
+      "kurs": "1.72",
+      "procent": 92.1,
+      "kwota": 137.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "1X2 (LIVE)",
       "mecz": "Nov 29, 13:00 CAF Confederation Cup AS Maniema Union — Singida Black Stars SC",
       "typ": "1 LIVE",
-      "kurs": "1.12",
-      "procent": 91.2,
-      "kwota": 4417.0,
-      "przyrost": 0.0,
+      "kurs": "1.02",
+      "procent": 91.6,
+      "kwota": 4882.0,
+      "przyrost": 465.0,
       "alert": false
     },
     {
@@ -323,50 +293,50 @@
       "alert": false
     },
     {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Nov 29, 19:00 Brazilian Serie A EC Vitoria Salvador — Santos",
+      "typ": "O 1.5",
+      "kurs": "1.25",
+      "procent": 90.5,
+      "kwota": 708.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Nov 29, 14:50 Saudi 1st Division Al-Saqer FC — Al Orubah",
+      "typ": "O 3.5",
+      "kurs": "4.0",
+      "procent": 90.2,
+      "kwota": 580.0,
+      "przyrost": 4.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Nov 29, 19:00 Brazilian Serie A EC Vitoria Salvador — Santos",
       "typ": "O 2.5",
       "kurs": "1.74",
-      "procent": 90.4,
-      "kwota": 4022.0,
-      "przyrost": 73.0,
+      "procent": 90.0,
+      "kwota": 4050.0,
+      "przyrost": 28.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Nov 29, 21:30 Brazilian Serie A Mirassol — Athletico-PR",
       "typ": "1",
-      "kurs": "1.96",
-      "procent": 89.6,
-      "kwota": 1280.0,
-      "przyrost": 2.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Nov 29, 13:00 Qatari Stars League Al Shamal — Al Rayyan",
-      "typ": "2 LIVE",
-      "kurs": "2.28",
-      "procent": 89.2,
-      "kwota": 7096.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Nov 29, 21:30 Brazilian Serie A Internacional — Red Bull Bragantino",
-      "typ": "U 3.5",
-      "kurs": "1.5",
-      "procent": 88.7,
-      "kwota": 110.0,
-      "przyrost": 0.0,
+      "kurs": "1.95",
+      "procent": 88.5,
+      "kwota": 1322.0,
+      "przyrost": 42.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Nov 29, 15:00 Bahraini Premier Al Hidd — Al Khalidiyah",
       "typ": "O 2.5",
-      "kurs": "1.77",
+      "kurs": "1.79",
       "procent": 86.7,
       "kwota": 1132.0,
       "przyrost": 0.0,
@@ -379,6 +349,66 @@
       "kurs": "5.1",
       "procent": 84.7,
       "kwota": 272.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Nov 29, 21:30 Brazilian Serie A Internacional — Red Bull Bragantino",
+      "typ": "U 3.5",
+      "kurs": "1.55",
+      "procent": 84.5,
+      "kwota": 171.0,
+      "przyrost": 61.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Nov 29, 20:00 Moroccan Botola Pro 1 Union de Touarga — Kawkab Marrakech",
+      "typ": "X",
+      "kurs": "2.6",
+      "procent": 84.3,
+      "kwota": 411.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Nov 29, 20:00 Argentinian Primera B Metropolitana Camioneros — Talleres (RE)",
+      "typ": "1",
+      "kurs": "2.56",
+      "procent": 84.3,
+      "kwota": 90.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Nov 29, 13:00 Qatari Stars League Al Shamal — Al Rayyan",
+      "typ": "2 LIVE",
+      "kurs": "1.41",
+      "procent": 83.5,
+      "kwota": 9285.0,
+      "przyrost": 2189.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Nov 29, 15:00 Bahraini Premier Al Najma (BRN) — Al-Muharraq",
+      "typ": "O 2.5",
+      "kurs": "1.61",
+      "procent": 82.8,
+      "kwota": 1069.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Nov 29, 21:30 Brazilian Serie A Internacional — Red Bull Bragantino",
+      "typ": "O 2.5",
+      "kurs": "1.7",
+      "procent": 81.7,
+      "kwota": 513.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -403,43 +433,53 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Nov 29, 13:30 South African Premier Division Marumo Gallants FC — Richards Bay FC",
-      "typ": "O 2.5 LIVE",
-      "kurs": "2.78",
-      "procent": 59.1,
-      "kwota": 174.0,
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Nov 29, 20:00 Argentinian Primera Division Rosario Central — Barracas Central",
+      "typ": "U 3.5",
+      "kurs": "1.28",
+      "procent": 75.8,
+      "kwota": 128.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Nov 29, 19:00 Brazilian Serie A EC Vitoria Salvador — Santos",
+      "typ": "O 3.5",
+      "kurs": "2.9",
+      "procent": 75.0,
+      "kwota": 777.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Nov 29, 12:00 Thai League 1 Port FC — Prachuap",
-      "typ": "1 LIVE",
-      "kurs": "3.0",
-      "procent": 55.7,
-      "kwota": 2541.0,
-      "przyrost": 1423.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Nov 29, 12:30 Saudi 1st Division Dhamk — Al Jeel",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.69",
-      "procent": 55.3,
-      "kwota": 901.0,
+      "typ": "2 LIVE",
+      "kurs": "9.0",
+      "procent": 74.5,
+      "kwota": 6782.0,
+      "przyrost": 6433.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Nov 29, 13:00 CAF Confederation Cup AS Maniema Union — Singida Black Stars SC",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.54",
+      "procent": 68.9,
+      "kwota": 76.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Nov 29, 13:00 Qatari Stars League Al Shamal — Al Rayyan",
+      "mecz": "Nov 29, 13:30 South African Premier Division Marumo Gallants FC — Richards Bay FC",
       "typ": "U 2.5 LIVE",
-      "kurs": "2.42",
-      "procent": 54.2,
-      "kwota": 759.0,
-      "przyrost": 0.0,
+      "kurs": "1.13",
+      "procent": 68.4,
+      "kwota": 433.0,
+      "przyrost": 313.0,
       "alert": false
     },
     {
@@ -453,52 +493,12 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Nov 29, 12:00 Thai League 2 Esan Pattaya — Nongbua Pitchaya FC",
-      "typ": "1 LIVE",
-      "kurs": "1.25",
-      "procent": 52.4,
-      "kwota": 1776.0,
-      "przyrost": 1434.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Nov 29, 13:30 South African Premier Division Marumo Gallants FC — Richards Bay FC",
-      "typ": "1 LIVE",
-      "kurs": "2.54",
-      "procent": 51.4,
-      "kwota": 311.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "1X2 HT (Pre)",
       "mecz": "Nov 29, 19:00 Bolivian Liga de Futbol Profesional Aurora — The Strongest",
       "typ": "2 HT",
       "kurs": "3.6",
       "procent": 51.3,
       "kwota": 58.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Nov 29, 12:00 Thai League 1 Port FC — Prachuap",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.79",
-      "procent": 50.9,
-      "kwota": 4193.0,
-      "przyrost": 763.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Nov 29, 12:30 Saudi 1st Division Dhamk — Al Jeel",
-      "typ": "1 LIVE",
-      "kurs": "5.1",
-      "procent": 50.7,
-      "kwota": 406.0,
       "przyrost": 0.0,
       "alert": false
     }
