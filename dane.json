@@ -1,24 +1,24 @@
 {
-  "aktualizacja_utc": "2026-11-30 09:14",
-  "liczba_zdarzen": 7,
+  "aktualizacja_utc": "2026-11-30 10:42",
+  "liczba_zdarzen": 6,
   "zdarzenia": [
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 2, 01:30 Colombian Primera A America de Cali S.A — Millonarios",
       "typ": "U 2.5",
-      "kurs": "1.58",
+      "kurs": "1.59",
       "procent": 99.1,
       "kwota": 1327.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Nov 30, 08:30 Indonesian Liga 3 Persibangga Purbalingga — Persiba Bantul",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.1",
-      "procent": 94.1,
-      "kwota": 141.0,
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Nov 30, 10:30 Paraguayan Reserves Libertad Asuncion (Res) — Club 2 de Mayo (Res)",
+      "typ": "1 LIVE",
+      "kurs": "1.01",
+      "procent": 94.6,
+      "kwota": 118.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -33,42 +33,32 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Nov 30, 08:00 Indonesian Liga 3 Persinga Ngawi — Bojonegoro FC",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.68",
-      "procent": 74.4,
-      "kwota": 483.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Nov 30, 08:00 Indonesian Liga 3 Persinga Ngawi — Bojonegoro FC",
+      "mecz": "Nov 30, 10:30 Ethiopian Higher League Debre Birhan Ketema — Arba Minch",
       "typ": "2 LIVE",
-      "kurs": "1.32",
-      "procent": 61.2,
-      "kwota": 369.0,
+      "kurs": "2.16",
+      "procent": 72.4,
+      "kwota": 118.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Nov 30, 08:30 Indonesian Liga 3 Pasuruan United — PSN Ngada",
+      "mecz": "Nov 30, 10:30 Indian I-League Sreenidhi FC — Gokulam FC",
       "typ": "1 LIVE",
-      "kurs": "2.74",
-      "procent": 58.0,
-      "kwota": 368.0,
+      "kurs": "1.81",
+      "procent": 64.9,
+      "kwota": 742.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Nov 30, 08:30 Indonesian Liga 3 Persibangga Purbalingga — Persiba Bantul",
-      "typ": "X LIVE",
-      "kurs": "4.3",
-      "procent": 53.6,
-      "kwota": 91.0,
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Nov 30, 10:30 Indian I-League Sreenidhi FC — Gokulam FC",
+      "typ": "U 2.5 LIVE",
+      "kurs": "2.08",
+      "procent": 53.8,
+      "kwota": 109.0,
       "przyrost": 0.0,
       "alert": false
     }
