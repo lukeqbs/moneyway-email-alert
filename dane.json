@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-11-30 19:46",
-  "liczba_zdarzen": 25,
+  "aktualizacja_utc": "2026-11-30 20:30",
+  "liczba_zdarzen": 24,
   "zdarzenia": [
     {
       "rynek": "O/U 2.5 (Pre)",
@@ -16,40 +16,30 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 1, 08:30 Bangladesh Cup PWD Sports Club — Dhaka Wanderers Club",
       "typ": "1",
-      "kurs": "1.14",
+      "kurs": "1.16",
       "procent": 99.8,
-      "kwota": 597.0,
-      "przyrost": 38.0,
+      "kwota": 600.0,
+      "przyrost": 3.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 3, 00:30 Brazilian Serie A Red Bull Bragantino — Fluminense",
       "typ": "1",
-      "kurs": "1.84",
+      "kurs": "1.87",
       "procent": 99.3,
       "kwota": 4446.0,
-      "przyrost": 61.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 1, 21:15 Bolivian Liga de Futbol Profesional Real Tomayapo — Guabira",
       "typ": "2",
-      "kurs": "2.14",
+      "kurs": "2.1",
       "procent": 99.3,
-      "kwota": 1044.0,
-      "przyrost": 2.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 1, 12:00 Azerbaijan Cup FC Sabah — Imisli FK",
-      "typ": "O 2.5",
-      "kurs": "1.62",
-      "procent": 99.1,
-      "kwota": 1487.0,
-      "przyrost": 0.0,
+      "kwota": 1045.0,
+      "przyrost": 1.0,
       "alert": false
     },
     {
@@ -66,7 +56,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 2, 01:30 Colombian Primera A America de Cali S.A — Millonarios",
       "typ": "U 2.5",
-      "kurs": "1.66",
+      "kurs": "1.62",
       "procent": 99.1,
       "kwota": 1327.0,
       "przyrost": 0.0,
@@ -74,21 +64,11 @@
     },
     {
       "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 3, 15:30 Qatari Stars League Al Ahli (QAT) — Al-Sadd",
-      "typ": "O 2.5",
-      "kurs": "1.25",
-      "procent": 99.1,
-      "kwota": 728.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Nov 30, 20:00 Moroccan Botola Pro 1 IRT Tanger — HUSA Agadir",
-      "typ": "U 3.5",
-      "kurs": "1.28",
-      "procent": 98.8,
-      "kwota": 1091.0,
+      "mecz": "Dec 2, 10:00 South Korean K2 League Seoul E-Land FC — Busan IPark",
+      "typ": "U 2.5",
+      "kurs": "2.22",
+      "procent": 98.9,
+      "kwota": 252.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -123,16 +103,6 @@
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Nov 30, 20:00 Moroccan Botola Pro 1 IRT Tanger — HUSA Agadir",
-      "typ": "O 1.5",
-      "kurs": "1.43",
-      "procent": 97.8,
-      "kwota": 132.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 1, 15:00 Azerbaijan Cup PFK Turan Tovuz — Kapaz Ganja",
       "typ": "O 3.5",
@@ -146,7 +116,7 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 3, 00:30 Brazilian Serie A Remo — Corinthians",
       "typ": "2",
-      "kurs": "1.62",
+      "kurs": "1.63",
       "procent": 97.7,
       "kwota": 126.0,
       "przyrost": 0.0,
@@ -199,16 +169,6 @@
       "kurs": "1.73",
       "procent": 93.8,
       "kwota": 2777.0,
-      "przyrost": 397.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Nov 30, 23:00 Brazilian U20 Palmeiras U20 — Corinthians U20",
-      "typ": "1",
-      "kurs": "1.46",
-      "procent": 91.5,
-      "kwota": 162.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -216,9 +176,29 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Nov 30, 21:00 Honduras Reserve League CD Marathon (Res) — Genesis FC (Res)",
       "typ": "2",
-      "kurs": "2.02",
-      "procent": 91.3,
-      "kwota": 1750.0,
+      "kurs": "1.98",
+      "procent": 92.9,
+      "kwota": 2179.0,
+      "przyrost": 429.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Nov 30, 23:00 Brazilian U20 Palmeiras U20 — Corinthians U20",
+      "typ": "1",
+      "kurs": "1.42",
+      "procent": 92.6,
+      "kwota": 185.0,
+      "przyrost": 23.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Nov 30, 20:00 Moroccan Botola Pro 1 IRT Tanger — HUSA Agadir",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.52",
+      "procent": 89.8,
+      "kwota": 1059.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -227,18 +207,28 @@
       "mecz": "Dec 3, 00:30 Brazilian Serie A SE Palmeiras — Coritiba",
       "typ": "2",
       "kurs": "2.74",
-      "procent": 89.5,
-      "kwota": 4468.0,
-      "przyrost": -2.0,
+      "procent": 89.0,
+      "kwota": 4472.0,
+      "przyrost": 4.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 2, 23:00 Argentinian Cup Boca Juniors — CA Platense",
       "typ": "1",
-      "kurs": "1.52",
+      "kurs": "1.55",
       "procent": 88.2,
       "kwota": 164.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Nov 30, 20:00 Moroccan Botola Pro 1 IRT Tanger — HUSA Agadir",
+      "typ": "X LIVE",
+      "kurs": "2.88",
+      "procent": 73.7,
+      "kwota": 703.0,
       "przyrost": 0.0,
       "alert": false
     },
