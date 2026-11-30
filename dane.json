@@ -1,5 +1,5 @@
 {
-  "aktualizacja_utc": "2026-11-30 06:04",
+  "aktualizacja_utc": "2026-11-30 07:41",
   "liczba_zdarzen": 2,
   "zdarzenia": [
     {
@@ -19,7 +19,7 @@
       "kurs": "1.52",
       "procent": 88.1,
       "kwota": 162.0,
-      "przyrost": 4.0,
+      "przyrost": 0.0,
       "alert": false
     }
   ]
