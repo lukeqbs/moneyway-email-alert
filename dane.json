@@ -1,27 +1,7 @@
 {
-  "aktualizacja_utc": "2026-11-30 01:11",
-  "liczba_zdarzen": 16,
+  "aktualizacja_utc": "2026-11-30 02:29",
+  "liczba_zdarzen": 2,
   "zdarzenia": [
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Nov 29, 23:30 Colombian Primera A Ind Medellin — Once Caldas",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.01",
-      "procent": 91.2,
-      "kwota": 16402.0,
-      "przyrost": 12411.0,
-      "alert": true
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Nov 29, 23:30 Bolivian Liga de Futbol Profesional Blooming Santa Cruz — San Antonio Bulo Bulo",
-      "typ": "1 LIVE",
-      "kurs": "1.13",
-      "procent": 86.8,
-      "kwota": 14418.0,
-      "przyrost": 5519.0,
-      "alert": true
-    },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 2, 01:30 Colombian Primera A America de Cali S.A — Millonarios",
@@ -33,133 +13,13 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Nov 30, 00:00 Aruban Division di Honor SV Dakota — SV Bubali",
-      "typ": "1 LIVE",
-      "kurs": "1.22",
-      "procent": 92.1,
-      "kwota": 126.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 2, 23:00 Argentinian Cup Boca Juniors — CA Platense",
       "typ": "1",
-      "kurs": "1.52",
+      "kurs": "1.51",
       "procent": 87.8,
       "kwota": 158.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Nov 29, 23:30 Argentinian Primera Division Boca Juniors — Gimnasia La Plata",
-      "typ": "1 LIVE",
-      "kurs": "3.75",
-      "procent": 83.1,
-      "kwota": 125133.0,
-      "przyrost": 71737.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Nov 29, 23:30 Chilean Primera Division Nublense — Cobresal",
-      "typ": "1 LIVE",
-      "kurs": "1.06",
-      "procent": 81.4,
-      "kwota": 13824.0,
-      "przyrost": 5816.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Nov 29, 23:30 Argentinian Primera Division Boca Juniors — Gimnasia La Plata",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.95",
-      "procent": 78.2,
-      "kwota": 17148.0,
-      "przyrost": 12121.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Nov 29, 23:30 Chilean Primera Division Everton De Vina — OHiggins",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.12",
-      "procent": 76.8,
-      "kwota": 6124.0,
-      "przyrost": 5769.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Nov 29, 23:30 Chilean Primera Division Union La Calera — Univ de Concepcion",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.63",
-      "procent": 70.3,
-      "kwota": 18838.0,
-      "przyrost": 15737.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Nov 29, 23:30 Chilean Primera Division Union La Calera — Univ de Concepcion",
-      "typ": "1 LIVE",
-      "kurs": "2.86",
-      "procent": 70.2,
-      "kwota": 19023.0,
-      "przyrost": 6984.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Nov 29, 23:30 Chilean Primera Division Everton De Vina — OHiggins",
-      "typ": "2 LIVE",
-      "kurs": "1.36",
-      "procent": 67.2,
-      "kwota": 22708.0,
-      "przyrost": 22527.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Nov 29, 23:30 Bolivian Liga de Futbol Profesional Blooming Santa Cruz — San Antonio Bulo Bulo",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.14",
-      "procent": 60.8,
-      "kwota": 1641.0,
-      "przyrost": 1457.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Nov 29, 23:30 Chilean Primera Division Nublense — Cobresal",
-      "typ": "U 2.5 LIVE",
-      "kurs": "2.02",
-      "procent": 60.2,
-      "kwota": 2243.0,
-      "przyrost": 1933.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Nov 29, 23:30 Colombian Primera A Ind Medellin — Once Caldas",
-      "typ": "1 LIVE",
-      "kurs": "5.5",
-      "procent": 55.1,
-      "kwota": 19400.0,
-      "przyrost": 9598.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Nov 29, 23:15 Friendlies Women's International Argentina (W) — Germany (W)",
-      "typ": "2 LIVE",
-      "kurs": "6.0",
-      "procent": 52.2,
-      "kwota": 9468.0,
-      "przyrost": 7344.0,
       "alert": false
     }
   ]
