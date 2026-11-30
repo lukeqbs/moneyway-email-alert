@@ -1,37 +1,7 @@
 {
-  "aktualizacja_utc": "2026-11-30 16:31",
-  "liczba_zdarzen": 34,
+  "aktualizacja_utc": "2026-11-30 17:35",
+  "liczba_zdarzen": 21,
   "zdarzenia": [
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 3, 00:30 Brazilian Serie A Red Bull Bragantino — Fluminense",
-      "typ": "1",
-      "kurs": "2.0",
-      "procent": 100.0,
-      "kwota": 4106.0,
-      "przyrost": 2110.0,
-      "alert": true
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Nov 30, 14:50 Saudi U21 Elite League Al Najma Club U21 — Damac FC U21",
-      "typ": "1 LIVE",
-      "kurs": "1.38",
-      "procent": 89.5,
-      "kwota": 1753.0,
-      "przyrost": 1640.0,
-      "alert": true
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Nov 30, 15:15 Saudi 1st Division Al-Wahda (KSA) — Al Najma Club",
-      "typ": "2 LIVE",
-      "kurs": "1.74",
-      "procent": 86.2,
-      "kwota": 13845.0,
-      "przyrost": 13676.0,
-      "alert": true
-    },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 1, 17:45 Israeli Premier League Hapoel Jerusalem — Hapoel Haifa",
@@ -44,19 +14,29 @@
     },
     {
       "rynek": "1X2 (Pre)",
+      "mecz": "Dec 3, 00:30 Brazilian Serie A Red Bull Bragantino — Fluminense",
+      "typ": "1",
+      "kurs": "1.88",
+      "procent": 99.9,
+      "kwota": 4202.0,
+      "przyrost": 96.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
       "mecz": "Dec 1, 21:15 Bolivian Liga de Futbol Profesional Real Tomayapo — Guabira",
       "typ": "2",
       "kurs": "2.1",
       "procent": 99.6,
       "kwota": 1042.0,
-      "przyrost": -1.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 1, 12:00 Azerbaijan Cup FC Sabah — Imisli FK",
       "typ": "O 2.5",
-      "kurs": "1.57",
+      "kurs": "1.62",
       "procent": 99.1,
       "kwota": 1487.0,
       "przyrost": 0.0,
@@ -66,7 +46,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 1, 15:00 Azerbaijan Cup PFK Turan Tovuz — Kapaz Ganja",
       "typ": "O 2.5",
-      "kurs": "1.67",
+      "kurs": "1.57",
       "procent": 99.1,
       "kwota": 1425.0,
       "przyrost": 0.0,
@@ -76,7 +56,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 2, 01:30 Colombian Primera A America de Cali S.A — Millonarios",
       "typ": "U 2.5",
-      "kurs": "1.66",
+      "kurs": "1.62",
       "procent": 99.1,
       "kwota": 1327.0,
       "przyrost": 0.0,
@@ -104,16 +84,6 @@
     },
     {
       "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 1, 08:30 Bangladesh Cup PWD Sports Club — Dhaka Wanderers Club",
-      "typ": "O 2.5",
-      "kurs": "1.35",
-      "procent": 98.5,
-      "kwota": 2380.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 1, 14:30 Saudi 1st Division Al-Adalh — Al-Raed (KSA)",
       "typ": "O 2.5",
       "kurs": "1.75",
@@ -136,7 +106,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 1, 12:00 Azerbaijan Cup FC Sabah — Imisli FK",
       "typ": "O 3.5",
-      "kurs": "2.58",
+      "kurs": "2.46",
       "procent": 97.9,
       "kwota": 1284.0,
       "przyrost": 0.0,
@@ -146,7 +116,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 1, 15:00 Azerbaijan Cup PFK Turan Tovuz — Kapaz Ganja",
       "typ": "O 3.5",
-      "kurs": "2.66",
+      "kurs": "2.56",
       "procent": 97.7,
       "kwota": 1900.0,
       "przyrost": 0.0,
@@ -176,7 +146,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 1, 08:30 Bangladesh Cup PWD Sports Club — Dhaka Wanderers Club",
       "typ": "O 3.5",
-      "kurs": "1.36",
+      "kurs": "1.44",
       "procent": 97.5,
       "kwota": 2333.0,
       "przyrost": 0.0,
@@ -193,43 +163,33 @@
       "alert": false
     },
     {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Nov 30, 16:00 Bahraini 2nd Division Al Hala — Um Al Hassam",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.17",
+      "procent": 95.4,
+      "kwota": 557.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "1X2 (LIVE)",
       "mecz": "Nov 30, 16:00 Bahraini 2nd Division Al Tadamun Buri — Bahrain SC",
       "typ": "2 LIVE",
-      "kurs": "1.7",
-      "procent": 93.4,
-      "kwota": 1340.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Nov 30, 14:45 Saudi U21 Elite League Al-Faisaly Harmah U21 — Al Jabalain U21",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.25",
-      "procent": 93.2,
-      "kwota": 592.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Nov 30, 13:40 Saudi U21 Elite League Neom SC U21 — Al-Fateh Al-Hasa U21",
-      "typ": "X LIVE",
-      "kurs": "1.99",
-      "procent": 90.2,
-      "kwota": 211.0,
-      "przyrost": 0.0,
+      "kurs": "1.29",
+      "procent": 89.8,
+      "kwota": 1830.0,
+      "przyrost": 490.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 3, 00:30 Brazilian Serie A SE Palmeiras — Coritiba",
       "typ": "2",
-      "kurs": "2.72",
-      "procent": 89.9,
-      "kwota": 4428.0,
-      "przyrost": 49.0,
+      "kurs": "2.78",
+      "procent": 89.4,
+      "kwota": 4457.0,
+      "przyrost": 29.0,
       "alert": false
     },
     {
@@ -247,99 +207,9 @@
       "mecz": "Nov 30, 20:00 Moroccan Botola Pro 1 IRT Tanger — HUSA Agadir",
       "typ": "X",
       "kurs": "3.05",
-      "procent": 84.2,
-      "kwota": 86.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Nov 30, 14:30 Cameroonese Elite One Aigle Royal de la Menoua — Fondation APEJES",
-      "typ": "1 LIVE",
-      "kurs": "1.05",
-      "procent": 77.4,
-      "kwota": 186.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Nov 30, 16:00 Bahraini 2nd Division Al Hala — Um Al Hassam",
-      "typ": "2 LIVE",
-      "kurs": "3.1",
-      "procent": 73.3,
-      "kwota": 358.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Nov 30, 16:30 Qatari Stars League 2 Al Gharafa (Res) — Al Waab Sports Club",
-      "typ": "O 3.5",
-      "kurs": "1.98",
-      "procent": 73.3,
-      "kwota": 320.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Nov 30, 14:50 Saudi U21 Elite League AL Taawon Buraidah U21 — Al Feiha U21",
-      "typ": "1 LIVE",
-      "kurs": "1.58",
-      "procent": 72.1,
-      "kwota": 103.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Nov 30, 15:15 Saudi 1st Division Al-Wahda (KSA) — Al Najma Club",
-      "typ": "U 2.5 LIVE",
-      "kurs": "2.02",
-      "procent": 69.7,
-      "kwota": 488.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Nov 30, 14:50 Saudi U21 Elite League AL Taawon Buraidah U21 — Al Feiha U21",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.26",
-      "procent": 63.9,
-      "kwota": 192.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Nov 30, 16:00 Bahraini 2nd Division Al Tadamun Buri — Bahrain SC",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.69",
-      "procent": 62.4,
-      "kwota": 157.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Nov 30, 13:40 Saudi U21 Elite League Neom SC U21 — Al-Fateh Al-Hasa U21",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.02",
-      "procent": 62.2,
-      "kwota": 260.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Nov 30, 14:45 Saudi U21 Elite League Al-Faisaly Harmah U21 — Al Jabalain U21",
-      "typ": "X LIVE",
-      "kurs": "1.41",
-      "procent": 58.1,
-      "kwota": 236.0,
-      "przyrost": 0.0,
+      "procent": 84.9,
+      "kwota": 91.0,
+      "przyrost": 5.0,
       "alert": false
     }
   ]
