@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-11-30 07:41",
-  "liczba_zdarzen": 2,
+  "aktualizacja_utc": "2026-11-30 09:14",
+  "liczba_zdarzen": 7,
   "zdarzenia": [
     {
       "rynek": "O/U 2.5 (Pre)",
@@ -13,12 +13,62 @@
       "alert": false
     },
     {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Nov 30, 08:30 Indonesian Liga 3 Persibangga Purbalingga — Persiba Bantul",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.1",
+      "procent": 94.1,
+      "kwota": 141.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 2, 23:00 Argentinian Cup Boca Juniors — CA Platense",
       "typ": "1",
       "kurs": "1.52",
       "procent": 88.1,
       "kwota": 162.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Nov 30, 08:00 Indonesian Liga 3 Persinga Ngawi — Bojonegoro FC",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.68",
+      "procent": 74.4,
+      "kwota": 483.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Nov 30, 08:00 Indonesian Liga 3 Persinga Ngawi — Bojonegoro FC",
+      "typ": "2 LIVE",
+      "kurs": "1.32",
+      "procent": 61.2,
+      "kwota": 369.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Nov 30, 08:30 Indonesian Liga 3 Pasuruan United — PSN Ngada",
+      "typ": "1 LIVE",
+      "kurs": "2.74",
+      "procent": 58.0,
+      "kwota": 368.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Nov 30, 08:30 Indonesian Liga 3 Persibangga Purbalingga — Persiba Bantul",
+      "typ": "X LIVE",
+      "kurs": "4.3",
+      "procent": 53.6,
+      "kwota": 91.0,
       "przyrost": 0.0,
       "alert": false
     }
