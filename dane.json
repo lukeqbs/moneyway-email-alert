@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-01 05:03",
-  "liczba_zdarzen": 22,
+  "aktualizacja_utc": "2026-12-01 07:22",
+  "liczba_zdarzen": 24,
   "zdarzenia": [
     {
       "rynek": "1X2 (Pre)",
@@ -14,32 +14,12 @@
     },
     {
       "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 1, 17:45 Israeli Premier League Hapoel Jerusalem — Hapoel Haifa",
-      "typ": "U 2.5",
-      "kurs": "1.93",
-      "procent": 100.0,
-      "kwota": 144.0,
-      "przyrost": 2.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 1, 23:20 Colombian Primera A Atletico Bucaramanga — Deportivo Cali",
-      "typ": "U 2.5",
-      "kurs": "1.74",
-      "procent": 99.5,
-      "kwota": 103.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 2, 01:30 Colombian Primera A America de Cali S.A — Millonarios",
       "typ": "U 2.5",
       "kurs": "1.65",
       "procent": 99.2,
-      "kwota": 1509.0,
-      "przyrost": 0.0,
+      "kwota": 1520.0,
+      "przyrost": 11.0,
       "alert": false
     },
     {
@@ -68,8 +48,8 @@
       "typ": "U 2.5",
       "kurs": "2.22",
       "procent": 98.9,
-      "kwota": 252.0,
-      "przyrost": 0.0,
+      "kwota": 253.0,
+      "przyrost": 1.0,
       "alert": false
     },
     {
@@ -86,17 +66,17 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 1, 14:30 Saudi 1st Division Al-Adalh — Al-Raed (KSA)",
       "typ": "O 2.5",
-      "kurs": "1.94",
+      "kurs": "2.06",
       "procent": 98.5,
-      "kwota": 1387.0,
-      "przyrost": 0.0,
+      "kwota": 1401.0,
+      "przyrost": 14.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 1, 12:20 Saudi 1st Division Al Bukayriyah — Al-Ula FC",
       "typ": "O 2.5",
-      "kurs": "1.63",
+      "kurs": "1.64",
       "procent": 98.3,
       "kwota": 1704.0,
       "przyrost": 0.0,
@@ -113,32 +93,32 @@
       "alert": false
     },
     {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 1, 12:00 Azerbaijan Cup FC Sabah — Imisli FK",
-      "typ": "O 3.5",
-      "kurs": "2.64",
-      "procent": 97.9,
-      "kwota": 1284.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 3, 00:30 Brazilian Serie A Remo — Corinthians",
       "typ": "2",
-      "kurs": "1.6",
+      "kurs": "1.58",
       "procent": 97.7,
       "kwota": 126.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 1, 23:20 Colombian Primera A Atletico Bucaramanga — Deportivo Cali",
+      "typ": "U 2.5",
+      "kurs": "1.74",
+      "procent": 97.5,
+      "kwota": 128.0,
+      "przyrost": 25.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 1, 08:30 Bangladesh Cup PWD Sports Club — Dhaka Wanderers Club",
+      "mecz": "Dec 1, 15:00 Azerbaijan Cup PFK Turan Tovuz — Kapaz Ganja",
       "typ": "O 3.5",
-      "kurs": "2.8",
-      "procent": 97.4,
-      "kwota": 2490.0,
+      "kurs": "2.84",
+      "procent": 97.3,
+      "kwota": 1902.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -146,7 +126,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 1, 12:20 Saudi 1st Division Al Bukayriyah — Al-Ula FC",
       "typ": "O 3.5",
-      "kurs": "2.62",
+      "kurs": "2.66",
       "procent": 97.3,
       "kwota": 1787.0,
       "przyrost": 0.0,
@@ -156,10 +136,20 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 1, 14:30 Saudi 1st Division Al-Adalh — Al-Raed (KSA)",
       "typ": "O 3.5",
-      "kurs": "3.5",
-      "procent": 97.2,
+      "kurs": "3.7",
+      "procent": 97.1,
       "kwota": 1430.0,
-      "przyrost": 1.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 1, 11:00 Vietnamese V-League 2 Hung Yen — Dai Hoc Van Hien",
+      "typ": "2",
+      "kurs": "7.4",
+      "procent": 97.0,
+      "kwota": 280.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -173,52 +163,82 @@
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
+      "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 1, 08:30 Bangladesh Cup PWD Sports Club — Dhaka Wanderers Club",
-      "typ": "O 1.5",
-      "kurs": "1.25",
-      "procent": 96.7,
-      "kwota": 119.0,
-      "przyrost": 0.0,
+      "typ": "O 3.5",
+      "kurs": "2.44",
+      "procent": 96.2,
+      "kwota": 2556.0,
+      "przyrost": 66.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 1, 08:30 Bangladesh Cup PWD Sports Club — Dhaka Wanderers Club",
-      "typ": "1",
-      "kurs": "1.62",
-      "procent": 95.5,
-      "kwota": 659.0,
-      "przyrost": 44.0,
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 1, 17:45 Israeli Premier League Hapoel Jerusalem — Hapoel Haifa",
+      "typ": "U 2.5",
+      "kurs": "1.91",
+      "procent": 94.7,
+      "kwota": 144.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 1, 08:30 Bangladesh Cup PWD Sports Club — Dhaka Wanderers Club",
       "typ": "O 2.5",
-      "kurs": "1.76",
-      "procent": 93.9,
-      "kwota": 3261.0,
-      "przyrost": 73.0,
+      "kurs": "1.61",
+      "procent": 93.6,
+      "kwota": 3311.0,
+      "przyrost": 50.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 1, 10:00 Azerbaijan Cup Karvan Evlakh — Zira",
       "typ": "2",
-      "kurs": "1.65",
-      "procent": 93.2,
-      "kwota": 460.0,
-      "przyrost": 2.0,
+      "kurs": "1.61",
+      "procent": 93.3,
+      "kwota": 473.0,
+      "przyrost": 13.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 1, 12:00 Azerbaijan Cup FC Sabah — Imisli FK",
+      "typ": "O 3.5",
+      "kurs": "2.58",
+      "procent": 91.4,
+      "kwota": 1298.0,
+      "przyrost": 14.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 1, 08:30 Bangladesh Cup PWD Sports Club — Dhaka Wanderers Club",
+      "typ": "O 1.5",
+      "kurs": "1.2",
+      "procent": 90.5,
+      "kwota": 125.0,
+      "przyrost": 6.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
-      "mecz": "Dec 1, 08:30 Vietnamese V-League 2 Hue FC — PVF-Cong An Nhan Dan",
-      "typ": "2",
-      "kurs": "1.46",
-      "procent": 91.1,
-      "kwota": 183.0,
+      "mecz": "Dec 1, 08:30 Bangladesh Cup PWD Sports Club — Dhaka Wanderers Club",
+      "typ": "1",
+      "kurs": "1.37",
+      "procent": 89.3,
+      "kwota": 817.0,
+      "przyrost": 158.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 1, 06:30 Indian Mumbai Elite League Hope United — CFCI U19",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.1",
+      "procent": 88.3,
+      "kwota": 525.0,
       "przyrost": 0.0,
       "alert": false
     }
