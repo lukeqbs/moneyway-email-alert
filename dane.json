@@ -1,17 +1,7 @@
 {
-  "aktualizacja_utc": "2026-12-01 16:35",
-  "liczba_zdarzen": 28,
+  "aktualizacja_utc": "2026-12-01 18:36",
+  "liczba_zdarzen": 25,
   "zdarzenia": [
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 2, 23:20 Colombian Primera A Once Caldas — Ind Medellin",
-      "typ": "U 2.5",
-      "kurs": "1.79",
-      "procent": 100.0,
-      "kwota": 127.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 3, 00:30 Brazilian Serie A Santos — Botafogo FR",
@@ -47,39 +37,19 @@
       "mecz": "Dec 2, 19:00 Bolivian Liga de Futbol Profesional Always Ready — Blooming Santa Cruz",
       "typ": "O 3.5",
       "kurs": "1.1",
-      "procent": 97.9,
-      "kwota": 188.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 1, 17:45 Israeli Premier League Hapoel Jerusalem — Hapoel Haifa",
-      "typ": "O 1.5",
-      "kurs": "1.3",
-      "procent": 97.4,
-      "kwota": 5599.0,
-      "przyrost": 4.0,
+      "procent": 98.3,
+      "kwota": 238.0,
+      "przyrost": 50.0,
       "alert": false
     },
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 1, 23:30 Bolivian Liga de Futbol Profesional Real Potosi — Universitario de Vinto",
       "typ": "O 1.5",
-      "kurs": "1.06",
+      "kurs": "1.07",
       "procent": 96.9,
       "kwota": 117.0,
-      "przyrost": 1.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 1, 19:30 Swiss Cup Lausanne — Grasshoppers Zurich",
-      "typ": "O 2.5",
-      "kurs": "1.6",
-      "procent": 96.5,
-      "kwota": 1483.0,
-      "przyrost": 62.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -89,7 +59,7 @@
       "kurs": "1.83",
       "procent": 96.5,
       "kwota": 166.0,
-      "przyrost": 6.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -99,36 +69,16 @@
       "kurs": "1.68",
       "procent": 96.1,
       "kwota": 1583.0,
-      "przyrost": 60.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 2, 01:30 CONCACAF Women's Matches USA (W) — Jamaica (W)",
       "typ": "U 3.5",
-      "kurs": "3.5",
+      "kurs": "3.35",
       "procent": 95.3,
       "kwota": 270.0,
-      "przyrost": 100.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 1, 17:45 Israeli Premier League Hapoel Jerusalem — Hapoel Haifa",
-      "typ": "U 2.5",
-      "kurs": "2.02",
-      "procent": 95.2,
-      "kwota": 692.0,
-      "przyrost": 16.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 1, 15:00 Azerbaijan Cup PFK Turan Tovuz — Kapaz Ganja",
-      "typ": "1 LIVE",
-      "kurs": "1.01",
-      "procent": 94.4,
-      "kwota": 15895.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -136,10 +86,30 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 2, 22:00 Chilean Cup OHiggins — Colo Colo",
       "typ": "2",
-      "kurs": "1.52",
+      "kurs": "1.51",
       "procent": 93.0,
       "kwota": 324.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 2, 23:20 Colombian Primera A Once Caldas — Ind Medellin",
+      "typ": "U 2.5",
+      "kurs": "1.77",
+      "procent": 92.7,
+      "kwota": 127.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 1, 19:30 Swiss Cup Lausanne — Grasshoppers Zurich",
+      "typ": "O 2.5",
+      "kurs": "1.58",
+      "procent": 89.8,
+      "kwota": 1521.0,
+      "przyrost": 38.0,
       "alert": false
     },
     {
@@ -147,48 +117,28 @@
       "mecz": "Dec 1, 23:30 Bolivian Liga de Futbol Profesional Real Potosi — Universitario de Vinto",
       "typ": "O 3.5",
       "kurs": "1.55",
-      "procent": 90.1,
-      "kwota": 3845.0,
-      "przyrost": 363.0,
+      "procent": 88.6,
+      "kwota": 4511.0,
+      "przyrost": 666.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 1, 23:30 Bolivian Liga de Futbol Profesional Real Potosi — Universitario de Vinto",
       "typ": "O 2.5",
-      "kurs": "1.22",
-      "procent": 89.2,
-      "kwota": 1126.0,
-      "przyrost": 14.0,
+      "kurs": "1.24",
+      "procent": 88.1,
+      "kwota": 1482.0,
+      "przyrost": 356.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 2, 01:30 Colombian Primera A America de Cali S.A — Millonarios",
       "typ": "X",
-      "kurs": "3.1",
-      "procent": 88.5,
+      "kurs": "3.2",
+      "procent": 87.6,
       "kwota": 353.0,
-      "przyrost": 24.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 1, 17:45 Israeli Premier League Hapoel Jerusalem — Hapoel Haifa",
-      "typ": "O 3.5",
-      "kurs": "3.4",
-      "procent": 86.6,
-      "kwota": 96.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 1, 15:00 Azerbaijan Cup PFK Turan Tovuz — Kapaz Ganja",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.93",
-      "procent": 86.1,
-      "kwota": 4661.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -199,16 +149,6 @@
       "kurs": "1.75",
       "procent": 84.7,
       "kwota": 128.0,
-      "przyrost": -1.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 1, 16:30 Bahraini 2nd Division Qalali — Al-Ittihad (BRN)",
-      "typ": "2 LIVE",
-      "kurs": "1.16",
-      "procent": 84.5,
-      "kwota": 323.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -217,8 +157,48 @@
       "mecz": "Dec 1, 19:30 Swiss Cup Lausanne — Grasshoppers Zurich",
       "typ": "O 1.5",
       "kurs": "1.2",
-      "procent": 84.2,
-      "kwota": 143.0,
+      "procent": 81.1,
+      "kwota": 149.0,
+      "przyrost": 6.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 1, 19:00 CAF Confederation Cup Belouizdad — AS Douanes",
+      "typ": "U 3.5",
+      "kurs": "1.51",
+      "procent": 73.9,
+      "kwota": 109.0,
+      "przyrost": 3.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 1, 18:00 Egyptian League Cup Pyramids — Modern Sport FC",
+      "typ": "1 LIVE",
+      "kurs": "1.46",
+      "procent": 72.5,
+      "kwota": 31412.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 1, 18:00 Egyptian League Cup Pyramids — Modern Sport FC",
+      "typ": "U 2.5 LIVE",
+      "kurs": "2.14",
+      "procent": 65.0,
+      "kwota": 2587.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 1, 19:00 CAF Confederation Cup Belouizdad — AS Douanes",
+      "typ": "U 1.5",
+      "kurs": "4.5",
+      "procent": 63.9,
+      "kwota": 101.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -226,50 +206,20 @@
       "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 1, 19:00 Bolivian Liga de Futbol Profesional CDT Real Oruro — Academia de Balompie Boliviano",
       "typ": "1 HT",
-      "kurs": "1.99",
-      "procent": 76.8,
-      "kwota": 13848.0,
-      "przyrost": 1088.0,
+      "kurs": "2.54",
+      "procent": 61.2,
+      "kwota": 18268.0,
+      "przyrost": 4420.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 1, 19:00 CAF Confederation Cup Belouizdad — AS Douanes",
+      "mecz": "Dec 1, 19:30 Swiss Cup Lausanne — Grasshoppers Zurich",
       "typ": "U 3.5",
-      "kurs": "1.61",
-      "procent": 73.6,
-      "kwota": 106.0,
+      "kurs": "1.65",
+      "procent": 57.8,
+      "kwota": 496.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 1, 18:00 Egyptian League Cup Pyramids — Modern Sport FC",
-      "typ": "O 1.5",
-      "kurs": "1.35",
-      "procent": 72.4,
-      "kwota": 78.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 1, 16:30 Qatari Stars League 2 Al Khor — Al Mu Aidar SC",
-      "typ": "1 LIVE",
-      "kurs": "2.04",
-      "procent": 70.6,
-      "kwota": 175.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 1, 18:00 Egyptian League Cup Pyramids — Modern Sport FC",
-      "typ": "1 HT",
-      "kurs": "2.22",
-      "procent": 63.7,
-      "kwota": 218.0,
-      "przyrost": 119.0,
       "alert": false
     },
     {
@@ -279,6 +229,26 @@
       "kurs": "3.5",
       "procent": 53.9,
       "kwota": 75.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 1, 17:45 Israeli Premier League Hapoel Jerusalem — Hapoel Haifa",
+      "typ": "1 LIVE",
+      "kurs": "2.34",
+      "procent": 51.1,
+      "kwota": 357.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 1, 17:45 Israeli Premier League Hapoel Jerusalem — Hapoel Haifa",
+      "typ": "O 2.5 LIVE",
+      "kurs": "2.14",
+      "procent": 51.0,
+      "kwota": 1110.0,
       "przyrost": 0.0,
       "alert": false
     }
