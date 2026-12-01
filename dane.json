@@ -1,17 +1,7 @@
 {
-  "aktualizacja_utc": "2026-11-30 23:41",
-  "liczba_zdarzen": 29,
+  "aktualizacja_utc": "2026-12-01 00:46",
+  "liczba_zdarzen": 31,
   "zdarzenia": [
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Nov 30, 23:00 Brazilian U20 Palmeiras U20 — Corinthians U20",
-      "typ": "O 1.5",
-      "kurs": "1.03",
-      "procent": 98.1,
-      "kwota": 1647.0,
-      "przyrost": 1284.0,
-      "alert": true
-    },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 3, 00:30 Brazilian Serie A Santos — Botafogo FR",
@@ -19,16 +9,6 @@
       "kurs": "1.82",
       "procent": 100.0,
       "kwota": 461.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 1, 00:30 Aruban Division di Honor SV River Plate — SV La Fama",
-      "typ": "O 1.5",
-      "kurs": "1.08",
-      "procent": 100.0,
-      "kwota": 169.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -46,7 +26,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 1, 23:20 Colombian Primera A Atletico Bucaramanga — Deportivo Cali",
       "typ": "U 2.5",
-      "kurs": "1.7",
+      "kurs": "1.72",
       "procent": 100.0,
       "kwota": 102.0,
       "przyrost": 0.0,
@@ -58,18 +38,18 @@
       "typ": "1",
       "kurs": "1.17",
       "procent": 99.8,
-      "kwota": 611.0,
-      "przyrost": 0.0,
+      "kwota": 615.0,
+      "przyrost": 4.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 2, 01:30 Colombian Primera A America de Cali S.A — Millonarios",
       "typ": "U 2.5",
-      "kurs": "1.62",
+      "kurs": "1.64",
       "procent": 99.2,
       "kwota": 1509.0,
-      "przyrost": 182.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -104,6 +84,36 @@
     },
     {
       "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 2, 10:00 South Korean K2 League Seoul E-Land FC — Busan IPark",
+      "typ": "U 2.5",
+      "kurs": "2.22",
+      "procent": 98.9,
+      "kwota": 252.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 1, 12:00 Azerbaijan Cup FC Sabah — Imisli FK",
+      "typ": "1",
+      "kurs": "1.16",
+      "procent": 98.7,
+      "kwota": 533.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Nov 30, 23:00 Brazilian U20 Palmeiras U20 — Corinthians U20",
+      "typ": "O 1.5",
+      "kurs": "1.01",
+      "procent": 98.5,
+      "kwota": 2264.0,
+      "przyrost": 617.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 1, 14:30 Saudi 1st Division Al-Adalh — Al-Raed (KSA)",
       "typ": "O 2.5",
       "kurs": "1.75",
@@ -116,17 +126,27 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 1, 12:20 Saudi 1st Division Al Bukayriyah — Al-Ula FC",
       "typ": "O 2.5",
-      "kurs": "1.62",
+      "kurs": "1.61",
       "procent": 98.3,
       "kwota": 1704.0,
-      "przyrost": 8.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 1, 00:30 Aruban Division di Honor SV River Plate — SV La Fama",
+      "typ": "2 LIVE",
+      "kurs": "1.08",
+      "procent": 98.0,
+      "kwota": 1971.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 1, 12:00 Azerbaijan Cup FC Sabah — Imisli FK",
       "typ": "O 3.5",
-      "kurs": "2.46",
+      "kurs": "2.42",
       "procent": 97.9,
       "kwota": 1284.0,
       "przyrost": 0.0,
@@ -134,22 +154,12 @@
     },
     {
       "rynek": "1X2 (Pre)",
-      "mecz": "Dec 1, 00:30 Aruban Division di Honor SV River Plate — SV La Fama",
-      "typ": "2",
-      "kurs": "1.28",
-      "procent": 97.9,
-      "kwota": 892.0,
-      "przyrost": 389.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
       "mecz": "Dec 3, 00:30 Brazilian Serie A Red Bull Bragantino — Fluminense",
       "typ": "1",
-      "kurs": "1.88",
+      "kurs": "1.87",
       "procent": 97.7,
-      "kwota": 4459.0,
-      "przyrost": 0.0,
+      "kwota": 4462.0,
+      "przyrost": 3.0,
       "alert": false
     },
     {
@@ -166,7 +176,7 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 3, 00:30 Brazilian Serie A Remo — Corinthians",
       "typ": "2",
-      "kurs": "1.63",
+      "kurs": "1.66",
       "procent": 97.7,
       "kwota": 126.0,
       "przyrost": 0.0,
@@ -184,12 +194,22 @@
     },
     {
       "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 1, 14:30 Saudi 1st Division Al-Adalh — Al-Raed (KSA)",
+      "typ": "O 3.5",
+      "kurs": "2.94",
+      "procent": 97.6,
+      "kwota": 1429.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 1, 08:30 Bangladesh Cup PWD Sports Club — Dhaka Wanderers Club",
       "typ": "O 3.5",
-      "kurs": "2.16",
+      "kurs": "2.22",
       "procent": 97.4,
       "kwota": 2480.0,
-      "przyrost": 104.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -206,9 +226,19 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 1, 08:30 Bangladesh Cup PWD Sports Club — Dhaka Wanderers Club",
       "typ": "O 1.5",
-      "kurs": "1.19",
+      "kurs": "1.18",
       "procent": 96.7,
       "kwota": 119.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Nov 30, 23:00 Brazilian U20 Palmeiras U20 — Corinthians U20",
+      "typ": "X HT",
+      "kurs": "1.01",
+      "procent": 95.6,
+      "kwota": 948.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -216,10 +246,10 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 1, 08:30 Bangladesh Cup PWD Sports Club — Dhaka Wanderers Club",
       "typ": "O 2.5",
-      "kurs": "1.5",
+      "kurs": "1.52",
       "procent": 93.9,
       "kwota": 3188.0,
-      "przyrost": 6.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -229,16 +259,6 @@
       "kurs": "2.9",
       "procent": 92.1,
       "kwota": 2183.0,
-      "przyrost": 6.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Nov 30, 23:00 Brazilian U20 Palmeiras U20 — Corinthians U20",
-      "typ": "1",
-      "kurs": "1.64",
-      "procent": 88.1,
-      "kwota": 2404.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -246,8 +266,8 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 2, 23:00 Argentinian Cup Boca Juniors — CA Platense",
       "typ": "1",
-      "kurs": "1.57",
-      "procent": 87.4,
+      "kurs": "1.59",
+      "procent": 87.3,
       "kwota": 173.0,
       "przyrost": 0.0,
       "alert": false
@@ -256,40 +276,40 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Nov 30, 23:00 Brazilian U20 Palmeiras U20 — Corinthians U20",
       "typ": "O 2.5",
-      "kurs": "1.11",
-      "procent": 84.8,
-      "kwota": 1415.0,
-      "przyrost": 928.0,
+      "kurs": "1.77",
+      "procent": 79.2,
+      "kwota": 2274.0,
+      "przyrost": 859.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Nov 30, 23:30 Uruguayan Cup Danubio — Juventud De Las Piedras",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.62",
-      "procent": 77.0,
-      "kwota": 668.0,
+      "mecz": "Dec 1, 00:30 Aruban Division di Honor SV River Plate — SV La Fama",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.14",
+      "procent": 74.0,
+      "kwota": 335.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Nov 30, 23:30 Uruguayan Cup Danubio — Juventud De Las Piedras",
+      "typ": "2 LIVE",
+      "kurs": "1.01",
+      "procent": 66.7,
+      "kwota": 13831.0,
+      "przyrost": 13119.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Nov 30, 23:00 Brazilian U20 Palmeiras U20 — Corinthians U20",
       "typ": "O 3.5",
-      "kurs": "1.14",
-      "procent": 63.9,
-      "kwota": 337.0,
-      "przyrost": 169.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 1, 00:30 Aruban Division di Honor SV River Plate — SV La Fama",
-      "typ": "U 3.5",
-      "kurs": "2.14",
-      "procent": 61.4,
-      "kwota": 68.0,
-      "przyrost": 0.0,
+      "kurs": "2.72",
+      "procent": 55.7,
+      "kwota": 618.0,
+      "przyrost": 281.0,
       "alert": false
     }
   ]
