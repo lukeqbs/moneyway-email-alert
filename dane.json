@@ -1,7 +1,27 @@
 {
-  "aktualizacja_utc": "2026-12-02 11:44",
-  "liczba_zdarzen": 34,
+  "aktualizacja_utc": "2026-12-02 13:39",
+  "liczba_zdarzen": 31,
   "zdarzenia": [
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 3, 00:30 Brazilian Serie A Flamengo — Chapecoense",
+      "typ": "O 3.5",
+      "kurs": "1.61",
+      "procent": 96.9,
+      "kwota": 2078.0,
+      "przyrost": 1977.0,
+      "alert": true
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 2, 19:00 Other Competitions Soccer Sunderland U21 — Anderlecht (Res)",
+      "typ": "2",
+      "kurs": "1.98",
+      "procent": 93.6,
+      "kwota": 5853.0,
+      "przyrost": 1923.0,
+      "alert": true
+    },
     {
       "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 3, 00:30 Brazilian Serie A Flamengo — Chapecoense",
@@ -16,7 +36,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 2, 22:00 Chilean Cup OHiggins — Colo Colo",
       "typ": "U 2.5",
-      "kurs": "2.02",
+      "kurs": "2.04",
       "procent": 99.2,
       "kwota": 360.0,
       "przyrost": 0.0,
@@ -36,20 +56,10 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 3, 00:30 Brazilian Serie A Gremio — Mirassol",
       "typ": "U 3.5",
-      "kurs": "1.33",
-      "procent": 97.0,
-      "kwota": 116.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 2, 12:00 Azerbaijan Cup Neftchi Baku — Shafa Baku FC",
-      "typ": "1",
-      "kurs": "1.21",
-      "procent": 96.8,
-      "kwota": 16122.0,
-      "przyrost": 0.0,
+      "kurs": "1.32",
+      "procent": 97.5,
+      "kwota": 141.0,
+      "przyrost": 25.0,
       "alert": false
     },
     {
@@ -57,9 +67,9 @@
       "mecz": "Dec 2, 22:00 Paraguayan Primera Division Deportivo Recoleta — Sportivo Luqueno",
       "typ": "2",
       "kurs": "2.08",
-      "procent": 96.5,
-      "kwota": 1694.0,
-      "przyrost": 146.0,
+      "procent": 96.6,
+      "kwota": 1739.0,
+      "przyrost": 45.0,
       "alert": false
     },
     {
@@ -67,19 +77,29 @@
       "mecz": "Dec 2, 19:00 Bolivian Liga de Futbol Profesional Always Ready — Blooming Santa Cruz",
       "typ": "1",
       "kurs": "1.11",
-      "procent": 96.4,
-      "kwota": 642.0,
+      "procent": 96.6,
+      "kwota": 676.0,
+      "przyrost": 34.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 2, 12:00 Azerbaijan Cup Neftchi Baku — Shafa Baku FC",
+      "typ": "1 LIVE",
+      "kurs": "1.28",
+      "procent": 95.8,
+      "kwota": 27669.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 3, 00:30 Brazilian Serie A Vasco Da Gama — EC Vitoria Salvador",
+      "mecz": "Dec 3, 00:30 Brazilian Serie A Red Bull Bragantino — Fluminense",
       "typ": "O 2.5",
-      "kurs": "1.71",
-      "procent": 95.5,
-      "kwota": 710.0,
-      "przyrost": 16.0,
+      "kurs": "1.62",
+      "procent": 94.7,
+      "kwota": 174.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -93,30 +113,10 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 2, 10:00 Vietnamese V-League 2 Sai Gon — Than Quang Ninh FC",
-      "typ": "1 LIVE",
-      "kurs": "1.15",
-      "procent": 93.5,
-      "kwota": 2429.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 2, 19:00 Other Competitions Soccer Sunderland U21 — Anderlecht (Res)",
-      "typ": "2",
-      "kurs": "2.04",
-      "procent": 93.2,
-      "kwota": 3930.0,
-      "przyrost": 11.0,
-      "alert": false
-    },
-    {
       "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 2, 18:00 Swiss Cup Stade Lausanne-Ouchy — Sion",
       "typ": "2 HT",
-      "kurs": "2.5",
+      "kurs": "2.58",
       "procent": 93.1,
       "kwota": 127.0,
       "przyrost": 0.0,
@@ -129,16 +129,36 @@
       "kurs": "1.56",
       "procent": 92.8,
       "kwota": 575.0,
-      "przyrost": 3.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 2, 23:20 Colombian Primera A Once Caldas — Ind Medellin",
       "typ": "U 2.5",
-      "kurs": "1.8",
+      "kurs": "1.78",
       "procent": 92.8,
       "kwota": 129.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 2, 23:20 Colombian Primera A Once Caldas — Ind Medellin",
+      "typ": "O 1.5",
+      "kurs": "1.39",
+      "procent": 90.7,
+      "kwota": 96.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 3, 00:30 Brazilian Serie A Vasco Da Gama — EC Vitoria Salvador",
+      "typ": "O 2.5",
+      "kurs": "1.7",
+      "procent": 90.1,
+      "kwota": 710.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -146,8 +166,8 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 2, 18:30 Israeli Premier League Maccabi Haifa — Beitar Jerusalem",
       "typ": "O 2.5",
-      "kurs": "1.54",
-      "procent": 89.9,
+      "kurs": "1.53",
+      "procent": 89.8,
       "kwota": 109.0,
       "przyrost": 0.0,
       "alert": false
@@ -156,7 +176,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 2, 19:00 Bolivian Liga de Futbol Profesional Always Ready — Blooming Santa Cruz",
       "typ": "O 3.5",
-      "kurs": "1.72",
+      "kurs": "1.71",
       "procent": 89.1,
       "kwota": 399.0,
       "przyrost": 0.0,
@@ -166,39 +186,9 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 2, 19:00 Bolivian Liga de Futbol Profesional Always Ready — Blooming Santa Cruz",
       "typ": "O 2.5",
-      "kurs": "1.27",
+      "kurs": "1.28",
       "procent": 89.1,
       "kwota": 98.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 2, 10:00 Vietnamese V-League 2 Sai Gon — Than Quang Ninh FC",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.05",
-      "procent": 87.1,
-      "kwota": 691.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 3, 00:30 Brazilian Serie A Gremio — Mirassol",
-      "typ": "O 2.5",
-      "kurs": "2.1",
-      "procent": 85.7,
-      "kwota": 124.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 2, 10:00 Vietnamese V-League 2 Sanna Khanh Hoa — Ho Chi Minh City FC",
-      "typ": "2 LIVE",
-      "kurs": "1.15",
-      "procent": 82.8,
-      "kwota": 3744.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -214,12 +204,52 @@
     },
     {
       "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 3, 00:30 Brazilian Serie A Athletico-PR — Sao Paulo",
+      "mecz": "Dec 3, 00:30 Brazilian Serie A Gremio — Mirassol",
       "typ": "O 2.5",
-      "kurs": "2.02",
-      "procent": 78.8,
-      "kwota": 82.0,
+      "kurs": "2.1",
+      "procent": 81.6,
+      "kwota": 171.0,
+      "przyrost": 47.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 3, 00:30 Brazilian Serie A Athletico-PR — Sao Paulo",
+      "typ": "U 1.5",
+      "kurs": "3.6",
+      "procent": 80.8,
+      "kwota": 117.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 2, 18:00 Egyptian League Cup ZED FC — Wadi Degla",
+      "typ": "U 2.5",
+      "kurs": "1.54",
+      "procent": 79.8,
+      "kwota": 86.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 2, 12:00 Azerbaijan Cup FK Qabala — FK Sahdag Qusar",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.08",
+      "procent": 77.4,
+      "kwota": 571.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 3, 00:30 Brazilian Serie A Cruzeiro MG — Internacional",
+      "typ": "U 3.5",
+      "kurs": "1.68",
+      "procent": 75.4,
+      "kwota": 287.0,
+      "przyrost": 88.0,
       "alert": false
     },
     {
@@ -233,113 +263,53 @@
       "alert": false
     },
     {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 3, 00:30 Brazilian Serie A Cruzeiro MG — Internacional",
-      "typ": "U 3.5",
-      "kurs": "1.67",
-      "procent": 70.3,
-      "kwota": 199.0,
-      "przyrost": 71.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 2, 10:00 South Korean K2 League Seoul E-Land FC — Busan IPark",
-      "typ": "O 2.5 LIVE",
-      "kurs": "2.82",
-      "procent": 69.9,
-      "kwota": 2716.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 2, 23:00 Argentinian Cup Boca Juniors — CA Platense",
       "typ": "O 1.5",
-      "kurs": "1.51",
-      "procent": 68.3,
-      "kwota": 330.0,
+      "kurs": "1.47",
+      "procent": 69.7,
+      "kwota": 380.0,
       "przyrost": 50.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 3, 00:30 Brazilian Serie A Gremio — Mirassol",
-      "typ": "U 1.5",
-      "kurs": "3.55",
-      "procent": 67.8,
-      "kwota": 83.0,
-      "przyrost": 2.0,
       "alert": false
     },
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 3, 00:30 Brazilian Serie A Remo — Corinthians",
       "typ": "O 1.5",
-      "kurs": "1.39",
-      "procent": 66.8,
-      "kwota": 75.0,
-      "przyrost": 0.0,
+      "kurs": "1.38",
+      "procent": 67.6,
+      "kwota": 179.0,
+      "przyrost": 104.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 3, 00:30 Brazilian Serie A Flamengo — Chapecoense",
-      "typ": "O 3.5",
+      "mecz": "Dec 3, 00:30 Brazilian Serie A Red Bull Bragantino — Fluminense",
+      "typ": "U 3.5",
       "kurs": "1.6",
-      "procent": 63.0,
-      "kwota": 101.0,
+      "procent": 67.1,
+      "kwota": 169.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 3, 00:30 Brazilian Serie A Bahia — Atletico MG",
-      "typ": "U 3.5",
-      "kurs": "1.62",
-      "procent": 61.5,
-      "kwota": 129.0,
-      "przyrost": 64.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 3, 00:30 Brazilian Serie A Athletico-PR — Sao Paulo",
-      "typ": "U 3.5",
-      "kurs": "1.35",
-      "procent": 61.5,
-      "kwota": 68.0,
-      "przyrost": 2.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 2, 10:30 Paraguayan Reserves Guarani Asuncion (Res) — Sportivo Trinidense (Res)",
-      "typ": "O 3.5",
-      "kurs": "1.06",
-      "procent": 60.7,
-      "kwota": 129.0,
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 2, 18:00 Egyptian League Cup ZED FC — Wadi Degla",
+      "typ": "O 1.5",
+      "kurs": "1.53",
+      "procent": 63.8,
+      "kwota": 72.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 3, 00:30 Brazilian Serie A Vasco Da Gama — EC Vitoria Salvador",
-      "typ": "U 3.5",
-      "kurs": "1.52",
-      "procent": 57.2,
-      "kwota": 801.0,
-      "przyrost": 2.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 2, 10:00 South Korean K2 League Daegu Fc — Hwaseong FC",
-      "typ": "O 2.5 LIVE",
-      "kurs": "2.3",
-      "procent": 51.8,
-      "kwota": 2407.0,
-      "przyrost": 0.0,
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 3, 00:30 Brazilian Serie A Gremio — Mirassol",
+      "typ": "O 1.5",
+      "kurs": "1.37",
+      "procent": 60.8,
+      "kwota": 161.0,
+      "przyrost": 122.0,
       "alert": false
     }
   ]
