@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-03 18:35",
-  "liczba_zdarzen": 26,
+  "aktualizacja_utc": "2026-12-03 20:43",
+  "liczba_zdarzen": 22,
   "zdarzenia": [
     {
       "rynek": "1X2 (Pre)",
@@ -10,16 +10,6 @@
       "procent": 100.0,
       "kwota": 539.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 4, 15:15 Saudi Professional League Al Ahli — Al Faisaly ( KSA )",
-      "typ": "1",
-      "kurs": "1.25",
-      "procent": 99.5,
-      "kwota": 479.0,
-      "przyrost": 3.0,
       "alert": false
     },
     {
@@ -63,16 +53,6 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 4, 00:00 Bolivian Liga de Futbol Profesional Aurora — Club Independiente Petrolero",
-      "typ": "1",
-      "kurs": "1.57",
-      "procent": 97.5,
-      "kwota": 183.0,
-      "przyrost": 4.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 5, 04:00 Japanese J League Jef Utd Chiba — Kashima",
       "typ": "O 1.5",
@@ -109,7 +89,17 @@
       "kurs": "1.46",
       "procent": 96.9,
       "kwota": 224.0,
-      "przyrost": 4.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 4, 00:00 Bolivian Liga de Futbol Profesional Aurora — Club Independiente Petrolero",
+      "typ": "1",
+      "kurs": "1.59",
+      "procent": 96.7,
+      "kwota": 193.0,
+      "przyrost": 10.0,
       "alert": false
     },
     {
@@ -124,16 +114,6 @@
     },
     {
       "rynek": "1X2 (Pre)",
-      "mecz": "Dec 3, 19:00 Other Competitions Soccer Middlesbrough U21 — AS Monaco U21",
-      "typ": "2",
-      "kurs": "1.59",
-      "procent": 96.1,
-      "kwota": 1203.0,
-      "przyrost": 24.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
       "mecz": "Dec 5, 13:00 Qatari Stars League Qatar SC — Al-Wakra",
       "typ": "2",
       "kurs": "2.16",
@@ -143,30 +123,20 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 3, 17:30 Saudi Professional League Al-Hilal — Al Draih",
-      "typ": "1 LIVE",
-      "kurs": "1.11",
-      "procent": 90.8,
-      "kwota": 239525.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 3, 19:00 Bolivian Liga de Futbol Profesional San Antonio Bulo Bulo — CD Gualberto Villarroel",
-      "typ": "1 HT",
-      "kurs": "1.76",
-      "procent": 88.3,
-      "kwota": 138.0,
-      "przyrost": 0.0,
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 4, 15:15 Saudi Professional League Al Ahli — Al Faisaly ( KSA )",
+      "typ": "1",
+      "kurs": "1.26",
+      "procent": 94.5,
+      "kwota": 491.0,
+      "przyrost": 12.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 4, 01:00 Honduras Liga Nacional Estrella Roja — Real Espana",
       "typ": "U 2.5",
-      "kurs": "1.76",
+      "kurs": "1.82",
       "procent": 87.7,
       "kwota": 138.0,
       "przyrost": 0.0,
@@ -177,48 +147,38 @@
       "mecz": "Dec 5, 21:00 Chilean Primera Division Palestino — Everton De Vina",
       "typ": "O 2.5",
       "kurs": "1.7",
-      "procent": 83.5,
-      "kwota": 91.0,
+      "procent": 86.9,
+      "kwota": 119.0,
+      "przyrost": 28.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 3, 19:00 Other Competitions Soccer Middlesbrough U21 — AS Monaco U21",
+      "typ": "2 LIVE",
+      "kurs": "1.21",
+      "procent": 77.0,
+      "kwota": 4455.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 3, 18:00 Egyptian League Cup El Geish — Al Ittihad (EGY)",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.12",
-      "procent": 82.2,
-      "kwota": 800.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 4, 09:30 Japanese J League FC Tokyo — Kawasaki",
-      "typ": "O 3.5",
-      "kurs": "2.28",
-      "procent": 80.8,
-      "kwota": 148.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 3, 19:00 Bolivian Liga de Futbol Profesional San Antonio Bulo Bulo — CD Gualberto Villarroel",
-      "typ": "O 3.5",
-      "kurs": "1.77",
-      "procent": 78.4,
-      "kwota": 503.0,
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.66",
+      "procent": 74.2,
+      "kwota": 8536.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 3, 22:00 Paraguayan Primera Division Rubio Nu — Cerro Porteno",
-      "typ": "U 3.5",
-      "kurs": "1.46",
-      "procent": 77.0,
-      "kwota": 102.0,
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 3, 19:00 Bolivian Liga de Futbol Profesional San Antonio Bulo Bulo — CD Gualberto Villarroel",
+      "typ": "1 LIVE",
+      "kurs": "2.14",
+      "procent": 73.6,
+      "kwota": 14147.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -233,33 +193,33 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 3, 18:00 Egyptian League Cup El Geish — Al Ittihad (EGY)",
-      "typ": "X LIVE",
-      "kurs": "2.18",
-      "procent": 52.4,
-      "kwota": 1781.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 3, 17:30 Saudi Professional League Al-Hilal — Al Draih",
-      "typ": "U 2.5 LIVE",
-      "kurs": "2.26",
-      "procent": 51.1,
-      "kwota": 26034.0,
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 3, 22:00 Paraguayan Primera Division Rubio Nu — Cerro Porteno",
+      "typ": "U 3.5",
+      "kurs": "1.47",
+      "procent": 68.2,
+      "kwota": 102.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 3, 19:00 Bolivian Liga de Futbol Profesional San Antonio Bulo Bulo — CD Gualberto Villarroel",
+      "mecz": "Dec 3, 22:00 Paraguayan Primera Division Rubio Nu — Cerro Porteno",
       "typ": "U 2.5",
-      "kurs": "3.95",
-      "procent": 51.0,
-      "kwota": 57.0,
+      "kurs": "2.22",
+      "procent": 62.4,
+      "kwota": 63.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 4, 09:30 Japanese J League FC Tokyo — Kawasaki",
+      "typ": "U 3.5",
+      "kurs": "1.77",
+      "procent": 62.3,
+      "kwota": 250.0,
+      "przyrost": 215.0,
       "alert": false
     }
   ]
