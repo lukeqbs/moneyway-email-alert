@@ -1,17 +1,7 @@
 {
-  "aktualizacja_utc": "2026-12-03 01:39",
-  "liczba_zdarzen": 38,
+  "aktualizacja_utc": "2026-12-03 04:18",
+  "liczba_zdarzen": 19,
   "zdarzenia": [
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 3, 17:30 Saudi Professional League Al-Hilal — Al Draih",
-      "typ": "1",
-      "kurs": "1.2",
-      "procent": 97.6,
-      "kwota": 7578.0,
-      "przyrost": 3786.0,
-      "alert": true
-    },
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 3, 13:00 Qatari Stars League AL Shamal — AL Arabi (Qat)",
@@ -27,9 +17,9 @@
       "mecz": "Dec 3, 15:30 Qatari Stars League Al Ahli (QAT) — Al-Sadd",
       "typ": "O 2.5",
       "kurs": "1.28",
-      "procent": 98.2,
-      "kwota": 728.0,
-      "przyrost": 0.0,
+      "procent": 98.3,
+      "kwota": 794.0,
+      "przyrost": 66.0,
       "alert": false
     },
     {
@@ -54,11 +44,41 @@
     },
     {
       "rynek": "1X2 (Pre)",
+      "mecz": "Dec 3, 17:30 Saudi Professional League Al-Hilal — Al Draih",
+      "typ": "1",
+      "kurs": "1.2",
+      "procent": 97.6,
+      "kwota": 7825.0,
+      "przyrost": 247.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 3, 12:30 Jordan 1st Division Etihad Al Ramtha — Al Aqaba",
+      "typ": "O 1.5",
+      "kurs": "1.1",
+      "procent": 97.2,
+      "kwota": 201.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
       "mecz": "Dec 3, 19:00 Bolivian Liga de Futbol Profesional San Antonio Bulo Bulo — CD Gualberto Villarroel",
       "typ": "2",
-      "kurs": "3.95",
+      "kurs": "4.0",
       "procent": 97.2,
       "kwota": 115.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 5, 04:00 Japanese J League Jef Utd Chiba — Kashima",
+      "typ": "O 1.5",
+      "kurs": "1.27",
+      "procent": 97.1,
+      "kwota": 274.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -73,42 +93,52 @@
       "alert": false
     },
     {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 5, 01:30 Peruvian Primera Division Universitario de Deportes — Sport Huancayo",
+      "typ": "O 1.5",
+      "kurs": "1.24",
+      "procent": 97.1,
+      "kwota": 224.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 4, 15:30 Qatari Stars League Al Sailiya — Al-Duhail SC",
+      "typ": "O 1.5",
+      "kurs": "1.11",
+      "procent": 96.4,
+      "kwota": 237.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 4, 13:00 Qatari Stars League Al Shahaniya — Al Gharafa",
+      "typ": "O 1.5",
+      "kurs": "1.11",
+      "procent": 96.2,
+      "kwota": 158.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 4, 17:30 Saudi Professional League Al Nassr — Al-Quadisiya (KSA)",
       "typ": "1",
-      "kurs": "2.36",
-      "procent": 93.9,
-      "kwota": 144.0,
-      "przyrost": 0.0,
+      "kurs": "2.34",
+      "procent": 94.0,
+      "kwota": 146.0,
+      "przyrost": 2.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 3, 22:00 Paraguayan Primera Division Rubio Nu — Cerro Porteno",
       "typ": "2",
-      "kurs": "1.7",
+      "kurs": "1.74",
       "procent": 93.7,
       "kwota": 231.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 3, 00:30 Brazilian Serie A Flamengo — Chapecoense",
-      "typ": "1 LIVE",
-      "kurs": "1.25",
-      "procent": 93.6,
-      "kwota": 54773.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 3, 01:30 Colombian Primera A Atletico Nacional Medellin — Santa Fe",
-      "typ": "1 LIVE",
-      "kurs": "1.55",
-      "procent": 88.0,
-      "kwota": 5809.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -123,132 +153,12 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 3, 00:30 Brazilian Serie A Vasco Da Gama — EC Vitoria Salvador",
-      "typ": "1 LIVE",
-      "kurs": "1.05",
-      "procent": 86.3,
-      "kwota": 45202.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 3, 00:30 Brazilian Serie A Santos — Botafogo FR",
-      "typ": "1 LIVE",
-      "kurs": "1.02",
-      "procent": 86.2,
-      "kwota": 86222.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 3, 00:30 Brazilian Serie A Red Bull Bragantino — Fluminense",
-      "typ": "1 LIVE",
-      "kurs": "1.73",
-      "procent": 85.4,
-      "kwota": 197311.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 3, 00:30 Brazilian Serie A Athletico-PR — Sao Paulo",
-      "typ": "1 LIVE",
-      "kurs": "2.04",
-      "procent": 84.0,
-      "kwota": 114379.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 3, 00:30 Brazilian Serie A Bahia — Atletico MG",
-      "typ": "1 LIVE",
-      "kurs": "2.66",
-      "procent": 78.4,
-      "kwota": 50257.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 3, 00:30 Brazilian Serie A Gremio — Mirassol",
-      "typ": "1 LIVE",
-      "kurs": "2.26",
-      "procent": 76.5,
-      "kwota": 77793.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 3, 00:30 Brazilian Serie A Remo — Corinthians",
-      "typ": "2 LIVE",
-      "kurs": "2.18",
-      "procent": 74.7,
-      "kwota": 75646.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 3, 00:30 Bolivian Liga de Futbol Profesional Oriente Petrolero — Bolivar",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.92",
-      "procent": 72.6,
-      "kwota": 3779.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 3, 00:30 Bolivian Liga de Futbol Profesional Oriente Petrolero — Bolivar",
-      "typ": "2 LIVE",
-      "kurs": "1.27",
-      "procent": 71.7,
-      "kwota": 13979.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 3, 00:30 Brazilian Serie A Red Bull Bragantino — Fluminense",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.45",
-      "procent": 71.7,
-      "kwota": 12234.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 3, 00:30 Brazilian Serie A SE Palmeiras — Coritiba",
-      "typ": "1 LIVE",
-      "kurs": "2.02",
-      "procent": 69.3,
-      "kwota": 120457.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 3, 01:00 Copa centroamericana CS Cartagines — LD Alajuelense",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.28",
-      "procent": 68.6,
-      "kwota": 1571.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 3, 00:30 Brazilian Serie A Cruzeiro MG — Internacional",
-      "typ": "U 2.5 LIVE",
-      "kurs": "2.3",
-      "procent": 66.3,
-      "kwota": 26970.0,
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 4, 01:00 Honduras Liga Nacional Estrella Roja — Real Espana",
+      "typ": "O 1.5",
+      "kurs": "1.26",
+      "procent": 75.0,
+      "kwota": 326.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -257,19 +167,9 @@
       "mecz": "Dec 3, 21:30 Argentinian Primera Division Reserves CA Independiente (Res) — Boca Juniors Reserves",
       "typ": "O 1.5",
       "kurs": "1.44",
-      "procent": 66.2,
-      "kwota": 202.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 3, 01:00 Copa centroamericana CS Cartagines — LD Alajuelense",
-      "typ": "X LIVE",
-      "kurs": "2.68",
-      "procent": 65.2,
-      "kwota": 472.0,
-      "przyrost": 0.0,
+      "procent": 66.5,
+      "kwota": 205.0,
+      "przyrost": 3.0,
       "alert": false
     },
     {
@@ -283,102 +183,12 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 3, 00:30 Brazilian Serie A Athletico-PR — Sao Paulo",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.28",
-      "procent": 63.9,
-      "kwota": 9543.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 3, 00:30 Brazilian Serie A Gremio — Mirassol",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.19",
-      "procent": 63.2,
-      "kwota": 13041.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 3, 16:00 Bahraini Premier Al-Ittifaq Maqaba — Sitra",
       "typ": "O 1.5",
-      "kurs": "1.35",
+      "kurs": "1.36",
       "procent": 63.1,
       "kwota": 258.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 3, 00:30 Brazilian Serie A Vasco Da Gama — EC Vitoria Salvador",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.18",
-      "procent": 60.4,
-      "kwota": 13932.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 3, 00:30 Brazilian Serie A Remo — Corinthians",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.15",
-      "procent": 59.9,
-      "kwota": 3267.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 3, 00:30 Brazilian Serie A SE Palmeiras — Coritiba",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.29",
-      "procent": 59.2,
-      "kwota": 9746.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 3, 00:30 Brazilian Serie A Flamengo — Chapecoense",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.53",
-      "procent": 58.4,
-      "kwota": 3443.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 3, 01:30 Colombian Primera A Atletico Nacional Medellin — Santa Fe",
-      "typ": "O 2.5 LIVE",
-      "kurs": "2.1",
-      "procent": 57.6,
-      "kwota": 868.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 3, 00:30 Brazilian Serie A Cruzeiro MG — Internacional",
-      "typ": "1 LIVE",
-      "kurs": "5.3",
-      "procent": 57.1,
-      "kwota": 101842.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 3, 00:30 Brazilian Serie A Bahia — Atletico MG",
-      "typ": "U 2.5 LIVE",
-      "kurs": "5.4",
-      "procent": 54.1,
-      "kwota": 3274.0,
       "przyrost": 0.0,
       "alert": false
     }
