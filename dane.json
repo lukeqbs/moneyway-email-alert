@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-03 11:56",
-  "liczba_zdarzen": 40,
+  "aktualizacja_utc": "2026-12-03 14:05",
+  "liczba_zdarzen": 50,
   "zdarzenia": [
     {
       "rynek": "1X2 (Pre)",
@@ -8,8 +8,18 @@
       "typ": "1",
       "kurs": "1.22",
       "procent": 95.3,
-      "kwota": 31524.0,
-      "przyrost": 12972.0,
+      "kwota": 34419.0,
+      "przyrost": 2895.0,
+      "alert": true
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 3, 14:45 Saudi Professional League Al-Taawoun Buraidah — Abha",
+      "typ": "U 3.5",
+      "kurs": "1.3",
+      "procent": 90.7,
+      "kwota": 1311.0,
+      "przyrost": 1217.0,
       "alert": true
     },
     {
@@ -20,66 +30,6 @@
       "procent": 100.0,
       "kwota": 539.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 3, 13:00 Qatari Stars League AL Shamal — AL Arabi (Qat)",
-      "typ": "O 1.5",
-      "kurs": "1.13",
-      "procent": 100.0,
-      "kwota": 240.0,
-      "przyrost": 4.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 3, 12:00 Zambian Super Division Kansanshi — Power Dynamos",
-      "typ": "X HT",
-      "kurs": "1.95",
-      "procent": 100.0,
-      "kwota": 150.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 3, 13:00 Qatari Stars League AL Shamal — AL Arabi (Qat)",
-      "typ": "U 3.5",
-      "kurs": "1.92",
-      "procent": 99.8,
-      "kwota": 196.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 3, 14:45 Saudi Professional League Al-Taawoun Buraidah — Abha",
-      "typ": "U 2.5",
-      "kurs": "1.93",
-      "procent": 98.9,
-      "kwota": 308.0,
-      "przyrost": 182.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 3, 12:30 Jordan 1st Division Etihad Al Ramtha — Al Aqaba",
-      "typ": "O 1.5",
-      "kurs": "1.07",
-      "procent": 98.4,
-      "kwota": 367.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 3, 14:40 Saudi Professional League Al-Shabab (KSA) — Al-Ettifaq",
-      "typ": "O 2.5",
-      "kurs": "1.6",
-      "procent": 97.9,
-      "kwota": 3038.0,
-      "przyrost": 36.0,
       "alert": false
     },
     {
@@ -119,7 +69,7 @@
       "kurs": "1.27",
       "procent": 97.7,
       "kwota": 105.0,
-      "przyrost": 6.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -133,13 +83,13 @@
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 3, 09:30 Bangalore Super Division League FC Agniputhra — Sporting Club Bengaluru",
-      "typ": "O 1.5",
-      "kurs": "1.07",
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 3, 14:40 Saudi Professional League Al-Shabab (KSA) — Al-Ettifaq",
+      "typ": "O 2.5",
+      "kurs": "1.6",
       "procent": 97.3,
-      "kwota": 166.0,
-      "przyrost": 0.0,
+      "kwota": 3223.0,
+      "przyrost": 185.0,
       "alert": false
     },
     {
@@ -173,6 +123,16 @@
       "alert": false
     },
     {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 3, 18:00 Egyptian League Cup El Geish — Al Ittihad (EGY)",
+      "typ": "X",
+      "kurs": "2.6",
+      "procent": 96.9,
+      "kwota": 617.0,
+      "przyrost": 313.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 4, 15:30 Qatari Stars League Al Sailiya — Al-Duhail SC",
       "typ": "O 1.5",
@@ -180,16 +140,6 @@
       "procent": 96.4,
       "kwota": 237.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 3, 17:30 Saudi Professional League Al-Hilal — Al Draih",
-      "typ": "O 1.5",
-      "kurs": "1.13",
-      "procent": 96.4,
-      "kwota": 124.0,
-      "przyrost": 25.0,
       "alert": false
     },
     {
@@ -214,12 +164,22 @@
     },
     {
       "rynek": "1X2 (Pre)",
-      "mecz": "Dec 3, 22:00 Paraguayan Primera Division Rubio Nu — Cerro Porteno",
-      "typ": "2",
-      "kurs": "1.68",
-      "procent": 94.5,
-      "kwota": 395.0,
-      "przyrost": 161.0,
+      "mecz": "Dec 4, 00:00 Bolivian Liga de Futbol Profesional Aurora — Club Independiente Petrolero",
+      "typ": "1",
+      "kurs": "1.45",
+      "procent": 95.6,
+      "kwota": 102.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 3, 12:30 Jordan 1st Division Etihad Al Ramtha — Al Aqaba",
+      "typ": "1 LIVE",
+      "kurs": "1.19",
+      "procent": 94.6,
+      "kwota": 2631.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -234,11 +194,31 @@
     },
     {
       "rynek": "1X2 (Pre)",
-      "mecz": "Dec 3, 18:00 Egyptian League Cup El Geish — Al Ittihad (EGY)",
-      "typ": "X",
-      "kurs": "2.62",
-      "procent": 93.9,
-      "kwota": 304.0,
+      "mecz": "Dec 3, 22:00 Paraguayan Primera Division Rubio Nu — Cerro Porteno",
+      "typ": "2",
+      "kurs": "1.67",
+      "procent": 93.5,
+      "kwota": 453.0,
+      "przyrost": 58.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 4, 09:30 Japanese J League FC Tokyo — Kawasaki",
+      "typ": "1",
+      "kurs": "1.73",
+      "procent": 93.1,
+      "kwota": 277.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 3, 15:30 Qatari Stars League Al Ahli (QAT) — Al-Sadd",
+      "typ": "2 HT",
+      "kurs": "1.77",
+      "procent": 92.6,
+      "kwota": 175.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -246,9 +226,19 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 3, 15:30 Qatari Stars League Al Ahli (QAT) — Al-Sadd",
       "typ": "O 2.5",
-      "kurs": "1.29",
-      "procent": 93.4,
+      "kurs": "1.26",
+      "procent": 91.1,
       "kwota": 816.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 3, 23:00 Uruguayan Primera Division Liverpool Montevideo — Penarol",
+      "typ": "O 1.5",
+      "kurs": "1.6",
+      "procent": 89.9,
+      "kwota": 108.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -256,130 +246,240 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 3, 17:30 Saudi Professional League Al-Hilal — Al Draih",
       "typ": "U 3.5",
-      "kurs": "1.94",
-      "procent": 91.8,
-      "kwota": 404.0,
-      "przyrost": 0.0,
+      "kurs": "1.91",
+      "procent": 89.8,
+      "kwota": 502.0,
+      "przyrost": 98.0,
       "alert": false
     },
     {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 3, 14:45 Saudi Professional League Al-Taawoun Buraidah — Abha",
-      "typ": "U 3.5",
-      "kurs": "1.36",
-      "procent": 90.2,
-      "kwota": 94.0,
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 3, 12:30 Egyptian 2nd Division Kahraba Ismailia — Haras El Hodood",
+      "typ": "1 LIVE",
+      "kurs": "1.31",
+      "procent": 89.4,
+      "kwota": 5491.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 3, 10:30 Paraguayan Reserves Deportivo Recoleta (Res) — CS Luqueno (Res)",
+      "mecz": "Dec 3, 12:30 Egyptian 2nd Division Pharco FC — Ismaily",
       "typ": "1 LIVE",
-      "kurs": "1.05",
-      "procent": 83.2,
-      "kwota": 762.0,
+      "kurs": "1.02",
+      "procent": 88.9,
+      "kwota": 4195.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 4, 01:00 Honduras Liga Nacional Estrella Roja — Real Espana",
+      "typ": "U 2.5",
+      "kurs": "1.81",
+      "procent": 87.7,
+      "kwota": 138.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 3, 17:30 Saudi Professional League Al-Hilal — Al Draih",
+      "typ": "O 1.5",
+      "kurs": "1.14",
+      "procent": 86.9,
+      "kwota": 124.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 3, 21:00 Guatemalan Liga Nacional Deportivo San Pedro — Deportivo Mixco",
+      "typ": "O 1.5",
+      "kurs": "1.37",
+      "procent": 86.7,
+      "kwota": 366.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 3, 12:30 Jordan 1st Division Alhashemyya — Al Sareeh",
+      "typ": "2 LIVE",
+      "kurs": "1.18",
+      "procent": 86.1,
+      "kwota": 4842.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 3, 12:30 Egyptian 2nd Division Team FC — Al Nasr Cairo",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.44",
+      "procent": 81.6,
+      "kwota": 1298.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 3, 12:30 Jordan 1st Division Ma'an — Al Sarhan",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.67",
+      "procent": 79.1,
+      "kwota": 1894.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 3, 14:40 Saudi Professional League Al-Shabab (KSA) — Al-Ettifaq",
+      "typ": "2 HT",
+      "kurs": "4.1",
+      "procent": 77.5,
+      "kwota": 124.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 3, 12:30 Jordan 1st Division Jerash SC — Amman",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.13",
+      "procent": 74.8,
+      "kwota": 690.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 3, 12:45 UAE Arabian Gulf League Al Wahda (Abu Dhabi) — Al Wasl",
+      "typ": "2 LIVE",
+      "kurs": "1.44",
+      "procent": 73.0,
+      "kwota": 6847.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 3, 13:05 Omani Professional League Dhufar — Al Shabab",
+      "typ": "2 LIVE",
+      "kurs": "2.42",
+      "procent": 72.7,
+      "kwota": 479.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 3, 13:05 Omani Professional League Dhufar — Al Shabab",
+      "typ": "O 2.5 LIVE",
+      "kurs": "6.0",
+      "procent": 69.5,
+      "kwota": 72.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 3, 13:00 Qatari Stars League AL Shamal — AL Arabi (Qat)",
+      "typ": "1 LIVE",
+      "kurs": "2.4",
+      "procent": 66.7,
+      "kwota": 3407.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 3, 14:45 Saudi Professional League Al-Taawoun Buraidah — Abha",
+      "typ": "O 2.5",
+      "kurs": "2.24",
+      "procent": 65.8,
+      "kwota": 2292.0,
+      "przyrost": 2288.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 3, 17:30 Saudi Professional League Al-Hilal — Al Draih",
+      "typ": "O 2.5",
+      "kurs": "1.43",
+      "procent": 62.8,
+      "kwota": 127.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 3, 12:30 Egyptian 2nd Division Pharco FC — Ismaily",
+      "typ": "U 2.5 LIVE",
+      "kurs": "2.34",
+      "procent": 59.2,
+      "kwota": 1615.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 3, 12:45 UAE Arabian Gulf League Al Wahda (Abu Dhabi) — Al Wasl",
+      "typ": "O 2.5 LIVE",
+      "kurs": "2.28",
+      "procent": 57.5,
+      "kwota": 4132.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 3, 12:30 Jordan 1st Division Jerash SC — Amman",
+      "typ": "1 LIVE",
+      "kurs": "1.24",
+      "procent": 57.4,
+      "kwota": 698.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 3, 13:00 Qatari Stars League AL Shamal — AL Arabi (Qat)",
+      "typ": "O 2.5 LIVE",
+      "kurs": "3.3",
+      "procent": 56.6,
+      "kwota": 873.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 3, 15:30 Qatari Stars League Al Ahli (QAT) — Al-Sadd",
+      "typ": "U 3.5",
+      "kurs": "2.46",
+      "procent": 54.6,
+      "kwota": 89.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 3, 15:20 Omani Professional League Fanja — Al Seeb",
-      "typ": "O 2.5",
-      "kurs": "2.18",
-      "procent": 80.9,
-      "kwota": 89.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 3, 12:30 Egyptian 2nd Division Team FC — Al Nasr Cairo",
-      "typ": "2 HT",
-      "kurs": "3.15",
-      "procent": 80.0,
-      "kwota": 394.0,
-      "przyrost": 207.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 3, 09:30 Bangalore Super Division League FC Agniputhra — Sporting Club Bengaluru",
-      "typ": "O 3.5",
-      "kurs": "1.05",
-      "procent": 78.2,
-      "kwota": 137.0,
-      "przyrost": 0.0,
+      "typ": "U 2.5",
+      "kurs": "1.8",
+      "procent": 54.4,
+      "kwota": 135.0,
+      "przyrost": 114.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 3, 10:30 Paraguayan Reserves Deportivo Recoleta (Res) — CS Luqueno (Res)",
+      "mecz": "Dec 3, 12:30 Egyptian 2nd Division Kahraba Ismailia — Haras El Hodood",
       "typ": "O 2.5 LIVE",
-      "kurs": "1.44",
-      "procent": 77.7,
-      "kwota": 1280.0,
+      "kurs": "7.2",
+      "procent": 53.6,
+      "kwota": 186.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 3, 12:30 Jordan 1st Division Al Ahli Amman — Sahl Houran",
-      "typ": "U 3.5",
-      "kurs": "1.29",
-      "procent": 74.2,
-      "kwota": 88.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 3, 12:45 UAE Arabian Gulf League Al Wahda (Abu Dhabi) — Al Wasl",
-      "typ": "U 3.5",
-      "kurs": "1.58",
-      "procent": 72.9,
-      "kwota": 129.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 3, 12:45 UAE Arabian Gulf League Al Wahda (Abu Dhabi) — Al Wasl",
-      "typ": "O 2.5",
-      "kurs": "1.66",
-      "procent": 72.2,
-      "kwota": 120.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 3, 12:30 Egyptian 2nd Division El Mansurah — El Seka Elhadeed",
-      "typ": "U 3.5",
-      "kurs": "1.21",
-      "procent": 71.8,
-      "kwota": 110.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 3, 17:30 Saudi Professional League Al-Hilal — Al Draih",
-      "typ": "O 2.5",
-      "kurs": "1.41",
-      "procent": 62.8,
-      "kwota": 127.0,
-      "przyrost": 43.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 3, 12:30 Jordan 1st Division Etihad Al Ramtha — Al Aqaba",
-      "typ": "O 3.5",
-      "kurs": "1.53",
-      "procent": 62.1,
-      "kwota": 158.0,
-      "przyrost": 55.0,
       "alert": false
     },
     {
@@ -389,14 +489,14 @@
       "kurs": "1.6",
       "procent": 53.1,
       "kwota": 76.0,
-      "przyrost": 3.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 3, 16:00 Bahraini Premier Al-Ittifaq Maqaba — Sitra",
       "typ": "U 2.5",
-      "kurs": "1.98",
+      "kurs": "1.97",
       "procent": 52.1,
       "kwota": 67.0,
       "przyrost": 0.0,
