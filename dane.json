@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-04 10:16",
-  "liczba_zdarzen": 34,
+  "aktualizacja_utc": "2026-12-04 11:21",
+  "liczba_zdarzen": 32,
   "zdarzenia": [
     {
       "rynek": "1X2 (Pre)",
@@ -9,7 +9,7 @@
       "kurs": "1.87",
       "procent": 100.0,
       "kwota": 540.0,
-      "przyrost": 1.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -19,6 +19,16 @@
       "kurs": "1.75",
       "procent": 100.0,
       "kwota": 406.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 4, 12:30 Egyptian 2nd Division FC Masar — Delta United",
+      "typ": "U 3.5",
+      "kurs": "1.43",
+      "procent": 100.0,
+      "kwota": 244.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -34,11 +44,11 @@
     },
     {
       "rynek": "1X2 (Pre)",
-      "mecz": "Dec 4, 10:30 Paraguayan Reserves Sportivo Ameliano (Res) — Libertad Asuncion (Res)",
+      "mecz": "Dec 5, 10:30 Paraguayan Reserves Sportivo Ameliano (Res) — Libertad Asuncion (Res)",
       "typ": "1",
-      "kurs": "5.8",
-      "procent": 99.8,
-      "kwota": 137.0,
+      "kurs": "2.52",
+      "procent": 99.9,
+      "kwota": 143.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -58,8 +68,8 @@
       "typ": "O 2.5",
       "kurs": "1.65",
       "procent": 98.4,
-      "kwota": 226.0,
-      "przyrost": 2.0,
+      "kwota": 236.0,
+      "przyrost": 10.0,
       "alert": false
     },
     {
@@ -79,14 +89,14 @@
       "kurs": "1.14",
       "procent": 97.8,
       "kwota": 140.0,
-      "przyrost": 5.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 6, 00:00 Colombian Primera A Atletico Bucaramanga — Millonarios",
       "typ": "O 1.5",
-      "kurs": "1.4",
+      "kurs": "1.37",
       "procent": 97.7,
       "kwota": 380.0,
       "przyrost": 0.0,
@@ -114,42 +124,12 @@
     },
     {
       "rynek": "1X2 (Pre)",
-      "mecz": "Dec 4, 12:45 UAE Arabian Gulf League Ajman Club — United FC",
-      "typ": "1",
-      "kurs": "2.12",
-      "procent": 96.8,
-      "kwota": 261.0,
-      "przyrost": 9.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 4, 13:00 Qatari Stars League Al Shahaniya — Al Gharafa",
-      "typ": "O 1.5",
-      "kurs": "1.14",
-      "procent": 96.7,
-      "kwota": 240.0,
-      "przyrost": 32.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
       "mecz": "Dec 5, 13:00 Qatari Stars League Qatar SC — Al-Wakra",
       "typ": "2",
-      "kurs": "1.98",
+      "kurs": "2.02",
       "procent": 96.5,
       "kwota": 244.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 4, 15:15 Saudi Professional League Al Ahli — Al Faisaly ( KSA )",
-      "typ": "1",
-      "kurs": "1.26",
-      "procent": 95.9,
-      "kwota": 3694.0,
-      "przyrost": 598.0,
       "alert": false
     },
     {
@@ -159,6 +139,26 @@
       "kurs": "1.35",
       "procent": 95.7,
       "kwota": 143.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 4, 15:15 Saudi Professional League Al Ahli — Al Faisaly ( KSA )",
+      "typ": "1",
+      "kurs": "1.26",
+      "procent": 95.6,
+      "kwota": 3715.0,
+      "przyrost": 21.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 4, 12:30 Egyptian 2nd Division Baladeyet Al-Mahalla — Dayrout",
+      "typ": "O 2.5",
+      "kurs": "1.98",
+      "procent": 95.3,
+      "kwota": 492.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -173,42 +173,42 @@
       "alert": false
     },
     {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 4, 15:00 Bahraini Premier Al Khalidiyah — Malkiya",
+      "typ": "1",
+      "kurs": "1.15",
+      "procent": 93.5,
+      "kwota": 621.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 4, 12:30 Egyptian 2nd Division FC Masar — Delta United",
+      "typ": "U 2.5",
+      "kurs": "2.1",
+      "procent": 87.3,
+      "kwota": 121.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 5, 21:00 Chilean Primera Division Palestino — Everton De Vina",
       "typ": "O 2.5",
-      "kurs": "1.66",
+      "kurs": "1.68",
       "procent": 87.1,
       "kwota": 122.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 4, 12:30 Egyptian 2nd Division Maleyeit Kafr El Zayiat — Telecom Egypt SC",
-      "typ": "U 2.5",
-      "kurs": "1.33",
-      "procent": 80.7,
-      "kwota": 206.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 4, 15:15 Saudi Professional League Al Ahli — Al Faisaly ( KSA )",
-      "typ": "U 3.5",
-      "kurs": "1.92",
-      "procent": 79.1,
-      "kwota": 2272.0,
-      "przyrost": 97.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 4, 08:30 Indonesian Liga 3 Bojonegoro FC — Persiba Bantul",
-      "typ": "1 LIVE",
-      "kurs": "1.04",
-      "procent": 78.5,
-      "kwota": 126.0,
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 4, 12:00 Thai League 1 Rayong FC — Sukhothai",
+      "typ": "2 HT",
+      "kurs": "3.9",
+      "procent": 85.2,
+      "kwota": 98.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -216,29 +216,29 @@
       "rynek": "1X2 (LIVE)",
       "mecz": "Dec 4, 10:00 Israeli Liga Alef Nord Jerusalem — Maccabi Yavne",
       "typ": "2 LIVE",
-      "kurs": "1.24",
-      "procent": 78.3,
-      "kwota": 407.0,
-      "przyrost": 0.0,
+      "kurs": "1.07",
+      "procent": 84.7,
+      "kwota": 1218.0,
+      "przyrost": 811.0,
       "alert": false
     },
     {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 4, 15:00 Bahraini Premier Al Khalidiyah — Malkiya",
-      "typ": "1 HT",
-      "kurs": "1.51",
-      "procent": 75.0,
-      "kwota": 108.0,
-      "przyrost": 0.0,
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 4, 09:30 Japanese J League FC Tokyo — Kawasaki",
+      "typ": "1 LIVE",
+      "kurs": "1.18",
+      "procent": 84.5,
+      "kwota": 161087.0,
+      "przyrost": 114472.0,
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 4, 10:00 Israeli Liga Alef Nord Jerusalem — Maccabi Yavne",
-      "typ": "U 2.5 LIVE",
-      "kurs": "2.26",
-      "procent": 73.7,
-      "kwota": 74.0,
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 4, 12:00 Thai League 1 Rayong FC — Sukhothai",
+      "typ": "U 3.5",
+      "kurs": "1.46",
+      "procent": 80.0,
+      "kwota": 80.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -247,49 +247,59 @@
       "mecz": "Dec 4, 12:55 Saudi Professional League Al-Khaleej Saihat — Al-Ittihad",
       "typ": "U 3.5",
       "kurs": "1.64",
-      "procent": 73.3,
-      "kwota": 92.0,
-      "przyrost": 0.0,
+      "procent": 77.4,
+      "kwota": 161.0,
+      "przyrost": 69.0,
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 4, 08:30 Indonesian Liga 3 Tri Brata Rafflesia FC — Gresik United",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.28",
-      "procent": 72.3,
-      "kwota": 1128.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 4, 09:30 Japanese J League FC Tokyo — Kawasaki",
-      "typ": "1 LIVE",
-      "kurs": "2.1",
-      "procent": 70.1,
-      "kwota": 46615.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 4, 08:30 Indonesian Liga 3 Persipa Pati — Persinga Ngawi",
-      "typ": "O 2.5 LIVE",
-      "kurs": "3.55",
-      "procent": 68.4,
-      "kwota": 224.0,
-      "przyrost": 0.0,
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 4, 15:15 Saudi Professional League Al Ahli — Al Faisaly ( KSA )",
+      "typ": "U 3.5",
+      "kurs": "1.93",
+      "procent": 77.1,
+      "kwota": 2337.0,
+      "przyrost": 65.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 4, 09:30 Japanese J League FC Tokyo — Kawasaki",
       "typ": "U 2.5 LIVE",
-      "kurs": "1.51",
-      "procent": 62.8,
-      "kwota": 11185.0,
+      "kurs": "1.05",
+      "procent": 75.7,
+      "kwota": 49501.0,
+      "przyrost": 38316.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 4, 15:00 Bahraini Premier Al Khalidiyah — Malkiya",
+      "typ": "1 HT",
+      "kurs": "1.54",
+      "procent": 75.0,
+      "kwota": 108.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 4, 11:00 Vietnamese V-League Ho Chi Minh City — Nam Dinh",
+      "typ": "U 2.5 LIVE",
+      "kurs": "8.4",
+      "procent": 69.7,
+      "kwota": 110.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 4, 10:00 Israeli Liga Alef Nord Jerusalem — Maccabi Yavne",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.73",
+      "procent": 60.6,
+      "kwota": 173.0,
+      "przyrost": 99.0,
       "alert": false
     },
     {
@@ -303,42 +313,12 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 4, 08:30 Indonesian Liga 3 Persipa Pati — Persinga Ngawi",
-      "typ": "2 LIVE",
-      "kurs": "4.7",
-      "procent": 55.1,
-      "kwota": 846.0,
-      "przyrost": 584.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 4, 08:30 Indonesian Super League Bali Utd Pusam — PSM Makassar",
-      "typ": "O 2.5 LIVE",
-      "kurs": "2.88",
-      "procent": 54.4,
-      "kwota": 11839.0,
-      "przyrost": 10061.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 4, 08:30 Indonesian Super League Bali Utd Pusam — PSM Makassar",
-      "typ": "X LIVE",
-      "kurs": "1.47",
-      "procent": 53.7,
-      "kwota": 19631.0,
-      "przyrost": 19068.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 4, 08:30 Indonesian Liga 3 Persikota Tangerang — Batavia FC",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.03",
-      "procent": 50.1,
-      "kwota": 157.0,
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 4, 12:30 Egyptian 2nd Division Baladeyet Al-Mahalla — Dayrout",
+      "typ": "U 3.5",
+      "kurs": "1.35",
+      "procent": 53.1,
+      "kwota": 91.0,
       "przyrost": 0.0,
       "alert": false
     }
