@@ -1,34 +1,24 @@
 {
-  "aktualizacja_utc": "2026-12-04 22:09",
-  "liczba_zdarzen": 22,
+  "aktualizacja_utc": "2026-12-04 23:06",
+  "liczba_zdarzen": 20,
   "zdarzenia": [
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 4, 21:00 Colombian Primera B Envigado — Real Cartagena",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.11",
-      "procent": 93.7,
-      "kwota": 4680.0,
-      "przyrost": 4540.0,
-      "alert": true
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 4, 20:30 Paraguayan Primera Division Olimpia — Sportivo San Lorenzo",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.17",
-      "procent": 87.0,
-      "kwota": 11489.0,
-      "przyrost": 9150.0,
-      "alert": true
-    },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 5, 05:00 Japanese J League 2 Kofu — Tosu",
       "typ": "U 3.5",
-      "kurs": "1.38",
+      "kurs": "1.37",
       "procent": 100.0,
-      "kwota": 293.0,
+      "kwota": 295.0,
+      "przyrost": 2.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 5, 05:00 Japanese J League Tokyo-V — Kyoto",
+      "typ": "O 2.5",
+      "kurs": "2.36",
+      "procent": 100.0,
+      "kwota": 123.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -48,18 +38,8 @@
       "typ": "2",
       "kurs": "1.89",
       "procent": 99.5,
-      "kwota": 538.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 5, 06:00 Japanese J League Nagasaki — Shimizu",
-      "typ": "O 1.5",
-      "kurs": "1.43",
-      "procent": 98.8,
-      "kwota": 150.0,
-      "przyrost": 39.0,
+      "kwota": 539.0,
+      "przyrost": 1.0,
       "alert": false
     },
     {
@@ -124,6 +104,16 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 5, 01:30 Peruvian Primera Division Universitario de Deportes — Sport Huancayo",
+      "typ": "O 1.5",
+      "kurs": "1.28",
+      "procent": 97.1,
+      "kwota": 451.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 5, 07:00 Indonesian U20 Persik Kediri U20 — Persebaya Surabaya U20",
       "typ": "U 1.5",
       "kurs": "1.25",
@@ -136,9 +126,49 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 5, 13:00 Qatari Stars League Qatar SC — Al-Wakra",
       "typ": "2",
-      "kurs": "2.08",
+      "kurs": "2.06",
       "procent": 96.7,
       "kwota": 261.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 4, 22:00 Friendlies Women's International Argentina (W) — Uruguay (W)",
+      "typ": "1 LIVE",
+      "kurs": "1.02",
+      "procent": 93.8,
+      "kwota": 33321.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 5, 04:00 Japanese J League Jef Utd Chiba — Kashima",
+      "typ": "O 2.5",
+      "kurs": "1.85",
+      "procent": 86.8,
+      "kwota": 325.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 5, 01:30 Peruvian Primera Division Universitario de Deportes — Sport Huancayo",
+      "typ": "U 3.5",
+      "kurs": "1.43",
+      "procent": 86.1,
+      "kwota": 451.0,
+      "przyrost": 110.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 5, 21:00 Chilean Primera Division Palestino — Everton De Vina",
+      "typ": "O 2.5",
+      "kurs": "1.64",
+      "procent": 84.6,
+      "kwota": 147.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -147,79 +177,29 @@
       "mecz": "Dec 5, 05:00 Japanese J League 3 Matsumoto — Kochi United",
       "typ": "U 2.5",
       "kurs": "1.78",
-      "procent": 95.7,
+      "procent": 78.9,
       "kwota": 220.0,
-      "przyrost": 21.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 5, 01:30 Peruvian Primera Division Universitario de Deportes — Sport Huancayo",
-      "typ": "U 3.5",
-      "kurs": "1.42",
-      "procent": 94.2,
-      "kwota": 341.0,
-      "przyrost": 130.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 5, 21:00 Chilean Primera Division Palestino — Everton De Vina",
-      "typ": "O 2.5",
-      "kurs": "1.68",
-      "procent": 85.7,
-      "kwota": 147.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 4, 23:00 Paraguayan Primera Division Guarani (Par) — Sportivo Trinidense",
-      "typ": "U 3.5",
-      "kurs": "1.36",
-      "procent": 85.2,
-      "kwota": 92.0,
-      "przyrost": 2.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 4, 22:00 Friendlies Women's International Argentina (W) — Uruguay (W)",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.26",
+      "procent": 72.6,
+      "kwota": 9638.0,
+      "przyrost": 9443.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 4, 23:00 Paraguayan Primera Division Guarani (Par) — Sportivo Trinidense",
       "typ": "U 2.5 LIVE",
-      "kurs": "1.8",
-      "procent": 79.7,
-      "kwota": 764.0,
+      "kurs": "1.97",
+      "procent": 59.4,
+      "kwota": 4988.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 5, 01:30 Peruvian Primera Division Universitario de Deportes — Sport Huancayo",
-      "typ": "U 2.5",
-      "kurs": "2.08",
-      "procent": 76.8,
-      "kwota": 514.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 4, 21:00 Colombian Primera B Envigado — Real Cartagena",
-      "typ": "X LIVE",
-      "kurs": "2.18",
-      "procent": 62.4,
-      "kwota": 2976.0,
-      "przyrost": 1105.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 4, 20:30 Paraguayan Primera Division Olimpia — Sportivo San Lorenzo",
-      "typ": "2 LIVE",
-      "kurs": "1.57",
-      "procent": 56.3,
-      "kwota": 14091.0,
-      "przyrost": 13764.0,
       "alert": false
     }
   ]
