@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-04 05:16",
-  "liczba_zdarzen": 15,
+  "aktualizacja_utc": "2026-12-04 06:24",
+  "liczba_zdarzen": 21,
   "zdarzenia": [
     {
       "rynek": "1X2 (Pre)",
@@ -29,16 +29,6 @@
       "kurs": "1.18",
       "procent": 98.5,
       "kwota": 393.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 4, 15:15 Saudi Professional League Al Ahli — Al Faisaly ( KSA )",
-      "typ": "O 2.5",
-      "kurs": "1.49",
-      "procent": 98.3,
-      "kwota": 113.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -93,12 +83,52 @@
       "alert": false
     },
     {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 4, 08:30 Indonesian Super League Bali Utd Pusam — PSM Makassar",
+      "typ": "O 1.5",
+      "kurs": "1.18",
+      "procent": 96.4,
+      "kwota": 252.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 4, 15:30 Qatari Stars League Al Sailiya — Al-Duhail SC",
+      "typ": "O 1.5",
+      "kurs": "1.11",
+      "procent": 96.4,
+      "kwota": 237.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 5, 13:00 Qatari Stars League Qatar SC — Al-Wakra",
       "typ": "2",
-      "kurs": "2.16",
+      "kurs": "1.98",
       "procent": 96.0,
-      "kwota": 216.0,
+      "kwota": 217.0,
+      "przyrost": 1.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 4, 12:40 Saudi Professional League NEOM Sports Club — Al-Kholood Club",
+      "typ": "1",
+      "kurs": "1.7",
+      "procent": 95.6,
+      "kwota": 196.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 4, 12:55 Saudi Professional League Al-Khaleej Saihat — Al-Ittihad",
+      "typ": "2",
+      "kurs": "1.71",
+      "procent": 95.3,
+      "kwota": 175.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -106,10 +136,30 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 4, 15:15 Saudi Professional League Al Ahli — Al Faisaly ( KSA )",
       "typ": "1",
-      "kurs": "1.27",
-      "procent": 94.9,
-      "kwota": 1699.0,
+      "kurs": "1.26",
+      "procent": 95.2,
+      "kwota": 1905.0,
+      "przyrost": 206.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 4, 15:15 Saudi Professional League Al Ahli — Al Faisaly ( KSA )",
+      "typ": "1 HT",
+      "kurs": "1.68",
+      "procent": 90.9,
+      "kwota": 110.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 4, 15:15 Saudi Professional League Al Ahli — Al Faisaly ( KSA )",
+      "typ": "O 2.5",
+      "kurs": "1.48",
+      "procent": 90.2,
+      "kwota": 130.0,
+      "przyrost": 17.0,
       "alert": false
     },
     {
@@ -126,10 +176,20 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 4, 09:30 Japanese J League FC Tokyo — Kawasaki",
       "typ": "U 2.5",
-      "kurs": "2.8",
+      "kurs": "2.82",
       "procent": 71.2,
       "kwota": 356.0,
-      "przyrost": 85.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 4, 15:15 Saudi Professional League Al Ahli — Al Faisaly ( KSA )",
+      "typ": "O 3.5",
+      "kurs": "2.28",
+      "procent": 65.4,
+      "kwota": 463.0,
+      "przyrost": 194.0,
       "alert": false
     },
     {
@@ -137,18 +197,18 @@
       "mecz": "Dec 4, 09:30 Japanese J League FC Tokyo — Kawasaki",
       "typ": "U 3.5",
       "kurs": "1.73",
-      "procent": 62.1,
+      "procent": 58.0,
       "kwota": 450.0,
-      "przyrost": 133.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 4, 15:15 Saudi Professional League Al Ahli — Al Faisaly ( KSA )",
-      "typ": "O 3.5",
-      "kurs": "2.22",
+      "mecz": "Dec 4, 17:30 Saudi Professional League Al Nassr — Al-Quadisiya (KSA)",
+      "typ": "U 3.5",
+      "kurs": "1.84",
       "procent": 53.8,
-      "kwota": 269.0,
+      "kwota": 63.0,
       "przyrost": 0.0,
       "alert": false
     }
