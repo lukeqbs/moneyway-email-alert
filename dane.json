@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-03 22:24",
-  "liczba_zdarzen": 25,
+  "aktualizacja_utc": "2026-12-04 00:15",
+  "liczba_zdarzen": 23,
   "zdarzenia": [
     {
       "rynek": "1X2 (Pre)",
@@ -9,6 +9,16 @@
       "kurs": "1.86",
       "procent": 100.0,
       "kwota": 539.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 4, 15:15 Saudi Professional League Al Ahli — Al Faisaly ( KSA )",
+      "typ": "O 2.5",
+      "kurs": "1.43",
+      "procent": 100.0,
+      "kwota": 113.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -28,15 +38,15 @@
       "typ": "1",
       "kurs": "1.44",
       "procent": 98.5,
-      "kwota": 281.0,
-      "przyrost": 0.0,
+      "kwota": 294.0,
+      "przyrost": 13.0,
       "alert": false
     },
     {
       "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 6, 00:15 Colombian Primera A Atletico Bucaramanga — Millonarios",
+      "mecz": "Dec 6, 00:00 Colombian Primera A Atletico Bucaramanga — Millonarios",
       "typ": "O 1.5",
-      "kurs": "1.41",
+      "kurs": "1.37",
       "procent": 97.7,
       "kwota": 380.0,
       "przyrost": 0.0,
@@ -93,23 +103,13 @@
       "alert": false
     },
     {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 3, 23:00 Uruguayan Primera Division Liverpool Montevideo — Penarol",
-      "typ": "X HT",
-      "kurs": "2.0",
-      "procent": 96.8,
-      "kwota": 206.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 4, 15:15 Saudi Professional League Al Ahli — Al Faisaly ( KSA )",
       "typ": "1",
       "kurs": "1.25",
-      "procent": 96.3,
-      "kwota": 934.0,
-      "przyrost": 443.0,
+      "procent": 96.2,
+      "kwota": 939.0,
+      "przyrost": 5.0,
       "alert": false
     },
     {
@@ -127,8 +127,48 @@
       "mecz": "Dec 4, 17:30 Saudi Professional League Al Nassr — Al-Quadisiya (KSA)",
       "typ": "1",
       "kurs": "2.34",
-      "procent": 95.2,
-      "kwota": 287.0,
+      "procent": 95.5,
+      "kwota": 321.0,
+      "przyrost": 34.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 5, 21:00 Chilean Primera Division Palestino — Everton De Vina",
+      "typ": "O 2.5",
+      "kurs": "1.66",
+      "procent": 87.1,
+      "kwota": 122.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 4, 00:00 Argentinian Primera Division Reserves Talleres Cordoba (Res) — River Plate (Res)",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.62",
+      "procent": 85.7,
+      "kwota": 677.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 4, 00:00 Bolivian Liga de Futbol Profesional Aurora — Club Independiente Petrolero",
+      "typ": "1 LIVE",
+      "kurs": "1.62",
+      "procent": 81.2,
+      "kwota": 1325.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 4, 00:00 Bolivian Liga de Futbol Profesional Aurora — Club Independiente Petrolero",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.74",
+      "procent": 79.6,
+      "kwota": 1051.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -136,100 +176,20 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 4, 01:00 Honduras Liga Nacional Estrella Roja — Real Espana",
       "typ": "U 2.5",
-      "kurs": "1.85",
-      "procent": 87.7,
-      "kwota": 138.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 5, 21:00 Chilean Primera Division Palestino — Everton De Vina",
-      "typ": "O 2.5",
-      "kurs": "1.65",
-      "procent": 87.1,
-      "kwota": 122.0,
-      "przyrost": 3.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 3, 22:00 Paraguayan Primera Division Rubio Nu — Cerro Porteno",
-      "typ": "2 LIVE",
-      "kurs": "1.24",
-      "procent": 85.1,
-      "kwota": 29420.0,
-      "przyrost": 0.0,
+      "kurs": "1.82",
+      "procent": 74.5,
+      "kwota": 184.0,
+      "przyrost": 46.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 3, 21:00 Guatemalan Liga Nacional Deportivo San Pedro — Deportivo Mixco",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.55",
-      "procent": 78.6,
-      "kwota": 8801.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 3, 21:30 Argentinian Primera Division Reserves CA Independiente (Res) — Boca Juniors Reserves",
-      "typ": "2 LIVE",
-      "kurs": "1.15",
-      "procent": 77.5,
-      "kwota": 2301.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 3, 23:00 Uruguayan Primera Division Liverpool Montevideo — Penarol",
-      "typ": "U 2.5",
-      "kurs": "1.49",
-      "procent": 77.2,
-      "kwota": 281.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 3, 21:00 Chilean Cup Coquimbo Unido — Universidad de Chile",
       "typ": "U 2.5 LIVE",
-      "kurs": "1.45",
-      "procent": 75.2,
-      "kwota": 43567.0,
+      "kurs": "2.54",
+      "procent": 71.8,
+      "kwota": 16948.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 3, 22:00 Paraguayan Primera Division Rubio Nu — Cerro Porteno",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.39",
-      "procent": 74.4,
-      "kwota": 9039.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 3, 21:00 Chilean Cup Coquimbo Unido — Universidad de Chile",
-      "typ": "2 LIVE",
-      "kurs": "1.49",
-      "procent": 71.6,
-      "kwota": 12250.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 4, 09:30 Japanese J League FC Tokyo — Kawasaki",
-      "typ": "U 3.5",
-      "kurs": "1.77",
-      "procent": 65.6,
-      "kwota": 290.0,
-      "przyrost": 40.0,
       "alert": false
     },
     {
@@ -237,18 +197,38 @@
       "mecz": "Dec 4, 09:30 Japanese J League FC Tokyo — Kawasaki",
       "typ": "U 2.5",
       "kurs": "2.88",
-      "procent": 64.4,
-      "kwota": 217.0,
+      "procent": 68.9,
+      "kwota": 265.0,
+      "przyrost": 48.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 3, 23:00 Uruguayan Primera Division Liverpool Montevideo — Penarol",
+      "typ": "1 LIVE",
+      "kurs": "4.3",
+      "procent": 67.8,
+      "kwota": 63376.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 3, 21:30 Argentinian Primera Division Reserves CA Independiente (Res) — Boca Juniors Reserves",
-      "typ": "U 2.5 LIVE",
-      "kurs": "4.3",
-      "procent": 52.9,
-      "kwota": 2133.0,
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 4, 09:30 Japanese J League FC Tokyo — Kawasaki",
+      "typ": "U 3.5",
+      "kurs": "1.76",
+      "procent": 56.5,
+      "kwota": 290.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 4, 00:00 Argentinian Primera Division Reserves Talleres Cordoba (Res) — River Plate (Res)",
+      "typ": "1 LIVE",
+      "kurs": "2.28",
+      "procent": 51.4,
+      "kwota": 127.0,
       "przyrost": 0.0,
       "alert": false
     }
