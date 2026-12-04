@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-04 04:02",
-  "liczba_zdarzen": 16,
+  "aktualizacja_utc": "2026-12-04 05:16",
+  "liczba_zdarzen": 15,
   "zdarzenia": [
     {
       "rynek": "1X2 (Pre)",
@@ -23,32 +23,22 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 4, 15:15 Saudi Professional League Al Ahli — Al Faisaly ( KSA )",
-      "typ": "O 2.5",
-      "kurs": "1.43",
-      "procent": 100.0,
-      "kwota": 113.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 4, 08:30 Indonesian Super League Bali Utd Pusam — PSM Makassar",
-      "typ": "1",
-      "kurs": "1.44",
-      "procent": 98.6,
-      "kwota": 322.0,
-      "przyrost": 15.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 5, 15:25 UAE Arabian Gulf League Al Sharjah — Al-Khaleej Khor Fakkan",
       "typ": "O 1.5",
       "kurs": "1.18",
       "procent": 98.5,
       "kwota": 393.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 4, 15:15 Saudi Professional League Al Ahli — Al Faisaly ( KSA )",
+      "typ": "O 2.5",
+      "kurs": "1.49",
+      "procent": 98.3,
+      "kwota": 113.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -66,7 +56,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 4, 17:30 Saudi Professional League Al Nassr — Al-Quadisiya (KSA)",
       "typ": "O 1.5",
-      "kurs": "1.13",
+      "kurs": "1.14",
       "procent": 97.7,
       "kwota": 135.0,
       "przyrost": 0.0,
@@ -84,19 +74,9 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 5, 04:00 Japanese J League Jef Utd Chiba — Kashima",
-      "typ": "O 1.5",
-      "kurs": "1.29",
-      "procent": 97.3,
-      "kwota": 291.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 4, 20:30 Paraguayan Primera Division Olimpia — Sportivo San Lorenzo",
       "typ": "O 1.5",
-      "kurs": "1.12",
+      "kurs": "1.13",
       "procent": 97.1,
       "kwota": 258.0,
       "przyrost": 0.0,
@@ -124,11 +104,11 @@
     },
     {
       "rynek": "1X2 (Pre)",
-      "mecz": "Dec 4, 17:30 Saudi Professional League Al Nassr — Al-Quadisiya (KSA)",
+      "mecz": "Dec 4, 15:15 Saudi Professional League Al Ahli — Al Faisaly ( KSA )",
       "typ": "1",
-      "kurs": "2.34",
-      "procent": 95.4,
-      "kwota": 335.0,
+      "kurs": "1.27",
+      "procent": 94.9,
+      "kwota": 1699.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -146,20 +126,30 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 4, 09:30 Japanese J League FC Tokyo — Kawasaki",
       "typ": "U 2.5",
-      "kurs": "2.86",
-      "procent": 69.4,
-      "kwota": 271.0,
-      "przyrost": 6.0,
+      "kurs": "2.8",
+      "procent": 71.2,
+      "kwota": 356.0,
+      "przyrost": 85.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 4, 09:30 Japanese J League FC Tokyo — Kawasaki",
       "typ": "U 3.5",
-      "kurs": "1.74",
-      "procent": 57.3,
-      "kwota": 317.0,
-      "przyrost": 24.0,
+      "kurs": "1.73",
+      "procent": 62.1,
+      "kwota": 450.0,
+      "przyrost": 133.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 4, 15:15 Saudi Professional League Al Ahli — Al Faisaly ( KSA )",
+      "typ": "O 3.5",
+      "kurs": "2.22",
+      "procent": 53.8,
+      "kwota": 269.0,
+      "przyrost": 0.0,
       "alert": false
     }
   ]
