@@ -1,17 +1,7 @@
 {
-  "aktualizacja_utc": "2026-12-04 19:08",
-  "liczba_zdarzen": 17,
+  "aktualizacja_utc": "2026-12-04 20:16",
+  "liczba_zdarzen": 15,
   "zdarzenia": [
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 4, 17:30 South African Premier Division Marumo Gallants FC — Chippa Utd",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.01",
-      "procent": 94.8,
-      "kwota": 12463.0,
-      "przyrost": 7251.0,
-      "alert": true
-    },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 5, 10:30 Paraguayan Reserves Sportivo Ameliano (Res) — Libertad Asuncion (Res)",
@@ -53,6 +43,16 @@
       "alert": false
     },
     {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 5, 06:00 Japanese J League Nagasaki — Shimizu",
+      "typ": "O 1.5",
+      "kurs": "1.42",
+      "procent": 98.3,
+      "kwota": 111.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 5, 05:00 Japanese J League 2 Sapporo — Albirex Niigata",
       "typ": "U 2.5",
@@ -66,7 +66,7 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 6, 06:00 Japanese J League G-Osaka — Yokohama FM",
       "typ": "2",
-      "kurs": "2.98",
+      "kurs": "3.05",
       "procent": 98.1,
       "kwota": 500.0,
       "przyrost": 0.0,
@@ -76,20 +76,10 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 4, 23:00 Paraguayan Primera Division Guarani (Par) — Sportivo Trinidense",
       "typ": "X",
-      "kurs": "3.45",
+      "kurs": "3.4",
       "procent": 98.1,
-      "kwota": 102.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 6, 00:00 Colombian Primera A Atletico Bucaramanga — Millonarios",
-      "typ": "O 1.5",
-      "kurs": "1.44",
-      "procent": 97.7,
-      "kwota": 380.0,
-      "przyrost": 0.0,
+      "kwota": 105.0,
+      "przyrost": 3.0,
       "alert": false
     },
     {
@@ -106,20 +96,20 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 5, 13:00 Qatari Stars League Qatar SC — Al-Wakra",
       "typ": "2",
-      "kurs": "2.06",
+      "kurs": "2.08",
       "procent": 96.7,
       "kwota": 261.0,
-      "przyrost": 17.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 5, 05:00 Japanese J League 3 Matsumoto — Kochi United",
       "typ": "U 2.5",
-      "kurs": "1.98",
-      "procent": 94.7,
-      "kwota": 176.0,
-      "przyrost": 0.0,
+      "kurs": "1.78",
+      "procent": 95.3,
+      "kwota": 199.0,
+      "przyrost": 23.0,
       "alert": false
     },
     {
@@ -133,43 +123,33 @@
       "alert": false
     },
     {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 5, 01:30 Peruvian Primera Division Universitario de Deportes — Sport Huancayo",
+      "typ": "U 3.5",
+      "kurs": "1.42",
+      "procent": 81.7,
+      "kwota": 94.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 5, 01:30 Peruvian Primera Division Universitario de Deportes — Sport Huancayo",
       "typ": "U 2.5",
       "kurs": "2.02",
-      "procent": 82.9,
+      "procent": 80.2,
       "kwota": 240.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 4, 17:30 Saudi Professional League Al Nassr — Al-Quadisiya (KSA)",
-      "typ": "1 LIVE",
-      "kurs": "1.29",
-      "procent": 78.7,
-      "kwota": 110542.0,
-      "przyrost": 81804.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 4, 17:30 Saudi Professional League Al Nassr — Al-Quadisiya (KSA)",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.35",
-      "procent": 74.0,
-      "kwota": 20487.0,
-      "przyrost": 17862.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 4, 17:30 South African Premier Division Marumo Gallants FC — Chippa Utd",
-      "typ": "X LIVE",
-      "kurs": "1.52",
-      "procent": 59.9,
-      "kwota": 2870.0,
-      "przyrost": 2256.0,
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 4, 20:30 Paraguayan Primera Division Olimpia — Sportivo San Lorenzo",
+      "typ": "O 3.5",
+      "kurs": "1.93",
+      "procent": 57.9,
+      "kwota": 122.0,
+      "przyrost": 0.0,
       "alert": false
     }
   ]
