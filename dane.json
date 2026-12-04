@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-04 02:44",
-  "liczba_zdarzen": 18,
+  "aktualizacja_utc": "2026-12-04 04:02",
+  "liczba_zdarzen": 16,
   "zdarzenia": [
     {
       "rynek": "1X2 (Pre)",
@@ -9,6 +9,16 @@
       "kurs": "1.86",
       "procent": 100.0,
       "kwota": 539.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 6, 21:00 Chilean Primera Division Universidad de Chile — Union La Calera",
+      "typ": "1",
+      "kurs": "1.92",
+      "procent": 100.0,
+      "kwota": 119.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -23,6 +33,16 @@
       "alert": false
     },
     {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 4, 08:30 Indonesian Super League Bali Utd Pusam — PSM Makassar",
+      "typ": "1",
+      "kurs": "1.44",
+      "procent": 98.6,
+      "kwota": 322.0,
+      "przyrost": 15.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 5, 15:25 UAE Arabian Gulf League Al Sharjah — Al-Khaleej Khor Fakkan",
       "typ": "O 1.5",
@@ -30,16 +50,6 @@
       "procent": 98.5,
       "kwota": 393.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 4, 08:30 Indonesian Super League Bali Utd Pusam — PSM Makassar",
-      "typ": "1",
-      "kurs": "1.44",
-      "procent": 98.5,
-      "kwota": 307.0,
-      "przyrost": 13.0,
       "alert": false
     },
     {
@@ -94,21 +104,11 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 5, 01:30 Peruvian Primera Division Universitario de Deportes — Sport Huancayo",
+      "mecz": "Dec 5, 05:00 Japanese J League Tokyo-V — Kyoto",
       "typ": "O 1.5",
-      "kurs": "1.24",
-      "procent": 97.1,
+      "kurs": "1.45",
+      "procent": 96.9,
       "kwota": 224.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 6, 21:00 Chilean Primera Division OHiggins — Coquimbo Unido",
-      "typ": "1",
-      "kurs": "1.83",
-      "procent": 96.0,
-      "kwota": 500.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -124,22 +124,12 @@
     },
     {
       "rynek": "1X2 (Pre)",
-      "mecz": "Dec 4, 15:15 Saudi Professional League Al Ahli — Al Faisaly ( KSA )",
-      "typ": "1",
-      "kurs": "1.26",
-      "procent": 95.7,
-      "kwota": 1597.0,
-      "przyrost": 658.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
       "mecz": "Dec 4, 17:30 Saudi Professional League Al Nassr — Al-Quadisiya (KSA)",
       "typ": "1",
       "kurs": "2.34",
       "procent": 95.4,
       "kwota": 335.0,
-      "przyrost": 14.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -156,20 +146,10 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 4, 09:30 Japanese J League FC Tokyo — Kawasaki",
       "typ": "U 2.5",
-      "kurs": "2.88",
-      "procent": 68.9,
-      "kwota": 265.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 4, 01:00 Honduras Liga Nacional Estrella Roja — Real Espana",
-      "typ": "1 LIVE",
-      "kurs": "1.35",
-      "procent": 58.1,
-      "kwota": 14989.0,
-      "przyrost": 0.0,
+      "kurs": "2.86",
+      "procent": 69.4,
+      "kwota": 271.0,
+      "przyrost": 6.0,
       "alert": false
     },
     {
@@ -177,9 +157,9 @@
       "mecz": "Dec 4, 09:30 Japanese J League FC Tokyo — Kawasaki",
       "typ": "U 3.5",
       "kurs": "1.74",
-      "procent": 56.8,
-      "kwota": 293.0,
-      "przyrost": 3.0,
+      "procent": 57.3,
+      "kwota": 317.0,
+      "przyrost": 24.0,
       "alert": false
     }
   ]
