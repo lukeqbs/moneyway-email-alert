@@ -1,14 +1,24 @@
 {
-  "aktualizacja_utc": "2026-12-05 09:46",
-  "liczba_zdarzen": 37,
+  "aktualizacja_utc": "2026-12-05 10:43",
+  "liczba_zdarzen": 33,
   "zdarzenia": [
     {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 6, 05:00 Japanese J League Hiroshima — Kobe",
+      "typ": "O 1.5",
+      "kurs": "1.22",
+      "procent": 100.0,
+      "kwota": 286.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "1X2 (Pre)",
-      "mecz": "Dec 6, 15:30 Swiss Super League Lausanne — Sion",
-      "typ": "2",
-      "kurs": "1.9",
-      "procent": 99.5,
-      "kwota": 538.0,
+      "mecz": "Dec 5, 10:30 Paraguayan Reserves Sportivo Ameliano (Res) — Libertad Asuncion (Res)",
+      "typ": "1",
+      "kurs": "2.52",
+      "procent": 99.9,
+      "kwota": 143.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -17,8 +27,18 @@
       "mecz": "Dec 5, 12:00 Indonesian Super League Garudayaksa FC — Pusamania Borneo FC",
       "typ": "2",
       "kurs": "2.6",
+      "procent": 99.6,
+      "kwota": 446.0,
+      "przyrost": 57.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 6, 15:30 Swiss Super League Lausanne — Sion",
+      "typ": "2",
+      "kurs": "1.9",
       "procent": 99.5,
-      "kwota": 389.0,
+      "kwota": 538.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -36,7 +56,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 6, 00:00 Salvadoran Primera Division Internacional Santa Tecla — CD Luis Angel Firpo",
       "typ": "O 3.5",
-      "kurs": "3.65",
+      "kurs": "3.5",
       "procent": 99.1,
       "kwota": 654.0,
       "przyrost": 0.0,
@@ -73,33 +93,13 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 5, 11:00 Thai League 1 Chonburi — Rasi Salai United FC",
-      "typ": "1",
-      "kurs": "1.38",
-      "procent": 98.5,
-      "kwota": 1113.0,
-      "przyrost": 415.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 6, 06:00 Japanese J League G-Osaka — Yokohama FM",
-      "typ": "2",
-      "kurs": "3.05",
-      "procent": 98.0,
-      "kwota": 500.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 6, 05:00 South Korean K1 League Jeonbuk Motors — Incheon Utd",
       "typ": "O 2.5",
-      "kurs": "1.8",
-      "procent": 97.9,
-      "kwota": 803.0,
-      "przyrost": 0.0,
+      "kurs": "1.81",
+      "procent": 98.0,
+      "kwota": 823.0,
+      "przyrost": 20.0,
       "alert": false
     },
     {
@@ -110,6 +110,16 @@
       "procent": 97.9,
       "kwota": 540.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 5, 11:00 Thai League 1 Chonburi — Rasi Salai United FC",
+      "typ": "1",
+      "kurs": "1.36",
+      "procent": 97.8,
+      "kwota": 1767.0,
+      "przyrost": 654.0,
       "alert": false
     },
     {
@@ -143,23 +153,23 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 5, 12:00 Thai League 1 Bangkok Utd — Pattani FC",
-      "typ": "1",
-      "kurs": "1.25",
-      "procent": 97.4,
-      "kwota": 684.0,
-      "przyrost": 7.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 6, 00:00 Colombian Primera A Atletico Bucaramanga — Millonarios",
       "typ": "O 1.5",
       "kurs": "1.44",
       "procent": 97.3,
       "kwota": 417.0,
-      "przyrost": 2.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 6, 06:00 Japanese J League G-Osaka — Yokohama FM",
+      "typ": "2",
+      "kurs": "3.05",
+      "procent": 97.2,
+      "kwota": 500.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -169,6 +179,16 @@
       "kurs": "1.34",
       "procent": 97.2,
       "kwota": 200.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 5, 10:00 Vietnamese V-League 2 Dai Hoc Van Hien — Dong Tam Long An",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.16",
+      "procent": 97.1,
+      "kwota": 2345.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -183,43 +203,33 @@
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 6, 20:00 Bolivian Liga de Futbol Profesional Always Ready — CD Gualberto Villarroel",
-      "typ": "O 1.5",
-      "kurs": "1.02",
-      "procent": 96.7,
-      "kwota": 545.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 5, 11:00 Vietnamese V-League 2 PVF-Cong An Nhan Dan — Thai Nguyen",
       "typ": "1",
-      "kurs": "1.68",
-      "procent": 96.3,
-      "kwota": 308.0,
-      "przyrost": 61.0,
+      "kurs": "1.75",
+      "procent": 96.9,
+      "kwota": 430.0,
+      "przyrost": 122.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
-      "mecz": "Dec 5, 12:45 Omani Professional League Ibri — Bahla",
-      "typ": "2",
-      "kurs": "2.18",
-      "procent": 95.4,
-      "kwota": 291.0,
+      "mecz": "Dec 5, 11:00 Friendlies Women's International Azerbaijan (W) — Saudi Arabia Women",
+      "typ": "1",
+      "kurs": "1.13",
+      "procent": 96.3,
+      "kwota": 344.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
-      "mecz": "Dec 5, 21:00 Guatemalan Liga Nacional Xelaju — Guastatoya",
+      "mecz": "Dec 5, 12:00 Thai League 1 Bangkok Utd — Pattani FC",
       "typ": "1",
-      "kurs": "1.36",
-      "procent": 94.6,
-      "kwota": 549.0,
-      "przyrost": 9.0,
+      "kurs": "1.22",
+      "procent": 95.7,
+      "kwota": 728.0,
+      "przyrost": 44.0,
       "alert": false
     },
     {
@@ -229,6 +239,16 @@
       "kurs": "1.29",
       "procent": 94.4,
       "kwota": 178.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 5, 21:00 Guatemalan Liga Nacional Xelaju — Guastatoya",
+      "typ": "1",
+      "kurs": "1.36",
+      "procent": 94.2,
+      "kwota": 549.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -253,23 +273,33 @@
       "alert": false
     },
     {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 5, 10:00 Vietnamese V-League Hoang Anh Gia Lai — Truong Tuoi Dong Nai",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.71",
+      "procent": 90.1,
+      "kwota": 150.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 5, 11:00 Friendlies Women's International Azerbaijan (W) — Saudi Arabia Women",
       "typ": "O 2.5",
-      "kurs": "1.4",
+      "kurs": "1.37",
       "procent": 89.3,
       "kwota": 100.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 5, 08:00 Indonesian U20 PSIS Semarang U20 — Persib Bandung U20",
-      "typ": "2 LIVE",
-      "kurs": "1.36",
-      "procent": 81.4,
-      "kwota": 1097.0,
-      "przyrost": 969.0,
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 5, 13:30 South African Premier Division Golden Arrows — Kruger United FC",
+      "typ": "U 2.5",
+      "kurs": "1.75",
+      "procent": 86.8,
+      "kwota": 235.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -283,93 +313,23 @@
       "alert": false
     },
     {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 5, 11:00 Thai League 1 Chonburi — Rasi Salai United FC",
+      "typ": "1 HT",
+      "kurs": "1.81",
+      "procent": 74.3,
+      "kwota": 74.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "1X2 (LIVE)",
       "mecz": "Dec 5, 08:45 Malaysian A1 Semi-Pro League Malaysia University — Negeri Sembilan FC II",
-      "typ": "2 LIVE",
-      "kurs": "1.09",
-      "procent": 77.0,
-      "kwota": 98.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 5, 08:00 Philippines PFL Davao Aguilas FC — Dynamic Herb Cebu FC",
-      "typ": "O 2.5 LIVE",
-      "kurs": "3.35",
-      "procent": 72.8,
-      "kwota": 3978.0,
-      "przyrost": 2759.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 5, 08:30 Indonesian Liga 3 PSN Ngada — Perseden Denpasar",
-      "typ": "1 LIVE",
-      "kurs": "3.95",
-      "procent": 72.7,
-      "kwota": 358.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 5, 08:45 Malaysian A1 Semi-Pro League Malaysia University — Negeri Sembilan FC II",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.1",
-      "procent": 64.8,
-      "kwota": 76.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 5, 08:30 Vietnamese V-League 2 Lam Dong — Hung Yen",
-      "typ": "2 LIVE",
-      "kurs": "1.19",
-      "procent": 60.7,
-      "kwota": 481.0,
-      "przyrost": 251.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 5, 08:00 Philippines PFL Davao Aguilas FC — Dynamic Herb Cebu FC",
       "typ": "X LIVE",
-      "kurs": "1.33",
-      "procent": 60.4,
-      "kwota": 1354.0,
-      "przyrost": 1041.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 5, 08:30 Uzbekistan 1st Division Fardu Ferghana — Olimpik Mobiuz",
-      "typ": "2 LIVE",
-      "kurs": "5.1",
-      "procent": 54.5,
-      "kwota": 1125.0,
-      "przyrost": 686.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 5, 08:30 Uzbekistan 1st Division Fardu Ferghana — Olimpik Mobiuz",
-      "typ": "O 2.5 LIVE",
-      "kurs": "16.5",
-      "procent": 54.2,
-      "kwota": 378.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 5, 08:30 Indonesian Liga 3 PSN Ngada — Perseden Denpasar",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.07",
-      "procent": 50.6,
-      "kwota": 155.0,
-      "przyrost": 0.0,
+      "kurs": "1.1",
+      "procent": 61.1,
+      "kwota": 481.0,
+      "przyrost": 480.0,
       "alert": false
     }
   ]
