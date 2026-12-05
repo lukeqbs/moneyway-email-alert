@@ -1,84 +1,24 @@
 {
-  "aktualizacja_utc": "2026-12-05 06:43",
-  "liczba_zdarzen": 52,
+  "aktualizacja_utc": "2026-12-05 08:00",
+  "liczba_zdarzen": 30,
   "zdarzenia": [
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 5, 05:00 Japanese J League 2 Kofu — Tosu",
-      "typ": "2 LIVE",
-      "kurs": "1.01",
-      "procent": 93.1,
-      "kwota": 13061.0,
-      "przyrost": 7088.0,
-      "alert": true
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 5, 05:00 Japanese J League Tokyo-V — Kyoto",
-      "typ": "1 LIVE",
-      "kurs": "1.32",
-      "procent": 92.8,
-      "kwota": 147488.0,
-      "przyrost": 143486.0,
-      "alert": true
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 5, 05:00 South Korean K1 League Gimcheon Sangmu — Pohang Steelers",
-      "typ": "1 LIVE",
-      "kurs": "1.03",
-      "procent": 92.4,
-      "kwota": 52191.0,
-      "przyrost": 10820.0,
-      "alert": true
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 5, 05:00 South Korean K1 League FC Anyang — Gwangju FC",
-      "typ": "1 LIVE",
-      "kurs": "1.22",
-      "procent": 91.5,
-      "kwota": 41849.0,
-      "przyrost": 6631.0,
-      "alert": true
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 5, 05:00 Japanese J League 3 Sagamihara — Thespakusatsu Gunma",
-      "typ": "1 LIVE",
-      "kurs": "1.57",
-      "procent": 91.0,
-      "kwota": 6438.0,
-      "przyrost": 1237.0,
-      "alert": true
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 5, 05:00 Japanese J League 3 FC Gifu — Mio Biwako Shiga",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.01",
-      "procent": 88.2,
-      "kwota": 4985.0,
-      "przyrost": 4919.0,
-      "alert": true
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 5, 05:00 South Korean K1 League Jeju Utd — Bucheon FC 1995",
-      "typ": "1 LIVE",
-      "kurs": "1.78",
-      "procent": 86.7,
-      "kwota": 28158.0,
-      "przyrost": 5158.0,
-      "alert": true
-    },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 5, 11:00 Thai League 1 Chonburi — Rasi Salai United FC",
       "typ": "1",
       "kurs": "1.38",
       "procent": 100.0,
-      "kwota": 671.0,
+      "kwota": 695.0,
+      "przyrost": 24.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 5, 12:00 Indonesian Super League Garudayaksa FC — Pusamania Borneo FC",
+      "typ": "2",
+      "kurs": "2.6",
+      "procent": 100.0,
+      "kwota": 221.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -99,6 +39,16 @@
       "kurs": "1.9",
       "procent": 99.5,
       "kwota": 538.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 5, 07:00 Indonesian U20 Persik Kediri U20 — Persebaya Surabaya U20",
+      "typ": "2 LIVE",
+      "kurs": "1.02",
+      "procent": 99.1,
+      "kwota": 1873.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -147,9 +97,9 @@
       "mecz": "Dec 5, 15:25 UAE Arabian Gulf League Al Sharjah — Al-Khaleej Khor Fakkan",
       "typ": "O 1.5",
       "kurs": "1.21",
-      "procent": 98.5,
-      "kwota": 393.0,
-      "przyrost": 0.0,
+      "procent": 98.6,
+      "kwota": 418.0,
+      "przyrost": 25.0,
       "alert": false
     },
     {
@@ -157,7 +107,7 @@
       "mecz": "Dec 6, 06:00 Japanese J League G-Osaka — Yokohama FM",
       "typ": "2",
       "kurs": "3.05",
-      "procent": 98.1,
+      "procent": 98.0,
       "kwota": 500.0,
       "przyrost": 0.0,
       "alert": false
@@ -179,6 +129,16 @@
       "kurs": "1.26",
       "procent": 97.9,
       "kwota": 540.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 5, 07:00 Indonesian U20 Borneo FC U20 — Persijap Jepara U20",
+      "typ": "1 LIVE",
+      "kurs": "1.05",
+      "procent": 97.8,
+      "kwota": 1232.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -234,11 +194,11 @@
     },
     {
       "rynek": "1X2 (Pre)",
-      "mecz": "Dec 5, 13:00 Qatari Stars League Qatar SC — Al-Wakra",
-      "typ": "2",
-      "kurs": "2.06",
-      "procent": 96.7,
-      "kwota": 261.0,
+      "mecz": "Dec 5, 12:00 Thai League 1 Bangkok Utd — Pattani FC",
+      "typ": "1",
+      "kurs": "1.25",
+      "procent": 95.9,
+      "kwota": 375.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -256,7 +216,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 6, 00:00 Uruguayan Cup Nacional (Uru) — Juventud De Las Piedras",
       "typ": "U 3.5",
-      "kurs": "1.28",
+      "kurs": "1.29",
       "procent": 94.4,
       "kwota": 178.0,
       "przyrost": 0.0,
@@ -283,20 +243,10 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 5, 05:00 Japanese J League 2 Fujieda MYFC — Blaublitz Akita",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.09",
-      "procent": 89.2,
-      "kwota": 5789.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 5, 11:00 Friendlies Women's International Azerbaijan (W) — Saudi Arabia Women",
       "typ": "O 2.5",
-      "kurs": "1.55",
+      "kurs": "1.5",
       "procent": 89.0,
       "kwota": 97.0,
       "przyrost": 0.0,
@@ -313,36 +263,6 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 5, 05:00 Japanese J League 3 Matsumoto — Kochi United",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.09",
-      "procent": 85.4,
-      "kwota": 2934.0,
-      "przyrost": 789.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 5, 07:30 South Korean K2 League Seoul E-Land FC — Daegu Fc",
-      "typ": "U 3.5",
-      "kurs": "1.52",
-      "procent": 84.8,
-      "kwota": 90.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 5, 05:00 Japanese J League 2 Sapporo — Albirex Niigata",
-      "typ": "2 LIVE",
-      "kurs": "1.4",
-      "procent": 81.6,
-      "kwota": 20583.0,
-      "przyrost": 17049.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 6, 00:00 Nicaraguan Primera Division Managua FC — UNAN Managua",
       "typ": "O 3.5",
@@ -353,173 +273,33 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 5, 05:00 Japanese J League Tokyo-V — Kyoto",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.12",
-      "procent": 79.5,
-      "kwota": 23983.0,
-      "przyrost": 7053.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 5, 05:00 Japanese J League 2 Tochigi Uva FC — Tegevajaro Miyazaki",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.13",
-      "procent": 79.4,
-      "kwota": 2588.0,
-      "przyrost": 2541.0,
-      "alert": false
-    },
-    {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 5, 05:00 Japanese J League 2 Tokushima — Iwata",
+      "mecz": "Dec 5, 07:00 Hong Kong League Cup Lee Man Warriors — Eastern District SA",
       "typ": "1 LIVE",
-      "kurs": "1.47",
-      "procent": 78.6,
-      "kwota": 7205.0,
-      "przyrost": 5821.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 5, 05:00 Japanese J League 3 Kitakyushu — Tochigi SC",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.13",
-      "procent": 75.2,
-      "kwota": 1958.0,
-      "przyrost": 779.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 5, 06:00 Japanese J League Nagasaki — Shimizu",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.28",
-      "procent": 75.1,
-      "kwota": 5024.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 5, 05:00 Japanese J League 2 Yokohama FC — Vanraure Hachinohe",
-      "typ": "1 LIVE",
-      "kurs": "1.01",
-      "procent": 73.1,
-      "kwota": 9155.0,
-      "przyrost": 4947.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 5, 05:00 Japanese J League 2 Tochigi Uva FC — Tegevajaro Miyazaki",
-      "typ": "2 LIVE",
-      "kurs": "1.2",
-      "procent": 72.1,
-      "kwota": 2763.0,
-      "przyrost": 2092.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 5, 06:00 Japanese J League Nagasaki — Shimizu",
-      "typ": "2 LIVE",
-      "kurs": "3.35",
-      "procent": 70.2,
-      "kwota": 8503.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 5, 05:00 Japanese J League 3 Matsumoto — Kochi United",
-      "typ": "1 LIVE",
-      "kurs": "1.21",
-      "procent": 68.5,
-      "kwota": 4258.0,
-      "przyrost": 2482.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 5, 05:00 Japanese J League Urawa — Nagoya",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.02",
-      "procent": 67.4,
-      "kwota": 25624.0,
-      "przyrost": 20143.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 5, 05:00 Japanese J League 2 Sapporo — Albirex Niigata",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.16",
-      "procent": 65.4,
-      "kwota": 873.0,
-      "przyrost": 611.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 5, 05:00 Japanese J League 2 Tokushima — Iwata",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.15",
-      "procent": 63.8,
-      "kwota": 1908.0,
-      "przyrost": 1688.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 5, 06:00 Japanese J League Cerezo Osaka — Mito",
-      "typ": "1 LIVE",
-      "kurs": "2.36",
-      "procent": 61.4,
-      "kwota": 4324.0,
+      "kurs": "2.22",
+      "procent": 78.4,
+      "kwota": 1706.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 5, 05:00 South Korean K1 League FC Anyang — Gwangju FC",
+      "mecz": "Dec 5, 07:00 Hong Kong League Cup Lee Man Warriors — Eastern District SA",
       "typ": "U 2.5 LIVE",
-      "kurs": "1.18",
-      "procent": 60.5,
-      "kwota": 995.0,
-      "przyrost": 756.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 5, 05:00 Japanese J League Urawa — Nagoya",
-      "typ": "1 LIVE",
-      "kurs": "3.35",
-      "procent": 58.7,
-      "kwota": 28734.0,
-      "przyrost": 15728.0,
+      "kurs": "1.17",
+      "procent": 57.2,
+      "kwota": 643.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 5, 06:00 Japanese J League Cerezo Osaka — Mito",
+      "mecz": "Dec 5, 07:30 South Korean K2 League Seoul E-Land FC — Daegu Fc",
       "typ": "O 2.5 LIVE",
-      "kurs": "3.75",
-      "procent": 58.4,
-      "kwota": 1920.0,
+      "kurs": "1.51",
+      "procent": 53.9,
+      "kwota": 3406.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 5, 05:00 Japanese J League 3 FC Gifu — Mio Biwako Shiga",
-      "typ": "X LIVE",
-      "kurs": "1.71",
-      "procent": 52.9,
-      "kwota": 12096.0,
-      "przyrost": 11876.0,
       "alert": false
     }
   ]
