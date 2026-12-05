@@ -1,35 +1,25 @@
 {
-  "aktualizacja_utc": "2026-12-05 02:40",
-  "liczba_zdarzen": 29,
+  "aktualizacja_utc": "2026-12-05 03:43",
+  "liczba_zdarzen": 30,
   "zdarzenia": [
     {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 6, 05:00 South Korean K1 League Jeonbuk Motors — Incheon Utd",
-      "typ": "O 2.5",
-      "kurs": "1.81",
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 5, 05:00 South Korean K1 League FC Anyang — Gwangju FC",
+      "typ": "O 1.5",
+      "kurs": "1.27",
       "procent": 100.0,
-      "kwota": 803.0,
-      "przyrost": 0.0,
+      "kwota": 397.0,
+      "przyrost": 236.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 5, 05:00 Japanese J League 2 Kofu — Tosu",
       "typ": "U 3.5",
-      "kurs": "1.4",
-      "procent": 100.0,
-      "kwota": 349.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 5, 05:00 South Korean K1 League FC Anyang — Gwangju FC",
-      "typ": "O 1.5",
-      "kurs": "1.28",
-      "procent": 100.0,
-      "kwota": 161.0,
-      "przyrost": 27.0,
+      "kurs": "1.41",
+      "procent": 99.9,
+      "kwota": 352.0,
+      "przyrost": 3.0,
       "alert": false
     },
     {
@@ -88,8 +78,8 @@
       "typ": "O 1.5",
       "kurs": "1.43",
       "procent": 98.7,
-      "kwota": 444.0,
-      "przyrost": 3.0,
+      "kwota": 451.0,
+      "przyrost": 7.0,
       "alert": false
     },
     {
@@ -123,12 +113,12 @@
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 6, 23:30 Chilean Primera B Antofagasta — San Marcos",
-      "typ": "O 1.5",
-      "kurs": "1.29",
-      "procent": 98.0,
-      "kwota": 582.0,
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 6, 05:00 South Korean K1 League Jeonbuk Motors — Incheon Utd",
+      "typ": "O 2.5",
+      "kurs": "1.81",
+      "procent": 97.9,
+      "kwota": 803.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -148,7 +138,27 @@
       "typ": "U 3.5",
       "kurs": "1.34",
       "procent": 97.8,
-      "kwota": 427.0,
+      "kwota": 428.0,
+      "przyrost": 1.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 6, 21:00 Chilean Primera Division Universidad de Chile — Union La Calera",
+      "typ": "O 1.5",
+      "kurs": "1.23",
+      "procent": 97.8,
+      "kwota": 288.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 6, 23:30 Chilean Primera B Antofagasta — San Marcos",
+      "typ": "O 1.5",
+      "kurs": "1.31",
+      "procent": 97.7,
+      "kwota": 582.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -169,7 +179,7 @@
       "kurs": "1.39",
       "procent": 97.5,
       "kwota": 120.0,
-      "przyrost": 2.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -196,19 +206,9 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 5, 06:00 Japanese J League Nagasaki — Shimizu",
       "typ": "U 3.5",
-      "kurs": "1.28",
+      "kurs": "1.29",
       "procent": 96.2,
       "kwota": 151.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 5, 01:30 Peruvian Primera Division Universitario de Deportes — Sport Huancayo",
-      "typ": "1 LIVE",
-      "kurs": "1.2",
-      "procent": 95.9,
-      "kwota": 166878.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -236,20 +236,20 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 5, 23:30 CONCACAF Women's Matches Jamaica (W) — Canada (W)",
       "typ": "O 3.5",
-      "kurs": "3.1",
+      "kurs": "2.98",
       "procent": 92.5,
       "kwota": 625.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 5, 04:00 Japanese J League Jef Utd Chiba — Kashima",
-      "typ": "U 3.5",
-      "kurs": "1.43",
-      "procent": 85.1,
-      "kwota": 339.0,
-      "przyrost": 235.0,
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 5, 05:00 Japanese J League 2 Yokohama FC — Vanraure Hachinohe",
+      "typ": "O 2.5",
+      "kurs": "2.16",
+      "procent": 85.2,
+      "kwota": 124.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -257,7 +257,7 @@
       "mecz": "Dec 5, 05:00 Japanese J League Urawa — Nagoya",
       "typ": "U 3.5",
       "kurs": "1.52",
-      "procent": 84.8,
+      "procent": 84.1,
       "kwota": 206.0,
       "przyrost": 0.0,
       "alert": false
@@ -276,17 +276,27 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 5, 07:00 Hong Kong League Cup Lee Man Warriors — Eastern District SA",
       "typ": "U 3.5",
-      "kurs": "1.81",
+      "kurs": "1.73",
       "procent": 75.5,
       "kwota": 118.0,
-      "przyrost": 47.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 5, 04:00 Japanese J League Jef Utd Chiba — Kashima",
+      "typ": "U 3.5",
+      "kurs": "1.41",
+      "procent": 74.2,
+      "kwota": 449.0,
+      "przyrost": 110.0,
       "alert": false
     },
     {
       "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 5, 04:00 Japanese J League Jef Utd Chiba — Kashima",
       "typ": "X HT",
-      "kurs": "2.4",
+      "kurs": "2.36",
       "procent": 54.1,
       "kwota": 139.0,
       "przyrost": 0.0,
