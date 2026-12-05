@@ -1,17 +1,7 @@
 {
-  "aktualizacja_utc": "2026-12-05 18:57",
-  "liczba_zdarzen": 39,
+  "aktualizacja_utc": "2026-12-05 19:54",
+  "liczba_zdarzen": 48,
   "zdarzenia": [
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 6, 05:00 Japanese J League Hiroshima — Kobe",
-      "typ": "O 1.5",
-      "kurs": "1.22",
-      "procent": 100.0,
-      "kwota": 891.0,
-      "przyrost": 27.0,
-      "alert": false
-    },
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 6, 04:00 Japanese J League 2 Yamagata — Iwaki SC",
@@ -26,30 +16,30 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 6, 05:00 Japanese J League Hiroshima — Kobe",
       "typ": "O 2.5",
-      "kurs": "1.66",
+      "kurs": "1.65",
       "procent": 99.8,
-      "kwota": 116.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 5, 21:00 CONCACAF Caribbean Cup Violette AC — Club Sando",
-      "typ": "2",
-      "kurs": "5.1",
-      "procent": 99.4,
-      "kwota": 439.0,
-      "przyrost": 129.0,
+      "kwota": 150.0,
+      "przyrost": 34.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 6, 15:30 Swiss Super League Lausanne — Sion",
       "typ": "2",
-      "kurs": "1.93",
-      "procent": 99.3,
-      "kwota": 538.0,
-      "przyrost": 0.0,
+      "kurs": "1.95",
+      "procent": 99.5,
+      "kwota": 711.0,
+      "przyrost": 173.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 6, 05:00 Japanese J League Hiroshima — Kobe",
+      "typ": "O 1.5",
+      "kurs": "1.22",
+      "procent": 99.1,
+      "kwota": 946.0,
+      "przyrost": 55.0,
       "alert": false
     },
     {
@@ -66,7 +56,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 6, 00:00 Salvadoran Primera Division Internacional Santa Tecla — CD Luis Angel Firpo",
       "typ": "O 3.5",
-      "kurs": "3.75",
+      "kurs": "3.85",
       "procent": 99.1,
       "kwota": 654.0,
       "przyrost": 0.0,
@@ -86,17 +76,17 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 6, 00:00 Nicaraguan Primera Division Managua FC — UNAN Managua",
       "typ": "O 2.5",
-      "kurs": "1.38",
+      "kurs": "1.29",
       "procent": 98.9,
-      "kwota": 684.0,
-      "przyrost": 4.0,
+      "kwota": 712.0,
+      "przyrost": 28.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 6, 12:00 Saudi 1st Division Al Jeel — Al-Anwar Club",
       "typ": "O 2.5",
-      "kurs": "2.12",
+      "kurs": "2.14",
       "procent": 98.9,
       "kwota": 563.0,
       "przyrost": 0.0,
@@ -106,7 +96,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 6, 20:00 Moroccan Botola Pro 1 FUS Rabat — IRT Tanger",
       "typ": "O 2.5",
-      "kurs": "2.36",
+      "kurs": "2.62",
       "procent": 98.9,
       "kwota": 105.0,
       "przyrost": 0.0,
@@ -133,10 +123,20 @@
       "alert": false
     },
     {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 5, 21:00 CONCACAF Caribbean Cup Violette AC — Club Sando",
+      "typ": "2",
+      "kurs": "5.4",
+      "procent": 98.1,
+      "kwota": 489.0,
+      "przyrost": 50.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 6, 20:00 Moroccan Botola Pro 1 FUS Rabat — IRT Tanger",
       "typ": "O 3.5",
-      "kurs": "5.0",
+      "kurs": "5.2",
       "procent": 98.0,
       "kwota": 127.0,
       "przyrost": 0.0,
@@ -156,7 +156,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 6, 23:30 Colombian Primera A Ind Medellin — Atletico Nacional Medellin",
       "typ": "U 3.5",
-      "kurs": "1.36",
+      "kurs": "1.35",
       "procent": 97.8,
       "kwota": 428.0,
       "przyrost": 0.0,
@@ -166,30 +166,10 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 6, 21:00 Chilean Primera Division Universidad de Chile — Union La Calera",
       "typ": "O 1.5",
-      "kurs": "1.25",
+      "kurs": "1.24",
       "procent": 97.8,
       "kwota": 288.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 5, 20:00 CONCACAF Women's Matches USA (W) — Mexico (W)",
-      "typ": "O 1.5",
-      "kurs": "1.18",
-      "procent": 97.7,
-      "kwota": 2020.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 6, 05:00 South Korean K1 League Jeonbuk Motors — Incheon Utd",
-      "typ": "O 2.5",
-      "kurs": "1.81",
-      "procent": 97.7,
-      "kwota": 853.0,
-      "przyrost": 11.0,
       "alert": false
     },
     {
@@ -200,6 +180,26 @@
       "procent": 97.7,
       "kwota": 582.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 5, 20:00 CONCACAF Women's Matches USA (W) — Mexico (W)",
+      "typ": "O 1.5",
+      "kurs": "1.17",
+      "procent": 97.5,
+      "kwota": 2020.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 6, 05:00 South Korean K1 League Jeonbuk Motors — Incheon Utd",
+      "typ": "O 2.5",
+      "kurs": "1.86",
+      "procent": 97.5,
+      "kwota": 871.0,
+      "przyrost": 18.0,
       "alert": false
     },
     {
@@ -224,6 +224,16 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 6, 20:00 Bolivian Liga de Futbol Profesional Always Ready — CD Gualberto Villarroel",
+      "typ": "O 1.5",
+      "kurs": "1.03",
+      "procent": 96.7,
+      "kwota": 545.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 6, 07:00 Japanese J League Kashiwa — Fukuoka",
       "typ": "O 1.5",
       "kurs": "1.32",
@@ -236,19 +246,9 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 8, 18:00 Egyptian Premier Ceramica Cleopatra — Al Mokawloon",
       "typ": "O 2.5",
-      "kurs": "2.44",
+      "kurs": "2.48",
       "procent": 94.9,
       "kwota": 1446.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 5, 21:00 Guatemalan Liga Nacional Xelaju — Guastatoya",
-      "typ": "1",
-      "kurs": "1.38",
-      "procent": 93.7,
-      "kwota": 607.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -256,20 +256,30 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 6, 00:00 Salvadoran Primera Division Internacional Santa Tecla — CD Luis Angel Firpo",
       "typ": "U 2.5",
-      "kurs": "1.81",
+      "kurs": "1.83",
       "procent": 93.6,
       "kwota": 99.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 5, 21:00 Guatemalan Liga Nacional Xelaju — Guastatoya",
+      "typ": "1",
+      "kurs": "1.36",
+      "procent": 93.0,
+      "kwota": 636.0,
+      "przyrost": 29.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 5, 21:00 CONCACAF Caribbean Cup Violette AC — Club Sando",
       "typ": "U 2.5",
-      "kurs": "1.65",
-      "procent": 93.3,
-      "kwota": 167.0,
-      "przyrost": 0.0,
+      "kurs": "1.68",
+      "procent": 93.0,
+      "kwota": 174.0,
+      "przyrost": 7.0,
       "alert": false
     },
     {
@@ -303,16 +313,6 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 6, 06:00 Japanese J League G-Osaka — Yokohama FM",
-      "typ": "2",
-      "kurs": "3.05",
-      "procent": 91.8,
-      "kwota": 502.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 6, 11:30 Thai League 1 Ratchaburi — Uthai Thani",
       "typ": "O 3.5",
@@ -334,11 +334,51 @@
     },
     {
       "rynek": "1X2 (Pre)",
+      "mecz": "Dec 6, 06:00 Japanese J League G-Osaka — Yokohama FM",
+      "typ": "2",
+      "kurs": "3.05",
+      "procent": 90.5,
+      "kwota": 502.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 6, 00:00 CONCACAF Caribbean Cup Mount Pleasant FC — Portmore Utd",
+      "typ": "1",
+      "kurs": "2.54",
+      "procent": 89.7,
+      "kwota": 146.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
       "mecz": "Dec 6, 21:00 Chilean Primera Division OHiggins — Coquimbo Unido",
       "typ": "1",
       "kurs": "1.82",
-      "procent": 88.5,
+      "procent": 88.4,
       "kwota": 5371.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 5, 21:00 Paraguayan Primera Division Club Sportivo Ameliano — Libertad",
+      "typ": "2",
+      "kurs": "2.32",
+      "procent": 87.9,
+      "kwota": 3525.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 6, 20:00 Bolivian Liga de Futbol Profesional Always Ready — CD Gualberto Villarroel",
+      "typ": "1",
+      "kurs": "1.04",
+      "procent": 87.8,
+      "kwota": 253.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -353,32 +393,12 @@
       "alert": false
     },
     {
-      "rynek": "O/U 3.5 (Pre)",
+      "rynek": "1X2 (LIVE)",
       "mecz": "Dec 5, 19:30 Bolivian Liga de Futbol Profesional CDT Real Oruro — Real Tomayapo",
-      "typ": "U 3.5",
-      "kurs": "1.81",
-      "procent": 86.0,
-      "kwota": 504.0,
-      "przyrost": 129.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 5, 21:00 Chilean Primera Division Deportes Limache — Deportes Concepcion",
-      "typ": "O 2.5",
-      "kurs": "1.64",
-      "procent": 84.1,
-      "kwota": 145.0,
-      "przyrost": 21.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 5, 19:30 Bolivian Liga de Futbol Profesional CDT Real Oruro — Real Tomayapo",
-      "typ": "1 HT",
-      "kurs": "2.32",
-      "procent": 57.4,
-      "kwota": 137.0,
+      "typ": "1 LIVE",
+      "kurs": "3.6",
+      "procent": 86.8,
+      "kwota": 43148.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -386,10 +406,80 @@
       "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 6, 00:00 Colombian Primera A Atletico Bucaramanga — Millonarios",
       "typ": "X HT",
-      "kurs": "2.22",
-      "procent": 55.7,
-      "kwota": 59.0,
-      "przyrost": 4.0,
+      "kurs": "2.2",
+      "procent": 82.5,
+      "kwota": 468.0,
+      "przyrost": 409.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 5, 19:30 Bolivian Liga de Futbol Profesional Universitario de Vinto — Oriente Petrolero",
+      "typ": "1 LIVE",
+      "kurs": "1.81",
+      "procent": 80.4,
+      "kwota": 2675.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 5, 21:00 Chilean Primera Division Palestino — Everton De Vina",
+      "typ": "O 2.5",
+      "kurs": "1.56",
+      "procent": 78.7,
+      "kwota": 610.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 5, 19:30 Bolivian Liga de Futbol Profesional Universitario de Vinto — Oriente Petrolero",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.91",
+      "procent": 78.4,
+      "kwota": 578.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 6, 12:00 Saudi 1st Division Al Jeel — Al-Anwar Club",
+      "typ": "O 3.5",
+      "kurs": "4.0",
+      "procent": 77.9,
+      "kwota": 613.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 5, 19:30 Bolivian Liga de Futbol Profesional CDT Real Oruro — Real Tomayapo",
+      "typ": "U 2.5 LIVE",
+      "kurs": "4.2",
+      "procent": 64.1,
+      "kwota": 813.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 5, 19:00 CAF Confederation Cup Al Ahli Tripoli — FAR Rabat",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.27",
+      "procent": 52.8,
+      "kwota": 294.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 5, 19:00 CAF Confederation Cup Al Ahli Tripoli — FAR Rabat",
+      "typ": "1 LIVE",
+      "kurs": "1.1",
+      "procent": 52.4,
+      "kwota": 1122.0,
+      "przyrost": 0.0,
       "alert": false
     }
   ]
