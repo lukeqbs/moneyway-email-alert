@@ -1,65 +1,25 @@
 {
-  "aktualizacja_utc": "2026-12-06 21:27",
+  "aktualizacja_utc": "2026-12-06 22:22",
   "liczba_zdarzen": 45,
   "zdarzenia": [
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 6, 20:00 Bolivian Liga de Futbol Profesional Always Ready — CD Gualberto Villarroel",
+      "mecz": "Dec 6, 21:00 Chilean Primera Division OHiggins — Coquimbo Unido",
       "typ": "1 LIVE",
-      "kurs": "1.03",
-      "procent": 95.6,
-      "kwota": 16880.0,
-      "przyrost": 5442.0,
+      "kurs": "2.16",
+      "procent": 87.0,
+      "kwota": 106705.0,
+      "przyrost": 22509.0,
       "alert": true
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 6, 20:00 Bolivian Liga de Futbol Profesional Bolivar — Aurora",
-      "typ": "1 LIVE",
-      "kurs": "1.02",
-      "procent": 88.9,
-      "kwota": 7212.0,
-      "przyrost": 3979.0,
-      "alert": true
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 6, 20:00 Bolivian Liga de Futbol Profesional Always Ready — CD Gualberto Villarroel",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.21",
-      "procent": 86.8,
-      "kwota": 5489.0,
-      "przyrost": 4195.0,
-      "alert": true
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 6, 20:00 Bolivian Liga de Futbol Profesional Guabira — Academia de Balompie Boliviano",
-      "typ": "1 LIVE",
-      "kurs": "1.02",
-      "procent": 85.0,
-      "kwota": 4515.0,
-      "przyrost": 2570.0,
-      "alert": true
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 7, 23:00 Bolivian Liga de Futbol Profesional Blooming Santa Cruz — Real Potosi",
-      "typ": "2",
-      "kurs": "2.8",
-      "procent": 100.0,
-      "kwota": 199.0,
-      "przyrost": 0.0,
-      "alert": false
     },
     {
       "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 6, 22:00 Argentinian Primera Nacional CA Atlanta — Deportivo Madryn",
+      "mecz": "Dec 7, 01:00 Argentinian Primera Division Rosario Central — Boca Juniors",
       "typ": "X HT",
-      "kurs": "2.02",
+      "kurs": "2.06",
       "procent": 100.0,
-      "kwota": 178.0,
-      "przyrost": 66.0,
+      "kwota": 115.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -109,6 +69,16 @@
       "kurs": "1.17",
       "procent": 99.1,
       "kwota": 300.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 9, 18:00 Egyptian Premier Zamalek — Al-Masry",
+      "typ": "O 2.5",
+      "kurs": "2.12",
+      "procent": 99.0,
+      "kwota": 327.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -214,16 +184,6 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 6, 23:30 Chilean Primera B Antofagasta — San Marcos",
-      "typ": "O 1.5",
-      "kurs": "1.36",
-      "procent": 97.5,
-      "kwota": 610.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 8, 18:00 Egyptian Premier Al Ittihad (EGY) — ENPPI",
       "typ": "O 1.5",
       "kurs": "1.54",
@@ -274,6 +234,16 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 6, 23:30 Chilean Primera B Antofagasta — San Marcos",
+      "typ": "O 1.5",
+      "kurs": "1.35",
+      "procent": 96.4,
+      "kwota": 644.0,
+      "przyrost": 34.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 7, 23:00 Bolivian Liga de Futbol Profesional Nacional Potosi — San Antonio Bulo Bulo",
       "typ": "O 1.5",
       "kurs": "1.1",
@@ -287,9 +257,9 @@
       "mecz": "Dec 6, 23:30 Chilean Primera B San Luis — Deportes Recoleta",
       "typ": "O 1.5",
       "kurs": "1.29",
-      "procent": 95.5,
-      "kwota": 567.0,
-      "przyrost": 0.0,
+      "procent": 95.6,
+      "kwota": 575.0,
+      "przyrost": 8.0,
       "alert": false
     },
     {
@@ -303,113 +273,163 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 7, 00:00 Copa centroamericana LD Alajuelense — CS Cartagines",
-      "typ": "X",
-      "kurs": "3.2",
-      "procent": 94.9,
-      "kwota": 125.0,
-      "przyrost": 5.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 7, 00:00 Argentinian Primera Nacional Tristan Suarez — Colon",
-      "typ": "O 1.5",
-      "kurs": "1.95",
-      "procent": 93.4,
-      "kwota": 399.0,
-      "przyrost": 6.0,
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 6, 22:00 Argentinian Primera Nacional CA Atlanta — Deportivo Madryn",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.44",
+      "procent": 92.8,
+      "kwota": 3077.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 6, 21:00 Chilean Primera Division OHiggins — Coquimbo Unido",
+      "mecz": "Dec 6, 22:00 Argentinian Primera Division River Plate — CA Independiente",
       "typ": "1 LIVE",
-      "kurs": "1.21",
-      "procent": 88.4,
-      "kwota": 84196.0,
+      "kurs": "1.16",
+      "procent": 91.3,
+      "kwota": 33343.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
-      "mecz": "Dec 6, 23:30 Argentinian Torneo A Olimpo — Club Cipolletti",
-      "typ": "1",
-      "kurs": "2.32",
-      "procent": 80.5,
-      "kwota": 151.0,
+      "mecz": "Dec 7, 00:00 Copa centroamericana LD Alajuelense — CS Cartagines",
+      "typ": "X",
+      "kurs": "3.15",
+      "procent": 87.1,
+      "kwota": 125.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 6, 22:00 Uruguayan Primera Division Penarol — Liverpool Montevideo",
+      "typ": "1 LIVE",
+      "kurs": "1.41",
+      "procent": 84.5,
+      "kwota": 3627.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 6, 22:00 Paraguayan Cup Sol de America — Deportivo Recoleta",
+      "typ": "1 LIVE",
+      "kurs": "1.19",
+      "procent": 84.5,
+      "kwota": 3206.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 7, 23:00 Bolivian Liga de Futbol Profesional Blooming Santa Cruz — Real Potosi",
+      "typ": "2",
+      "kurs": "2.8",
+      "procent": 80.7,
+      "kwota": 361.0,
+      "przyrost": 162.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
       "mecz": "Dec 6, 21:00 Chilean Primera Division Cobresal — Colo Colo",
       "typ": "1 LIVE",
-      "kurs": "1.48",
-      "procent": 78.1,
-      "kwota": 41657.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 6, 21:00 Chilean Primera Division Universidad de Chile — Union La Calera",
-      "typ": "1 LIVE",
-      "kurs": "2.24",
-      "procent": 74.4,
-      "kwota": 28747.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 6, 20:00 Bolivian Liga de Futbol Profesional Guabira — Academia de Balompie Boliviano",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.35",
-      "procent": 74.0,
-      "kwota": 807.0,
-      "przyrost": 615.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 6, 20:00 Moroccan Botola Pro 1 FUS Rabat — IRT Tanger",
-      "typ": "1 LIVE",
-      "kurs": "3.75",
-      "procent": 72.4,
-      "kwota": 12542.0,
-      "przyrost": 3378.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 6, 20:00 Bolivian Liga de Futbol Profesional Bolivar — Aurora",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.54",
-      "procent": 67.7,
-      "kwota": 1864.0,
-      "przyrost": 1302.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 6, 21:00 Chilean Primera Division Universidad de Chile — Union La Calera",
-      "typ": "U 2.5 LIVE",
       "kurs": "1.73",
-      "procent": 65.5,
-      "kwota": 1455.0,
+      "procent": 78.9,
+      "kwota": 73272.0,
+      "przyrost": 31615.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 6, 22:00 Paraguayan Cup Sol de America — Deportivo Recoleta",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.07",
+      "procent": 78.5,
+      "kwota": 2017.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 6, 23:30 Colombian Primera A Once Caldas — Santa Fe",
+      "typ": "2 HT",
+      "kurs": "4.4",
+      "procent": 71.4,
+      "kwota": 202.0,
+      "przyrost": 130.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 6, 21:00 Chilean Primera Division Universidad de Chile — Union La Calera",
+      "typ": "1 LIVE",
+      "kurs": "2.72",
+      "procent": 68.9,
+      "kwota": 40694.0,
+      "przyrost": 11947.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 6, 21:00 Chilean Primera Division Universidad de Chile — Union La Calera",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.16",
+      "procent": 68.3,
+      "kwota": 4515.0,
+      "przyrost": 3060.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 6, 22:00 Other Competitions Soccer Moca FC — Vega Real",
+      "typ": "X LIVE",
+      "kurs": "2.66",
+      "procent": 66.5,
+      "kwota": 69.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 6, 20:00 Moroccan Botola Pro 1 FUS Rabat — IRT Tanger",
+      "mecz": "Dec 6, 22:00 Argentinian Primera Division River Plate — CA Independiente",
       "typ": "U 2.5 LIVE",
-      "kurs": "1.02",
-      "procent": 65.2,
-      "kwota": 464.0,
-      "przyrost": 224.0,
+      "kurs": "2.76",
+      "procent": 63.8,
+      "kwota": 6194.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 6, 21:00 Chilean Primera Division OHiggins — Coquimbo Unido",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.44",
+      "procent": 62.8,
+      "kwota": 3015.0,
+      "przyrost": 2073.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 6, 21:00 Chilean Primera Division Cobresal — Colo Colo",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.22",
+      "procent": 62.4,
+      "kwota": 11444.0,
+      "przyrost": 8261.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 6, 22:00 Argentinian Primera Nacional CA Atlanta — Deportivo Madryn",
+      "typ": "X LIVE",
+      "kurs": "3.05",
+      "procent": 57.6,
+      "kwota": 1615.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -417,38 +437,18 @@
       "mecz": "Dec 6, 23:30 Colombian Primera A Ind Medellin — Atletico Nacional Medellin",
       "typ": "1 HT",
       "kurs": "4.5",
-      "procent": 59.7,
+      "procent": 56.2,
       "kwota": 62.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 6, 21:00 Chilean Primera Division OHiggins — Coquimbo Unido",
+      "mecz": "Dec 6, 22:00 Uruguayan Primera Division Penarol — Liverpool Montevideo",
       "typ": "U 2.5 LIVE",
-      "kurs": "3.0",
-      "procent": 53.0,
-      "kwota": 1061.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 6, 23:30 Colombian Primera A Once Caldas — Santa Fe",
-      "typ": "X HT",
-      "kurs": "2.34",
-      "procent": 52.0,
-      "kwota": 78.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 6, 21:00 Chilean Primera Division Cobresal — Colo Colo",
-      "typ": "U 2.5 LIVE",
-      "kurs": "2.2",
-      "procent": 51.3,
-      "kwota": 3183.0,
+      "kurs": "2.26",
+      "procent": 51.9,
+      "kwota": 884.0,
       "przyrost": 0.0,
       "alert": false
     }
