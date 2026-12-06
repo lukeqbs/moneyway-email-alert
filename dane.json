@@ -1,26 +1,26 @@
 {
-  "aktualizacja_utc": "2026-12-06 17:11",
-  "liczba_zdarzen": 42,
+  "aktualizacja_utc": "2026-12-06 17:57",
+  "liczba_zdarzen": 43,
   "zdarzenia": [
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 6, 16:00 Moroccan Botola Pro 1 Club R Zemamra — Wydad Casablanca",
-      "typ": "2 LIVE",
-      "kurs": "1.03",
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 6, 21:00 Chilean Primera Division OHiggins — Coquimbo Unido",
+      "typ": "1",
+      "kurs": "1.82",
       "procent": 88.5,
-      "kwota": 7405.0,
-      "przyrost": 7242.0,
+      "kwota": 23665.0,
+      "przyrost": 1302.0,
       "alert": true
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 6, 16:00 CAF Confederation Cup ASKO Kara — Al Ahly Cairo",
-      "typ": "2 LIVE",
-      "kurs": "1.58",
-      "procent": 87.3,
-      "kwota": 5093.0,
-      "przyrost": 3416.0,
-      "alert": true
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 6, 22:00 Argentinian Primera Nacional CA Atlanta — Deportivo Madryn",
+      "typ": "X HT",
+      "kurs": "2.0",
+      "procent": 100.0,
+      "kwota": 112.0,
+      "przyrost": 0.0,
+      "alert": false
     },
     {
       "rynek": "O/U 1.5 (Pre)",
@@ -29,7 +29,7 @@
       "kurs": "1.56",
       "procent": 99.2,
       "kwota": 222.0,
-      "przyrost": 1.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -59,6 +59,16 @@
       "kurs": "1.2",
       "procent": 99.1,
       "kwota": 508.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 7, 12:10 Saudi U21 Elite League Al-Hilal Riyadh U21 — Al Ettifaq U21",
+      "typ": "O 3.5",
+      "kurs": "1.1",
+      "procent": 99.1,
+      "kwota": 305.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -106,7 +116,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 7, 12:15 Saudi 1st Division Al-Zulfi SC — Dhamk",
       "typ": "O 2.5",
-      "kurs": "2.0",
+      "kurs": "2.06",
       "procent": 98.9,
       "kwota": 372.0,
       "przyrost": 0.0,
@@ -124,9 +134,19 @@
     },
     {
       "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 6, 19:00 Brazilian Cup Gremio — SE Palmeiras",
+      "typ": "U 3.5",
+      "kurs": "1.25",
+      "procent": 98.6,
+      "kwota": 403.0,
+      "przyrost": 185.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 7, 14:55 Saudi U21 Elite League Al Jabalain U21 — Damac FC U21",
       "typ": "O 3.5",
-      "kurs": "1.11",
+      "kurs": "1.2",
       "procent": 98.1,
       "kwota": 663.0,
       "przyrost": 0.0,
@@ -136,7 +156,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 7, 14:30 Saudi U21 Elite League Al-Fateh Al-Hasa U21 — Al-Qadisiyah U21",
       "typ": "O 3.5",
-      "kurs": "1.1",
+      "kurs": "1.2",
       "procent": 98.1,
       "kwota": 507.0,
       "przyrost": 0.0,
@@ -146,7 +166,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 7, 13:00 Indian I-League Nagaland United — Chanmari FC",
       "typ": "O 3.5",
-      "kurs": "2.74",
+      "kurs": "2.76",
       "procent": 98.0,
       "kwota": 197.0,
       "przyrost": 0.0,
@@ -159,7 +179,7 @@
       "kurs": "1.03",
       "procent": 97.9,
       "kwota": 1841.0,
-      "przyrost": 180.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -173,12 +193,12 @@
       "alert": false
     },
     {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 6, 19:00 Brazilian Cup Gremio — SE Palmeiras",
-      "typ": "U 3.5",
-      "kurs": "1.25",
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 6, 23:30 Chilean Primera B San Luis — Deportes Recoleta",
+      "typ": "O 1.5",
+      "kurs": "1.28",
       "procent": 97.4,
-      "kwota": 218.0,
+      "kwota": 540.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -199,7 +219,7 @@
       "kurs": "6.0",
       "procent": 97.2,
       "kwota": 128.0,
-      "przyrost": 1.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -236,7 +256,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 7, 14:30 Saudi U21 Elite League Al-Fateh Al-Hasa U21 — Al-Qadisiyah U21",
       "typ": "U 1.5",
-      "kurs": "1.15",
+      "kurs": "1.14",
       "procent": 97.0,
       "kwota": 99.0,
       "przyrost": 0.0,
@@ -258,8 +278,8 @@
       "typ": "O 1.5",
       "kurs": "1.02",
       "procent": 96.7,
-      "kwota": 547.0,
-      "przyrost": 0.0,
+      "kwota": 548.0,
+      "przyrost": 1.0,
       "alert": false
     },
     {
@@ -283,26 +303,6 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 6, 20:00 Bolivian Liga de Futbol Profesional Bolivar — Aurora",
-      "typ": "1",
-      "kurs": "1.26",
-      "procent": 95.9,
-      "kwota": 537.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 6, 21:00 Chilean Primera Division Cobresal — Colo Colo",
-      "typ": "O 1.5",
-      "kurs": "1.14",
-      "procent": 95.4,
-      "kwota": 1107.0,
-      "przyrost": 136.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 8, 18:00 Egyptian Premier Ceramica Cleopatra — Al Mokawloon",
       "typ": "O 2.5",
@@ -310,6 +310,16 @@
       "procent": 94.9,
       "kwota": 1446.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 6, 21:00 Chilean Primera Division Cobresal — Colo Colo",
+      "typ": "O 1.5",
+      "kurs": "1.13",
+      "procent": 94.7,
+      "kwota": 1177.0,
+      "przyrost": 70.0,
       "alert": false
     },
     {
@@ -323,33 +333,23 @@
       "alert": false
     },
     {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 6, 20:00 Bolivian Liga de Futbol Profesional Bolivar — Aurora",
+      "typ": "1",
+      "kurs": "1.26",
+      "procent": 93.0,
+      "kwota": 537.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 6, 23:30 Colombian Primera A Ind Medellin — Atletico Nacional Medellin",
       "typ": "O 1.5",
       "kurs": "1.34",
-      "procent": 94.0,
+      "procent": 91.7,
       "kwota": 213.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 6, 20:00 Bolivian Liga de Futbol Profesional Guabira — Academia de Balompie Boliviano",
-      "typ": "O 2.5",
-      "kurs": "1.33",
-      "procent": 91.1,
-      "kwota": 128.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 6, 21:00 Chilean Primera Division OHiggins — Coquimbo Unido",
-      "typ": "1",
-      "kurs": "1.82",
-      "procent": 88.4,
-      "kwota": 22363.0,
-      "przyrost": 459.0,
       "alert": false
     },
     {
@@ -359,7 +359,7 @@
       "kurs": "1.21",
       "procent": 86.9,
       "kwota": 473.0,
-      "przyrost": 1.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -367,9 +367,9 @@
       "mecz": "Dec 6, 22:00 Argentinian Primera Division River Plate — CA Independiente",
       "typ": "1",
       "kurs": "1.47",
-      "procent": 86.3,
-      "kwota": 1837.0,
-      "przyrost": 274.0,
+      "procent": 85.1,
+      "kwota": 1862.0,
+      "przyrost": 25.0,
       "alert": false
     },
     {
@@ -379,27 +379,27 @@
       "kurs": "1.6",
       "procent": 83.8,
       "kwota": 138.0,
-      "przyrost": 2.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 6, 16:00 Moroccan Botola Pro 1 Club R Zemamra — Wydad Casablanca",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.35",
-      "procent": 83.4,
-      "kwota": 1602.0,
-      "przyrost": 1471.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 6, 15:30 Swiss Super League Lausanne — Sion",
-      "typ": "O 2.5 LIVE",
-      "kurs": "2.0",
-      "procent": 71.4,
-      "kwota": 10544.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 6, 23:30 Argentinian Torneo A Olimpo — Club Cipolletti",
+      "typ": "1",
+      "kurs": "2.34",
+      "procent": 83.4,
+      "kwota": 122.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 6, 16:00 CAF Confederation Cup ASKO Kara — Al Ahly Cairo",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.05",
+      "procent": 79.7,
+      "kwota": 1228.0,
+      "przyrost": 960.0,
       "alert": false
     },
     {
@@ -413,13 +413,23 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
+      "rynek": "1X2 (LIVE)",
       "mecz": "Dec 6, 16:00 CAF Confederation Cup ASKO Kara — Al Ahly Cairo",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.13",
-      "procent": 59.3,
-      "kwota": 268.0,
-      "przyrost": 124.0,
+      "typ": "2 LIVE",
+      "kurs": "1.03",
+      "procent": 60.2,
+      "kwota": 11551.0,
+      "przyrost": 6458.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 6, 16:00 CAF Confederation Cup AS Real Bamako — Club Sportif Sfaxien",
+      "typ": "2 LIVE",
+      "kurs": "3.5",
+      "procent": 58.9,
+      "kwota": 3229.0,
+      "przyrost": 2198.0,
       "alert": false
     }
   ]
