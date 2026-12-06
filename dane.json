@@ -1,7 +1,17 @@
 {
-  "aktualizacja_utc": "2026-12-06 02:00",
-  "liczba_zdarzen": 36,
+  "aktualizacja_utc": "2026-12-06 02:53",
+  "liczba_zdarzen": 33,
   "zdarzenia": [
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 6, 21:00 Chilean Primera Division OHiggins — Coquimbo Unido",
+      "typ": "1",
+      "kurs": "1.88",
+      "procent": 92.0,
+      "kwota": 13105.0,
+      "przyrost": 1093.0,
+      "alert": true
+    },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 7, 00:00 Argentinian Primera Nacional Tristan Suarez — Colon",
@@ -16,7 +26,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 6, 05:00 Japanese J League Hiroshima — Kobe",
       "typ": "O 3.5",
-      "kurs": "2.68",
+      "kurs": "2.7",
       "procent": 99.1,
       "kwota": 202.0,
       "przyrost": 0.0,
@@ -49,16 +59,6 @@
       "kurs": "1.19",
       "procent": 98.9,
       "kwota": 508.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 6, 06:00 Japanese J League 2 FC Imabari — Oita",
-      "typ": "O 1.5",
-      "kurs": "1.36",
-      "procent": 98.9,
-      "kwota": 205.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -116,7 +116,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 6, 20:00 Moroccan Botola Pro 1 FUS Rabat — IRT Tanger",
       "typ": "O 3.5",
-      "kurs": "5.5",
+      "kurs": "5.2",
       "procent": 98.0,
       "kwota": 127.0,
       "przyrost": 0.0,
@@ -174,6 +174,16 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 6, 06:00 Japanese J League 2 FC Imabari — Oita",
+      "typ": "O 1.5",
+      "kurs": "1.36",
+      "procent": 97.8,
+      "kwota": 205.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 6, 23:30 Chilean Primera B Antofagasta — San Marcos",
       "typ": "O 1.5",
       "kurs": "1.33",
@@ -183,33 +193,13 @@
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 6, 23:30 Colombian Primera A Ind Medellin — Atletico Nacional Medellin",
-      "typ": "O 1.5",
-      "kurs": "1.34",
-      "procent": 97.4,
-      "kwota": 213.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 6, 07:00 Japanese J League Kashiwa — Fukuoka",
-      "typ": "O 2.5",
-      "kurs": "1.96",
-      "procent": 97.3,
-      "kwota": 206.0,
-      "przyrost": 100.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 6, 05:00 Japanese J League Hiroshima — Kobe",
       "typ": "O 2.5",
       "kurs": "1.67",
       "procent": 97.1,
       "kwota": 526.0,
-      "przyrost": 261.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -244,12 +234,22 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 6, 05:00 South Korean K1 League Gangwon — FC Seoul",
+      "typ": "O 1.5",
+      "kurs": "1.29",
+      "procent": 96.4,
+      "kwota": 314.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 6, 05:00 Japanese J League Hiroshima — Kobe",
       "typ": "O 1.5",
       "kurs": "1.22",
       "procent": 96.2,
       "kwota": 1206.0,
-      "przyrost": 14.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -284,26 +284,6 @@
     },
     {
       "rynek": "1X2 (Pre)",
-      "mecz": "Dec 6, 21:00 Chilean Primera Division OHiggins — Coquimbo Unido",
-      "typ": "1",
-      "kurs": "1.82",
-      "procent": 92.4,
-      "kwota": 12012.0,
-      "przyrost": 60.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 6, 05:00 Japanese J League 3 Tottori — Kagoshima Utd",
-      "typ": "2",
-      "kurs": "1.68",
-      "procent": 90.8,
-      "kwota": 161.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
       "mecz": "Dec 6, 20:00 Bolivian Liga de Futbol Profesional Always Ready — CD Gualberto Villarroel",
       "typ": "1",
       "kurs": "1.03",
@@ -313,53 +293,43 @@
       "alert": false
     },
     {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 6, 19:00 Brazilian Cup Gremio — SE Palmeiras",
+      "typ": "2",
+      "kurs": "1.59",
+      "procent": 90.0,
+      "kwota": 285.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 6, 00:00 Colombian Primera A Atletico Bucaramanga — Millonarios",
+      "mecz": "Dec 6, 02:00 Salvadoran Primera Division CD Fas — AD Isidro Metapan",
       "typ": "U 2.5 LIVE",
-      "kurs": "1.7",
-      "procent": 68.5,
-      "kwota": 56844.0,
-      "przyrost": 32160.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 6, 00:00 Colombian Primera A Atletico Bucaramanga — Millonarios",
-      "typ": "1 LIVE",
-      "kurs": "1.01",
-      "procent": 57.0,
-      "kwota": 53353.0,
-      "przyrost": 41990.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 6, 00:00 CONCACAF Caribbean Cup Mount Pleasant FC — Portmore Utd",
-      "typ": "1 LIVE",
-      "kurs": "1.03",
-      "procent": 56.8,
-      "kwota": 3926.0,
-      "przyrost": 3226.0,
+      "kurs": "1.66",
+      "procent": 86.0,
+      "kwota": 809.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
       "mecz": "Dec 6, 00:00 Colombian Primera A Deportivo Cali — America de Cali S.A",
       "typ": "2 LIVE",
-      "kurs": "55.0",
+      "kurs": "10.0",
       "procent": 55.6,
-      "kwota": 42192.0,
-      "przyrost": 236.0,
+      "kwota": 42209.0,
+      "przyrost": 17.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 6, 00:00 Salvadoran Primera Division Internacional Santa Tecla — CD Luis Angel Firpo",
+      "mecz": "Dec 6, 02:00 Salvadoran Primera Division CD Fas — AD Isidro Metapan",
       "typ": "1 LIVE",
-      "kurs": "2.62",
+      "kurs": "1.22",
       "procent": 52.1,
-      "kwota": 2178.0,
-      "przyrost": 1983.0,
+      "kwota": 291.0,
+      "przyrost": 0.0,
       "alert": false
     }
   ]
