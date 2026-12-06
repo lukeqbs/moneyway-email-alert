@@ -1,25 +1,15 @@
 {
-  "aktualizacja_utc": "2026-12-06 09:55",
-  "liczba_zdarzen": 28,
+  "aktualizacja_utc": "2026-12-06 10:49",
+  "liczba_zdarzen": 25,
   "zdarzenia": [
     {
       "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 6, 15:00 Chilean Primera Division Univ de Concepcion — Univ Catolica (Chile)",
       "typ": "2 HT",
-      "kurs": "2.32",
+      "kurs": "2.36",
       "procent": 100.0,
-      "kwota": 105.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 7, 00:00 Argentinian Primera Nacional Tristan Suarez — Colon",
-      "typ": "U 3.5",
-      "kurs": "1.1",
-      "procent": 99.1,
-      "kwota": 883.0,
-      "przyrost": 0.0,
+      "kwota": 149.0,
+      "przyrost": 44.0,
       "alert": false
     },
     {
@@ -46,19 +36,9 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 6, 11:00 Vietnamese V-League Song Lam Nghe An — Thanh Hoa",
       "typ": "O 2.5",
-      "kurs": "2.3",
+      "kurs": "2.32",
       "procent": 98.5,
       "kwota": 431.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 6, 11:00 Chinese Cup Shanghai Port FC — Yunnan Yukun",
-      "typ": "O 1.5",
-      "kurs": "1.11",
-      "procent": 98.2,
-      "kwota": 536.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -114,11 +94,11 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 7, 00:00 Argentinian Primera Nacional Tristan Suarez — Colon",
+      "mecz": "Dec 6, 23:30 Chilean Primera B San Luis — Deportes Recoleta",
       "typ": "O 1.5",
-      "kurs": "1.9",
-      "procent": 97.0,
-      "kwota": 352.0,
+      "kurs": "1.28",
+      "procent": 97.4,
+      "kwota": 540.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -126,7 +106,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 6, 22:00 Paraguayan Cup Sol de America — Deportivo Recoleta",
       "typ": "O 3.5",
-      "kurs": "3.75",
+      "kurs": "3.8",
       "procent": 96.9,
       "kwota": 504.0,
       "przyrost": 0.0,
@@ -144,6 +124,16 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 6, 11:00 Chinese Cup Shanghai Port FC — Yunnan Yukun",
+      "typ": "O 1.5",
+      "kurs": "1.11",
+      "procent": 96.4,
+      "kwota": 995.0,
+      "przyrost": 459.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 7, 23:00 Bolivian Liga de Futbol Profesional Nacional Potosi — San Antonio Bulo Bulo",
       "typ": "O 1.5",
       "kurs": "1.1",
@@ -156,9 +146,19 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 6, 21:00 Chilean Primera Division Cobresal — Colo Colo",
       "typ": "O 1.5",
-      "kurs": "1.15",
+      "kurs": "1.14",
+      "procent": 95.7,
+      "kwota": 231.0,
+      "przyrost": 94.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 6, 12:35 Saudi 1st Division Al-Ula FC — Al-Saqer FC",
+      "typ": "1",
+      "kurs": "1.27",
       "procent": 95.6,
-      "kwota": 137.0,
+      "kwota": 637.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -206,19 +206,9 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 6, 22:00 Other Competitions Soccer Moca FC — Vega Real",
       "typ": "O 3.5",
-      "kurs": "1.39",
+      "kurs": "1.41",
       "procent": 92.6,
       "kwota": 345.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 6, 12:00 Thai League 1 Buriram Utd — Port FC",
-      "typ": "O 1.5",
-      "kurs": "1.22",
-      "procent": 92.5,
-      "kwota": 117.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -227,29 +217,9 @@
       "mecz": "Dec 6, 21:00 Chilean Primera Division OHiggins — Coquimbo Unido",
       "typ": "1",
       "kurs": "1.8",
-      "procent": 92.3,
+      "procent": 92.1,
       "kwota": 19817.0,
-      "przyrost": 767.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 6, 16:00 CAF Confederation Cup AS Real Bamako — Club Sportif Sfaxien",
-      "typ": "2",
-      "kurs": "2.82",
-      "procent": 91.8,
-      "kwota": 186.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 6, 15:30 Swiss Super League Lausanne — Sion",
-      "typ": "2",
-      "kurs": "1.97",
-      "procent": 91.7,
-      "kwota": 954.0,
-      "przyrost": 53.0,
       "alert": false
     },
     {
@@ -257,9 +227,9 @@
       "mecz": "Dec 6, 20:00 Bolivian Liga de Futbol Profesional Always Ready — CD Gualberto Villarroel",
       "typ": "1",
       "kurs": "1.03",
-      "procent": 91.2,
-      "kwota": 373.0,
-      "przyrost": 0.0,
+      "procent": 92.1,
+      "kwota": 422.0,
+      "przyrost": 49.0,
       "alert": false
     },
     {
