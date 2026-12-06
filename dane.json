@@ -1,15 +1,25 @@
 {
-  "aktualizacja_utc": "2026-12-06 04:53",
-  "liczba_zdarzen": 39,
+  "aktualizacja_utc": "2026-12-06 05:51",
+  "liczba_zdarzen": 50,
   "zdarzenia": [
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 6, 21:00 Chilean Primera Division OHiggins — Coquimbo Unido",
-      "typ": "1",
-      "kurs": "1.81",
-      "procent": 92.7,
-      "kwota": 18713.0,
-      "przyrost": 4965.0,
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 6, 06:00 Japanese J League 2 FC Imabari — Oita",
+      "typ": "O 1.5",
+      "kurs": "1.34",
+      "procent": 98.8,
+      "kwota": 3696.0,
+      "przyrost": 3468.0,
+      "alert": true
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 6, 04:00 Japanese J League 2 Yamagata — Iwaki SC",
+      "typ": "2 LIVE",
+      "kurs": "1.14",
+      "procent": 91.8,
+      "kwota": 42007.0,
+      "przyrost": 28340.0,
       "alert": true
     },
     {
@@ -19,7 +29,17 @@
       "kurs": "1.6",
       "procent": 100.0,
       "kwota": 202.0,
-      "przyrost": 2.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 6, 06:00 Japanese J League 2 FC Imabari — Oita",
+      "typ": "X HT",
+      "kurs": "2.24",
+      "procent": 100.0,
+      "kwota": 190.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -73,26 +93,6 @@
       "alert": false
     },
     {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 6, 05:00 South Korean K1 League Jeonbuk Motors — Incheon Utd",
-      "typ": "X HT",
-      "kurs": "2.46",
-      "procent": 98.4,
-      "kwota": 123.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 6, 20:00 Bolivian Liga de Futbol Profesional Bolivar — Aurora",
-      "typ": "1",
-      "kurs": "1.21",
-      "procent": 98.3,
-      "kwota": 508.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 6, 20:00 Moroccan Botola Pro 1 FUS Rabat — IRT Tanger",
       "typ": "O 3.5",
@@ -123,13 +123,23 @@
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 6, 06:00 Japanese J League 2 FC Imabari — Oita",
-      "typ": "O 1.5",
-      "kurs": "1.36",
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 6, 20:00 Bolivian Liga de Futbol Profesional Bolivar — Aurora",
+      "typ": "1",
+      "kurs": "1.23",
       "procent": 97.9,
-      "kwota": 228.0,
-      "przyrost": 11.0,
+      "kwota": 508.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 6, 23:30 Colombian Primera A Ind Medellin — Atletico Nacional Medellin",
+      "typ": "U 3.5",
+      "kurs": "1.35",
+      "procent": 97.9,
+      "kwota": 436.0,
+      "przyrost": 8.0,
       "alert": false
     },
     {
@@ -139,16 +149,6 @@
       "kurs": "1.19",
       "procent": 97.8,
       "kwota": 676.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 6, 23:30 Colombian Primera A Ind Medellin — Atletico Nacional Medellin",
-      "typ": "U 3.5",
-      "kurs": "1.35",
-      "procent": 97.8,
-      "kwota": 428.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -166,17 +166,17 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 6, 15:30 Swiss Super League Lausanne — Sion",
       "typ": "2",
-      "kurs": "1.93",
-      "procent": 97.2,
-      "kwota": 801.0,
-      "przyrost": 2.0,
+      "kurs": "1.95",
+      "procent": 97.5,
+      "kwota": 897.0,
+      "przyrost": 96.0,
       "alert": false
     },
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 7, 00:00 Argentinian Primera Nacional Tristan Suarez — Colon",
       "typ": "O 1.5",
-      "kurs": "1.93",
+      "kurs": "1.94",
       "procent": 97.0,
       "kwota": 352.0,
       "przyrost": 0.0,
@@ -209,7 +209,7 @@
       "kurs": "1.21",
       "procent": 96.3,
       "kwota": 429.0,
-      "przyrost": 134.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -223,52 +223,22 @@
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 6, 05:00 South Korean K1 League Daejeon Citizen — Ulsan Hyundai Horang-i",
-      "typ": "O 1.5",
-      "kurs": "1.2",
-      "procent": 95.2,
-      "kwota": 379.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 8, 18:00 Egyptian Premier Ceramica Cleopatra — Al Mokawloon",
       "typ": "O 2.5",
-      "kurs": "2.48",
+      "kurs": "2.44",
       "procent": 94.9,
       "kwota": 1446.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 6, 05:00 Japanese J League 3 Tottori — Kagoshima Utd",
-      "typ": "U 3.5",
-      "kurs": "1.46",
-      "procent": 94.9,
-      "kwota": 194.0,
-      "przyrost": 40.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 6, 20:00 Moroccan Botola Pro 1 FUS Rabat — IRT Tanger",
       "typ": "O 2.5",
-      "kurs": "2.8",
+      "kurs": "2.78",
       "procent": 94.4,
       "kwota": 105.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 6, 05:00 Japanese J League 2 Sendai — Shonan",
-      "typ": "O 1.5",
-      "kurs": "1.27",
-      "procent": 94.3,
-      "kwota": 752.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -283,6 +253,16 @@
       "alert": false
     },
     {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 6, 06:00 Japanese J League 2 FC Imabari — Oita",
+      "typ": "U 3.5",
+      "kurs": "1.36",
+      "procent": 93.9,
+      "kwota": 2549.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 6, 12:00 Saudi 1st Division Al Jeel — Al-Anwar Club",
       "typ": "O 2.5",
@@ -293,42 +273,22 @@
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 6, 05:00 Japanese J League Hiroshima — Kobe",
-      "typ": "O 1.5",
-      "kurs": "1.2",
-      "procent": 93.7,
-      "kwota": 1389.0,
-      "przyrost": 169.0,
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 6, 20:00 Bolivian Liga de Futbol Profesional Always Ready — CD Gualberto Villarroel",
+      "typ": "1",
+      "kurs": "1.03",
+      "procent": 91.1,
+      "kwota": 367.0,
+      "przyrost": 15.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 6, 16:00 Moroccan Botola Pro 1 Club R Zemamra — Wydad Casablanca",
       "typ": "O 2.5",
-      "kurs": "2.66",
+      "kurs": "2.78",
       "procent": 91.1,
       "kwota": 114.0,
-      "przyrost": 8.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 6, 19:00 Brazilian Cup Gremio — SE Palmeiras",
-      "typ": "U 2.5",
-      "kurs": "1.71",
-      "procent": 90.9,
-      "kwota": 102.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 6, 20:00 Bolivian Liga de Futbol Profesional Always Ready — CD Gualberto Villarroel",
-      "typ": "1",
-      "kurs": "1.03",
-      "procent": 90.7,
-      "kwota": 352.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -337,48 +297,38 @@
       "mecz": "Dec 6, 19:00 Brazilian Cup Gremio — SE Palmeiras",
       "typ": "2",
       "kurs": "1.61",
-      "procent": 90.0,
+      "procent": 89.8,
       "kwota": 285.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 6, 04:00 Japanese J League 2 Yamagata — Iwaki SC",
-      "typ": "2 LIVE",
-      "kurs": "1.33",
-      "procent": 87.6,
-      "kwota": 13667.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 6, 05:00 South Korean K1 League Gangwon — FC Seoul",
-      "typ": "1 HT",
-      "kurs": "2.58",
-      "procent": 85.8,
-      "kwota": 328.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 6, 07:00 Japanese J League FC Machida — Okayama",
-      "typ": "1 HT",
-      "kurs": "2.4",
-      "procent": 73.4,
-      "kwota": 87.0,
+      "mecz": "Dec 6, 05:00 Japanese J League 2 Sendai — Shonan",
+      "typ": "1 LIVE",
+      "kurs": "1.09",
+      "procent": 83.6,
+      "kwota": 6171.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 6, 04:00 Japanese J League 3 Nagano Parceiro — Kanazawa",
-      "typ": "2 LIVE",
-      "kurs": "1.45",
-      "procent": 68.1,
-      "kwota": 1150.0,
+      "mecz": "Dec 6, 05:00 South Korean K1 League Gangwon — FC Seoul",
+      "typ": "1 LIVE",
+      "kurs": "2.1",
+      "procent": 82.6,
+      "kwota": 72414.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 6, 05:00 Japanese J League 3 Kamatamare Sanuki — Fukushima Utd",
+      "typ": "2 HT",
+      "kurs": "1.04",
+      "procent": 79.3,
+      "kwota": 90.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -386,9 +336,169 @@
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 6, 04:00 Japanese J League 3 Nagano Parceiro — Kanazawa",
       "typ": "U 2.5 LIVE",
-      "kurs": "1.87",
-      "procent": 50.2,
-      "kwota": 620.0,
+      "kurs": "1.06",
+      "procent": 78.3,
+      "kwota": 7530.0,
+      "przyrost": 6910.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 6, 05:00 South Korean K1 League Jeonbuk Motors — Incheon Utd",
+      "typ": "1 LIVE",
+      "kurs": "1.45",
+      "procent": 75.6,
+      "kwota": 7186.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 6, 05:00 Japanese J League 2 Sendai — Shonan",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.18",
+      "procent": 75.0,
+      "kwota": 957.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 6, 04:00 Japanese J League 3 Nagano Parceiro — Kanazawa",
+      "typ": "2 LIVE",
+      "kurs": "2.62",
+      "procent": 73.6,
+      "kwota": 2273.0,
+      "przyrost": 1123.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 6, 05:00 Japanese J League Hiroshima — Kobe",
+      "typ": "1 LIVE",
+      "kurs": "2.14",
+      "procent": 73.4,
+      "kwota": 25404.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 6, 07:00 Japanese J League FC Machida — Okayama",
+      "typ": "1 HT",
+      "kurs": "2.38",
+      "procent": 73.4,
+      "kwota": 87.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 6, 05:00 Japanese J League 3 Nara Club — FC Osaka",
+      "typ": "2 LIVE",
+      "kurs": "2.94",
+      "procent": 72.7,
+      "kwota": 1548.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 6, 05:00 Japanese J League 3 Nara Club — FC Osaka",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.2",
+      "procent": 70.0,
+      "kwota": 686.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 6, 05:00 South Korean K1 League Jeonbuk Motors — Incheon Utd",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.71",
+      "procent": 68.2,
+      "kwota": 3835.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 6, 05:00 Japanese J League 2 Toyama — Omiya",
+      "typ": "1 LIVE",
+      "kurs": "1.41",
+      "procent": 67.5,
+      "kwota": 8725.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 6, 05:00 Japanese J League 3 Tottori — Kagoshima Utd",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.2",
+      "procent": 66.7,
+      "kwota": 1223.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 6, 05:00 Japanese J League 3 Renofa Yamaguchi — Kumamoto",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.6",
+      "procent": 66.5,
+      "kwota": 1262.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 6, 05:00 Japanese J League 3 Tottori — Kagoshima Utd",
+      "typ": "2 LIVE",
+      "kurs": "1.94",
+      "procent": 64.9,
+      "kwota": 1494.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 6, 05:00 Japanese J League Hiroshima — Kobe",
+      "typ": "O 2.5 LIVE",
+      "kurs": "3.65",
+      "procent": 63.9,
+      "kwota": 5676.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 6, 05:00 South Korean K1 League Gangwon — FC Seoul",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.22",
+      "procent": 60.7,
+      "kwota": 4161.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 6, 05:00 Japanese J League 3 Renofa Yamaguchi — Kumamoto",
+      "typ": "1 LIVE",
+      "kurs": "1.32",
+      "procent": 56.1,
+      "kwota": 766.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 6, 05:00 South Korean K1 League Daejeon Citizen — Ulsan Hyundai Horang-i",
+      "typ": "2 LIVE",
+      "kurs": "28.0",
+      "procent": 50.6,
+      "kwota": 4130.0,
       "przyrost": 0.0,
       "alert": false
     }
