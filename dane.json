@@ -1,7 +1,17 @@
 {
-  "aktualizacja_utc": "2026-12-07 03:38",
-  "liczba_zdarzen": 23,
+  "aktualizacja_utc": "2026-12-07 04:53",
+  "liczba_zdarzen": 27,
   "zdarzenia": [
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 7, 14:45 Saudi U21 Elite League Al-Faisaly Harmah U21 — Al Ansar U21",
+      "typ": "O 2.5",
+      "kurs": "1.49",
+      "procent": 99.1,
+      "kwota": 1676.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 7, 14:55 Saudi U21 Elite League Al Jabalain U21 — Damac FC U21",
@@ -16,7 +26,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 7, 14:30 Saudi U21 Elite League Al-Fateh Al-Hasa U21 — Al-Qadisiyah U21",
       "typ": "O 2.5",
-      "kurs": "1.58",
+      "kurs": "1.59",
       "procent": 99.1,
       "kwota": 508.0,
       "przyrost": 0.0,
@@ -26,7 +36,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 7, 12:10 Saudi U21 Elite League Al-Hilal Riyadh U21 — Al Ettifaq U21",
       "typ": "O 3.5",
-      "kurs": "2.3",
+      "kurs": "2.34",
       "procent": 99.1,
       "kwota": 305.0,
       "przyrost": 0.0,
@@ -68,7 +78,17 @@
       "typ": "1",
       "kurs": "1.5",
       "procent": 99.0,
-      "kwota": 204.0,
+      "kwota": 206.0,
+      "przyrost": 2.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 7, 11:00 Vietnamese V-League SHB Da Nang — Viettel FC",
+      "typ": "O 3.5",
+      "kurs": "4.6",
+      "procent": 98.9,
+      "kwota": 460.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -76,7 +96,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 7, 12:15 Saudi 1st Division Al-Zulfi SC — Dhamk",
       "typ": "O 2.5",
-      "kurs": "1.99",
+      "kurs": "2.0",
       "procent": 98.9,
       "kwota": 372.0,
       "przyrost": 0.0,
@@ -86,7 +106,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 7, 13:00 Indian I-League Nagaland United — Chanmari FC",
       "typ": "O 2.5",
-      "kurs": "1.73",
+      "kurs": "1.75",
       "procent": 98.9,
       "kwota": 251.0,
       "przyrost": 0.0,
@@ -104,21 +124,11 @@
     },
     {
       "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 7, 14:30 Saudi U21 Elite League Al-Fateh Al-Hasa U21 — Al-Qadisiyah U21",
+      "mecz": "Dec 7, 14:45 Saudi U21 Elite League Al-Faisaly Harmah U21 — Al Ansar U21",
       "typ": "O 3.5",
-      "kurs": "2.4",
-      "procent": 98.1,
-      "kwota": 507.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 7, 13:00 Indian I-League Nagaland United — Chanmari FC",
-      "typ": "O 3.5",
-      "kurs": "2.76",
+      "kurs": "2.22",
       "procent": 98.0,
-      "kwota": 197.0,
+      "kwota": 1898.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -127,8 +137,18 @@
       "mecz": "Dec 7, 23:00 Bolivian Liga de Futbol Profesional Club Independiente Petrolero — The Strongest",
       "typ": "1",
       "kurs": "1.6",
-      "procent": 97.9,
-      "kwota": 452.0,
+      "procent": 98.0,
+      "kwota": 470.0,
+      "przyrost": 18.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 7, 13:00 Indian I-League Nagaland United — Chanmari FC",
+      "typ": "O 3.5",
+      "kurs": "2.84",
+      "procent": 98.0,
+      "kwota": 197.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -136,9 +156,19 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 7, 23:00 Bolivian Liga de Futbol Profesional Blooming Santa Cruz — Real Potosi",
       "typ": "O 1.5",
-      "kurs": "1.23",
+      "kurs": "1.22",
       "procent": 97.8,
       "kwota": 676.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 9, 01:15 Colombian Primera A America de Cali S.A — Atletico Bucaramanga",
+      "typ": "O 1.5",
+      "kurs": "1.42",
+      "procent": 97.3,
+      "kwota": 160.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -164,9 +194,19 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 8, 18:00 Egyptian Premier Ceramica Cleopatra — Al Mokawloon",
+      "typ": "O 1.5",
+      "kurs": "1.5",
+      "procent": 97.1,
+      "kwota": 162.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 7, 14:55 Saudi U21 Elite League Al Jabalain U21 — Damac FC U21",
       "typ": "U 1.5",
-      "kurs": "4.3",
+      "kurs": "4.4",
       "procent": 97.1,
       "kwota": 145.0,
       "przyrost": 0.0,
@@ -194,6 +234,16 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 7, 14:45 Saudi U21 Elite League Al-Faisaly Harmah U21 — Al Ansar U21",
+      "typ": "U 1.5",
+      "kurs": "2.56",
+      "procent": 96.8,
+      "kwota": 327.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 8, 15:00 Egyptian Premier El Geish — Wadi Degla",
       "typ": "O 1.5",
       "kurs": "1.61",
@@ -206,7 +256,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 7, 23:00 Bolivian Liga de Futbol Profesional Nacional Potosi — San Antonio Bulo Bulo",
       "typ": "O 1.5",
-      "kurs": "1.07",
+      "kurs": "1.08",
       "procent": 96.2,
       "kwota": 577.0,
       "przyrost": 0.0,
@@ -217,19 +267,9 @@
       "mecz": "Dec 9, 17:00 FIFA Intercontinental Cup SE Palmeiras — Toluca",
       "typ": "1",
       "kurs": "2.34",
-      "procent": 88.2,
-      "kwota": 110.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 7, 23:00 Bolivian Liga de Futbol Profesional Blooming Santa Cruz — Real Potosi",
-      "typ": "2",
-      "kurs": "2.84",
-      "procent": 76.8,
-      "kwota": 570.0,
-      "przyrost": 0.0,
+      "procent": 88.3,
+      "kwota": 111.0,
+      "przyrost": 1.0,
       "alert": false
     }
   ]
