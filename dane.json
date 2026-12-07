@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-07 21:06",
-  "liczba_zdarzen": 25,
+  "aktualizacja_utc": "2026-12-07 22:08",
+  "liczba_zdarzen": 27,
   "zdarzenia": [
     {
       "rynek": "O/U 2.5 (Pre)",
@@ -9,7 +9,7 @@
       "kurs": "1.66",
       "procent": 99.5,
       "kwota": 206.0,
-      "przyrost": 74.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -23,12 +23,12 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 7, 21:00 Honduras Reserve League Real Espana (Res) — FC Olancho (Res)",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.15",
-      "procent": 98.1,
-      "kwota": 392.0,
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 9, 18:00 Egyptian Premier Zamalek — Al-Masry",
+      "typ": "O 2.5",
+      "kurs": "2.16",
+      "procent": 99.0,
+      "kwota": 327.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -66,10 +66,10 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 8, 00:30 Aruban Division di Honor SV La Fama — SV Britannia",
       "typ": "2",
-      "kurs": "2.0",
+      "kurs": "1.99",
       "procent": 97.3,
-      "kwota": 729.0,
-      "przyrost": 154.0,
+      "kwota": 735.0,
+      "przyrost": 6.0,
       "alert": false
     },
     {
@@ -86,7 +86,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 8, 15:30 Other Competitions Soccer Al Shabab — Al-Duhail SC",
       "typ": "O 3.5",
-      "kurs": "1.02",
+      "kurs": "1.2",
       "procent": 97.2,
       "kwota": 3430.0,
       "przyrost": 0.0,
@@ -146,7 +146,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 8, 08:30 Indonesian Liga 3 Bojonegoro FC — Persika Karanganyar",
       "typ": "O 3.5",
-      "kurs": "2.5",
+      "kurs": "2.54",
       "procent": 96.4,
       "kwota": 474.0,
       "przyrost": 0.0,
@@ -154,7 +154,7 @@
     },
     {
       "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 8, 10:30 Indian I-League Dempo — Rajasthan Utd",
+      "mecz": "Dec 8, 10:30 Indian I-League Dempo — Rajasthan United Football Club",
       "typ": "O 2.5",
       "kurs": "1.27",
       "procent": 95.3,
@@ -176,17 +176,27 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 9, 17:00 FIFA Intercontinental Cup SE Palmeiras — Toluca",
       "typ": "1",
-      "kurs": "2.32",
+      "kurs": "2.36",
       "procent": 94.6,
       "kwota": 314.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 7, 21:00 Honduras Reserve League Real Espana (Res) — FC Olancho (Res)",
+      "typ": "O 2.5 LIVE",
+      "kurs": "2.1",
+      "procent": 94.5,
+      "kwota": 847.0,
+      "przyrost": 455.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 8, 14:00 Other Competitions Soccer Kazma Sc — Al-Ettifaq",
       "typ": "U 2.5",
-      "kurs": "1.05",
+      "kurs": "1.09",
       "procent": 94.3,
       "kwota": 2370.0,
       "przyrost": 0.0,
@@ -218,37 +228,47 @@
       "typ": "1",
       "kurs": "2.28",
       "procent": 91.2,
-      "kwota": 637.0,
-      "przyrost": 0.0,
+      "kwota": 638.0,
+      "przyrost": 1.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 8, 22:45 Colombian Primera B Real Cartagena — Envigado",
       "typ": "1",
-      "kurs": "1.96",
+      "kurs": "1.98",
       "procent": 90.0,
       "kwota": 123.0,
-      "przyrost": 22.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 8, 18:00 Egyptian Premier Al Ittihad (EGY) — ENPPI",
-      "typ": "X",
-      "kurs": "2.6",
-      "procent": 80.9,
-      "kwota": 389.0,
-      "przyrost": 35.0,
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 7, 23:00 Bolivian Liga de Futbol Profesional Club Independiente Petrolero — The Strongest",
+      "typ": "1 HT",
+      "kurs": "1.77",
+      "procent": 75.2,
+      "kwota": 110.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 7, 23:00 Bolivian Liga de Futbol Profesional Blooming Santa Cruz — Real Potosi",
       "typ": "1 HT",
-      "kurs": "3.15",
-      "procent": 66.6,
-      "kwota": 124.0,
+      "kurs": "3.05",
+      "procent": 67.4,
+      "kwota": 129.0,
+      "przyrost": 5.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 7, 21:00 Honduras Reserve League Real Espana (Res) — FC Olancho (Res)",
+      "typ": "2 LIVE",
+      "kurs": "1.97",
+      "procent": 66.2,
+      "kwota": 2727.0,
       "przyrost": 0.0,
       "alert": false
     }
