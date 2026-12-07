@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-07 22:08",
-  "liczba_zdarzen": 27,
+  "aktualizacja_utc": "2026-12-07 23:17",
+  "liczba_zdarzen": 29,
   "zdarzenia": [
     {
       "rynek": "O/U 2.5 (Pre)",
@@ -33,6 +33,16 @@
       "alert": false
     },
     {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 8, 17:30 South African Premier Division Siwelele FC — Durban City",
+      "typ": "X",
+      "kurs": "2.84",
+      "procent": 98.4,
+      "kwota": 159.0,
+      "przyrost": 41.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 9, 18:00 Egyptian Premier Zamalek — Al-Masry",
       "typ": "O 1.5",
@@ -50,26 +60,6 @@
       "procent": 97.9,
       "kwota": 179.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 8, 17:30 South African Premier Division Siwelele FC — Durban City",
-      "typ": "X",
-      "kurs": "2.84",
-      "procent": 97.8,
-      "kwota": 118.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 8, 00:30 Aruban Division di Honor SV La Fama — SV Britannia",
-      "typ": "2",
-      "kurs": "1.99",
-      "procent": 97.3,
-      "kwota": 735.0,
-      "przyrost": 6.0,
       "alert": false
     },
     {
@@ -136,7 +126,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 8, 15:00 Egyptian Premier El Geish — Wadi Degla",
       "typ": "O 1.5",
-      "kurs": "1.62",
+      "kurs": "1.61",
       "procent": 96.7,
       "kwota": 157.0,
       "przyrost": 0.0,
@@ -156,7 +146,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 8, 10:30 Indian I-League Dempo — Rajasthan United Football Club",
       "typ": "O 2.5",
-      "kurs": "1.27",
+      "kurs": "1.28",
       "procent": 95.3,
       "kwota": 113.0,
       "przyrost": 0.0,
@@ -176,20 +166,10 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 9, 17:00 FIFA Intercontinental Cup SE Palmeiras — Toluca",
       "typ": "1",
-      "kurs": "2.36",
+      "kurs": "2.32",
       "procent": 94.6,
       "kwota": 314.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 7, 21:00 Honduras Reserve League Real Espana (Res) — FC Olancho (Res)",
-      "typ": "O 2.5 LIVE",
-      "kurs": "2.1",
-      "procent": 94.5,
-      "kwota": 847.0,
-      "przyrost": 455.0,
       "alert": false
     },
     {
@@ -206,7 +186,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 8, 11:00 Thai League Cup Khonkaen — Sukhothai",
       "typ": "O 3.5",
-      "kurs": "1.17",
+      "kurs": "1.18",
       "procent": 93.8,
       "kwota": 255.0,
       "przyrost": 0.0,
@@ -214,11 +194,31 @@
     },
     {
       "rynek": "1X2 (Pre)",
+      "mecz": "Dec 8, 00:30 Aruban Division di Honor SV La Fama — SV Britannia",
+      "typ": "2",
+      "kurs": "1.96",
+      "procent": 93.4,
+      "kwota": 752.0,
+      "przyrost": 17.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
       "mecz": "Dec 9, 01:15 Colombian Primera A Millonarios — Deportivo Cali",
       "typ": "1",
-      "kurs": "1.52",
-      "procent": 92.6,
+      "kurs": "1.55",
+      "procent": 92.1,
       "kwota": 386.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 8, 10:00 Thai League Cup Burapha United — Rasi Salai United FC",
+      "typ": "1",
+      "kurs": "1.77",
+      "procent": 91.4,
+      "kwota": 151.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -226,49 +226,69 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 8, 23:00 Peruvian Primera Division Universitario de Deportes — Alianza Lima",
       "typ": "1",
-      "kurs": "2.28",
+      "kurs": "2.3",
       "procent": 91.2,
       "kwota": 638.0,
-      "przyrost": 1.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 7, 23:00 Bolivian Liga de Futbol Profesional Nacional Potosi — San Antonio Bulo Bulo",
+      "typ": "1 LIVE",
+      "kurs": "1.18",
+      "procent": 91.0,
+      "kwota": 19239.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 8, 22:45 Colombian Primera B Real Cartagena — Envigado",
       "typ": "1",
-      "kurs": "1.98",
+      "kurs": "1.99",
       "procent": 90.0,
       "kwota": 123.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "1X2 HT (Pre)",
+      "rynek": "1X2 (LIVE)",
       "mecz": "Dec 7, 23:00 Bolivian Liga de Futbol Profesional Club Independiente Petrolero — The Strongest",
-      "typ": "1 HT",
-      "kurs": "1.77",
-      "procent": 75.2,
-      "kwota": 110.0,
+      "typ": "1 LIVE",
+      "kurs": "1.66",
+      "procent": 85.2,
+      "kwota": 22206.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 7, 23:00 Bolivian Liga de Futbol Profesional Blooming Santa Cruz — Real Potosi",
-      "typ": "1 HT",
-      "kurs": "3.05",
-      "procent": 67.4,
-      "kwota": 129.0,
-      "przyrost": 5.0,
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 7, 23:00 Bolivian Liga de Futbol Profesional Nacional Potosi — San Antonio Bulo Bulo",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.31",
+      "procent": 84.6,
+      "kwota": 7213.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 7, 21:00 Honduras Reserve League Real Espana (Res) — FC Olancho (Res)",
-      "typ": "2 LIVE",
-      "kurs": "1.97",
-      "procent": 66.2,
-      "kwota": 2727.0,
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 7, 23:00 Bolivian Liga de Futbol Profesional Blooming Santa Cruz — Real Potosi",
+      "typ": "O 2.5 LIVE",
+      "kurs": "2.12",
+      "procent": 70.7,
+      "kwota": 9189.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 7, 23:00 Bolivian Liga de Futbol Profesional Club Independiente Petrolero — The Strongest",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.07",
+      "procent": 57.8,
+      "kwota": 1267.0,
       "przyrost": 0.0,
       "alert": false
     }
