@@ -1,15 +1,25 @@
 {
-  "aktualizacja_utc": "2026-12-07 07:39",
-  "liczba_zdarzen": 28,
+  "aktualizacja_utc": "2026-12-07 09:12",
+  "liczba_zdarzen": 34,
   "zdarzenia": [
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 8, 23:00 Peruvian Primera Division Universitario de Deportes — Alianza Lima",
+      "typ": "U 2.5",
+      "kurs": "1.67",
+      "procent": 100.0,
+      "kwota": 131.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 9, 01:15 Colombian Primera A Millonarios — Deportivo Cali",
       "typ": "1",
       "kurs": "1.54",
       "procent": 99.4,
-      "kwota": 332.0,
-      "przyrost": 6.0,
+      "kwota": 336.0,
+      "przyrost": 4.0,
       "alert": false
     },
     {
@@ -19,16 +29,6 @@
       "kurs": "1.47",
       "procent": 99.1,
       "kwota": 1676.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 7, 10:00 Other Competitions Soccer Hakla — Koforidua Semper Fi FC",
-      "typ": "O 2.5",
-      "kurs": "1.86",
-      "procent": 99.1,
-      "kwota": 754.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -83,33 +83,33 @@
       "alert": false
     },
     {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 7, 11:00 Vietnamese V-League SHB Da Nang — Viettel FC",
-      "typ": "O 3.5",
-      "kurs": "4.9",
-      "procent": 98.9,
-      "kwota": 464.0,
-      "przyrost": 4.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 7, 12:15 Saudi 1st Division Al-Zulfi SC — Dhamk",
+      "mecz": "Dec 7, 13:00 Indian I-League Nagaland United — Chanmari FC",
       "typ": "O 2.5",
-      "kurs": "2.02",
+      "kurs": "1.77",
       "procent": 98.9,
-      "kwota": 372.0,
+      "kwota": 252.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 7, 13:00 Indian I-League Nagaland United — Chanmari FC",
+      "mecz": "Dec 7, 10:00 Other Competitions Soccer Hakla — Koforidua Semper Fi FC",
       "typ": "O 2.5",
-      "kurs": "1.76",
-      "procent": 98.9,
-      "kwota": 252.0,
-      "przyrost": 1.0,
+      "kurs": "2.14",
+      "procent": 98.7,
+      "kwota": 754.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 7, 16:00 Other Competitions Soccer Black Man Warrior FC — Freeport",
+      "typ": "O 3.5",
+      "kurs": "1.11",
+      "procent": 98.3,
+      "kwota": 208.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -138,17 +138,27 @@
       "typ": "1",
       "kurs": "1.56",
       "procent": 98.0,
-      "kwota": 476.0,
-      "przyrost": -1.0,
+      "kwota": 488.0,
+      "przyrost": 12.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 7, 13:00 Indian I-League Nagaland United — Chanmari FC",
       "typ": "O 3.5",
-      "kurs": "2.92",
+      "kurs": "2.96",
       "procent": 98.0,
       "kwota": 197.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 7, 16:00 Other Competitions Soccer Gardnersville FC — District 17 FC",
+      "typ": "O 3.5",
+      "kurs": "1.09",
+      "procent": 97.9,
+      "kwota": 3096.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -156,9 +166,19 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 8, 23:00 Peruvian Primera Division Universitario de Deportes — Alianza Lima",
       "typ": "1",
-      "kurs": "2.02",
+      "kurs": "1.97",
       "procent": 97.9,
       "kwota": 123.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 7, 23:00 Bolivian Liga de Futbol Profesional Blooming Santa Cruz — Real Potosi",
+      "typ": "O 1.5",
+      "kurs": "1.21",
+      "procent": 97.8,
+      "kwota": 676.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -253,6 +273,16 @@
       "alert": false
     },
     {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 7, 12:15 Saudi 1st Division Al-Zulfi SC — Dhamk",
+      "typ": "O 2.5",
+      "kurs": "2.02",
+      "procent": 96.4,
+      "kwota": 372.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 7, 23:00 Bolivian Liga de Futbol Profesional Nacional Potosi — San Antonio Bulo Bulo",
       "typ": "O 1.5",
@@ -279,6 +309,36 @@
       "kurs": "2.34",
       "procent": 88.3,
       "kwota": 111.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 7, 11:00 Vietnamese V-League SHB Da Nang — Viettel FC",
+      "typ": "2",
+      "kurs": "2.38",
+      "procent": 84.1,
+      "kwota": 312.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 7, 08:30 Indonesian Championship RANS Nusantara FC — PS Barito Putera",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.26",
+      "procent": 68.0,
+      "kwota": 813.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 7, 08:30 Indonesian Championship RANS Nusantara FC — PS Barito Putera",
+      "typ": "2 LIVE",
+      "kurs": "3.15",
+      "procent": 50.5,
+      "kwota": 1737.0,
       "przyrost": 0.0,
       "alert": false
     }
