@@ -1,12 +1,12 @@
 {
-  "aktualizacja_utc": "2026-12-07 17:33",
-  "liczba_zdarzen": 22,
+  "aktualizacja_utc": "2026-12-07 18:35",
+  "liczba_zdarzen": 23,
   "zdarzenia": [
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 8, 23:00 Peruvian Primera Division Universitario de Deportes — Alianza Lima",
       "typ": "U 2.5",
-      "kurs": "1.67",
+      "kurs": "1.66",
       "procent": 99.2,
       "kwota": 132.0,
       "przyrost": 0.0,
@@ -26,7 +26,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 8, 15:00 Egyptian Premier El Geish — Wadi Degla",
       "typ": "U 3.5",
-      "kurs": "1.17",
+      "kurs": "1.14",
       "procent": 99.1,
       "kwota": 300.0,
       "przyrost": 0.0,
@@ -36,7 +36,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 9, 18:00 Egyptian Premier Zamalek — Al-Masry",
       "typ": "O 2.5",
-      "kurs": "2.12",
+      "kurs": "2.16",
       "procent": 99.0,
       "kwota": 327.0,
       "przyrost": 0.0,
@@ -53,10 +53,30 @@
       "alert": false
     },
     {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 9, 18:00 Egyptian Premier Zamalek — Al-Masry",
+      "typ": "O 1.5",
+      "kurs": "1.4",
+      "procent": 98.1,
+      "kwota": 145.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 9, 18:00 Egyptian Premier Modern Sport FC — Olympic El Qanal",
+      "typ": "O 1.5",
+      "kurs": "1.48",
+      "procent": 97.9,
+      "kwota": 179.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 7, 21:00 Honduras Reserve League Real Espana (Res) — FC Olancho (Res)",
       "typ": "O 3.5",
-      "kurs": "2.4",
+      "kurs": "2.38",
       "procent": 97.8,
       "kwota": 849.0,
       "przyrost": 0.0,
@@ -66,7 +86,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 9, 01:15 Colombian Primera A America de Cali S.A — Atletico Bucaramanga",
       "typ": "O 1.5",
-      "kurs": "1.41",
+      "kurs": "1.42",
       "procent": 97.3,
       "kwota": 160.0,
       "przyrost": 0.0,
@@ -79,16 +99,6 @@
       "kurs": "1.38",
       "procent": 97.2,
       "kwota": 259.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 8, 23:00 Peruvian Primera Division Universitario de Deportes — Alianza Lima",
-      "typ": "1",
-      "kurs": "2.14",
-      "procent": 97.1,
-      "kwota": 236.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -116,9 +126,19 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 8, 15:00 Egyptian Premier El Geish — Wadi Degla",
       "typ": "O 1.5",
-      "kurs": "1.59",
+      "kurs": "1.61",
       "procent": 96.7,
       "kwota": 157.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 8, 08:30 Indonesian Liga 3 Bojonegoro FC — Persika Karanganyar",
+      "typ": "O 3.5",
+      "kurs": "1.2",
+      "procent": 96.4,
+      "kwota": 474.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -143,16 +163,6 @@
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 7, 23:00 Bolivian Liga de Futbol Profesional Blooming Santa Cruz — Real Potosi",
-      "typ": "O 1.5",
-      "kurs": "1.22",
-      "procent": 95.6,
-      "kwota": 714.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 8, 10:30 Indian I-League Dempo — Rajasthan Utd",
       "typ": "O 2.5",
@@ -160,6 +170,16 @@
       "procent": 95.3,
       "kwota": 113.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 7, 23:00 Bolivian Liga de Futbol Profesional Blooming Santa Cruz — Real Potosi",
+      "typ": "O 1.5",
+      "kurs": "1.23",
+      "procent": 95.0,
+      "kwota": 731.0,
+      "przyrost": 17.0,
       "alert": false
     },
     {
@@ -194,32 +214,22 @@
     },
     {
       "rynek": "1X2 (Pre)",
-      "mecz": "Dec 7, 23:00 Bolivian Liga de Futbol Profesional Club Independiente Petrolero — The Strongest",
+      "mecz": "Dec 9, 01:15 Colombian Primera A Millonarios — Deportivo Cali",
       "typ": "1",
-      "kurs": "1.54",
-      "procent": 90.5,
-      "kwota": 1588.0,
-      "przyrost": 222.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 7, 16:00 Other Competitions Soccer Gardnersville FC — District 17 FC",
-      "typ": "1 LIVE",
-      "kurs": "2.92",
-      "procent": 90.0,
-      "kwota": 158.0,
+      "kurs": "1.51",
+      "procent": 92.3,
+      "kwota": 372.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 7, 16:00 Other Competitions Soccer Black Man Warrior FC — Freeport",
-      "typ": "1 LIVE",
-      "kurs": "3.05",
-      "procent": 69.6,
-      "kwota": 115.0,
-      "przyrost": 0.0,
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 8, 23:00 Peruvian Primera Division Universitario de Deportes — Alianza Lima",
+      "typ": "1",
+      "kurs": "2.28",
+      "procent": 91.2,
+      "kwota": 637.0,
+      "przyrost": 401.0,
       "alert": false
     }
   ]
