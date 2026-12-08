@@ -1,14 +1,14 @@
 {
-  "aktualizacja_utc": "2026-12-08 08:30",
-  "liczba_zdarzen": 25,
+  "aktualizacja_utc": "2026-12-08 09:46",
+  "liczba_zdarzen": 28,
   "zdarzenia": [
     {
       "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 8, 15:00 Egyptian Premier El Geish — Wadi Degla",
+      "mecz": "Dec 8, 23:00 Peruvian Primera Division Universitario de Deportes — Alianza Lima",
       "typ": "X HT",
-      "kurs": "1.96",
+      "kurs": "2.12",
       "procent": 100.0,
-      "kwota": 176.0,
+      "kwota": 129.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -33,36 +33,6 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 9, 18:00 Egyptian Premier Zamalek — Al-Masry",
-      "typ": "O 2.5",
-      "kurs": "2.16",
-      "procent": 99.0,
-      "kwota": 327.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 8, 15:00 Egyptian Premier El Geish — Wadi Degla",
-      "typ": "U 3.5",
-      "kurs": "1.15",
-      "procent": 98.5,
-      "kwota": 300.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 8, 08:30 Bangladesh Cup Brothers Union — Dhaka Abahani",
-      "typ": "O 1.5",
-      "kurs": "1.21",
-      "procent": 98.2,
-      "kwota": 689.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 9, 18:00 Egyptian Premier Zamalek — Al-Masry",
       "typ": "O 1.5",
@@ -83,12 +53,42 @@
       "alert": false
     },
     {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 8, 17:30 South African Premier Division Siwelele FC — Durban City",
+      "typ": "X",
+      "kurs": "2.86",
+      "procent": 97.7,
+      "kwota": 323.0,
+      "przyrost": 57.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 9, 01:15 Colombian Primera A America de Cali S.A — Atletico Bucaramanga",
       "typ": "O 1.5",
-      "kurs": "1.43",
-      "procent": 97.3,
-      "kwota": 160.0,
+      "kurs": "1.44",
+      "procent": 97.4,
+      "kwota": 165.0,
+      "przyrost": 5.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 8, 15:00 Egyptian Premier El Geish — Wadi Degla",
+      "typ": "U 3.5",
+      "kurs": "1.15",
+      "procent": 97.2,
+      "kwota": 300.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 8, 10:00 Azerbaijan 1st Division Baku Sporting — Zaqatala",
+      "typ": "U 3.5",
+      "kurs": "1.48",
+      "procent": 97.0,
+      "kwota": 1622.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -97,59 +97,9 @@
       "mecz": "Dec 8, 15:30 Other Competitions Soccer Al Shabab — Al-Duhail SC",
       "typ": "O 3.5",
       "kurs": "2.52",
-      "procent": 97.2,
-      "kwota": 3430.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 8, 15:30 Other Competitions Soccer Al Shabab — Al-Duhail SC",
-      "typ": "O 2.5",
-      "kurs": "1.59",
-      "procent": 97.2,
-      "kwota": 309.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 8, 17:30 South African Premier Division Siwelele FC — Durban City",
-      "typ": "X",
-      "kurs": "2.86",
-      "procent": 97.2,
-      "kwota": 266.0,
-      "przyrost": 82.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 8, 15:00 Egyptian Premier El Geish — Wadi Degla",
-      "typ": "O 1.5",
-      "kurs": "1.65",
-      "procent": 97.1,
-      "kwota": 178.0,
-      "przyrost": 21.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 8, 18:00 Egyptian Premier Ceramica Cleopatra — Al Mokawloon",
-      "typ": "O 1.5",
-      "kurs": "1.52",
-      "procent": 97.1,
-      "kwota": 162.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 8, 10:00 Azerbaijan 1st Division Baku Sporting — Zaqatala",
-      "typ": "U 3.5",
-      "kurs": "1.46",
-      "procent": 97.0,
-      "kwota": 1622.0,
-      "przyrost": 0.0,
+      "procent": 96.5,
+      "kwota": 3442.0,
+      "przyrost": 12.0,
       "alert": false
     },
     {
@@ -158,18 +108,8 @@
       "typ": "U 2.5",
       "kurs": "1.83",
       "procent": 96.1,
-      "kwota": 217.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 8, 08:30 Indonesian Liga 3 Bojonegoro FC — Persika Karanganyar",
-      "typ": "O 3.5",
-      "kurs": "4.4",
-      "procent": 96.0,
-      "kwota": 481.0,
-      "przyrost": 0.0,
+      "kwota": 216.0,
+      "przyrost": -1.0,
       "alert": false
     },
     {
@@ -178,8 +118,8 @@
       "typ": "1",
       "kurs": "1.62",
       "procent": 95.9,
-      "kwota": 1174.0,
-      "przyrost": 11.0,
+      "kwota": 1180.0,
+      "przyrost": 6.0,
       "alert": false
     },
     {
@@ -187,68 +127,158 @@
       "mecz": "Dec 8, 10:30 Indian I-League Dempo — Rajasthan United Football Club",
       "typ": "O 2.5",
       "kurs": "1.81",
-      "procent": 95.4,
-      "kwota": 114.0,
-      "przyrost": 1.0,
+      "procent": 95.5,
+      "kwota": 116.0,
+      "przyrost": 2.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 8, 15:00 Egyptian Premier El Geish — Wadi Degla",
+      "typ": "X HT",
+      "kurs": "1.93",
+      "procent": 94.9,
+      "kwota": 208.0,
+      "przyrost": 32.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 8, 08:30 Bangladesh Cup Brothers Union — Dhaka Abahani",
+      "typ": "2 LIVE",
+      "kurs": "1.01",
+      "procent": 93.1,
+      "kwota": 3444.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 8, 23:00 Peruvian Primera Division Universitario de Deportes — Alianza Lima",
+      "typ": "O 1.5",
+      "kurs": "1.51",
+      "procent": 92.7,
+      "kwota": 323.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 8, 14:00 Other Competitions Soccer Kazma Sc — Al-Ettifaq",
-      "typ": "U 2.5",
-      "kurs": "2.1",
-      "procent": 94.3,
-      "kwota": 2370.0,
-      "przyrost": 0.0,
+      "mecz": "Dec 8, 15:30 Other Competitions Soccer Al Shabab — Al-Duhail SC",
+      "typ": "O 2.5",
+      "kurs": "1.62",
+      "procent": 92.4,
+      "kwota": 315.0,
+      "przyrost": 6.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 10, 00:30 Colombian Primera A Santa Fe — Ind Medellin",
       "typ": "1",
-      "kurs": "1.98",
+      "kurs": "2.0",
       "procent": 92.0,
       "kwota": 287.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
+      "rynek": "1X2 (LIVE)",
       "mecz": "Dec 8, 08:30 Bangladesh Cup Chattogram City — Fortis FC Limited",
-      "typ": "2",
+      "typ": "2 LIVE",
+      "kurs": "1.07",
+      "procent": 91.1,
+      "kwota": 5653.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 8, 08:30 Bangladesh Cup Brothers Union — Dhaka Abahani",
+      "typ": "O 2.5 LIVE",
       "kurs": "1.22",
-      "procent": 87.8,
-      "kwota": 2860.0,
-      "przyrost": 943.0,
+      "procent": 83.8,
+      "kwota": 1958.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 8, 22:45 Colombian Primera B Real Cartagena — Envigado",
-      "typ": "1",
-      "kurs": "1.88",
-      "procent": 87.8,
-      "kwota": 155.0,
-      "przyrost": 7.0,
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 8, 08:30 Indonesian Liga 3 Bojonegoro FC — Persika Karanganyar",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.6",
+      "procent": 80.4,
+      "kwota": 4245.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 8, 23:00 Peruvian Primera Division Universitario de Deportes — Alianza Lima",
-      "typ": "1",
-      "kurs": "2.4",
-      "procent": 86.3,
-      "kwota": 752.0,
-      "przyrost": 20.0,
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 8, 08:30 Indonesian Liga 3 Persikotas Nusantara — Persikota Tangerang",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.1",
+      "procent": 79.0,
+      "kwota": 1242.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 8, 08:30 Bangladesh Cup Chattogram City — Fortis FC Limited",
-      "typ": "2 HT",
-      "kurs": "1.63",
-      "procent": 74.8,
-      "kwota": 275.0,
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 8, 08:30 Indonesian Liga 3 Persipa Pati — Persibangga Purbalingga",
+      "typ": "1 LIVE",
+      "kurs": "1.25",
+      "procent": 78.2,
+      "kwota": 871.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 8, 08:30 Indonesian Liga 3 Persiba Bantul — Tri Brata Rafflesia FC",
+      "typ": "2 LIVE",
+      "kurs": "1.02",
+      "procent": 62.5,
+      "kwota": 294.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 8, 08:30 Indonesian Liga 3 Persipa Pati — Persibangga Purbalingga",
+      "typ": "O 2.5 LIVE",
+      "kurs": "2.54",
+      "procent": 61.5,
+      "kwota": 269.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 8, 08:30 Indonesian Liga 3 Bojonegoro FC — Persika Karanganyar",
+      "typ": "2 LIVE",
+      "kurs": "2.34",
+      "procent": 55.0,
+      "kwota": 475.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 8, 08:30 Indonesian Liga 3 Batavia FC — Persekat Kabupaten Tegal",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.44",
+      "procent": 52.5,
+      "kwota": 170.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 8, 08:30 Indonesian Liga 3 Persikotas Nusantara — Persikota Tangerang",
+      "typ": "2 LIVE",
+      "kurs": "2.98",
+      "procent": 50.9,
+      "kwota": 185.0,
       "przyrost": 0.0,
       "alert": false
     }
