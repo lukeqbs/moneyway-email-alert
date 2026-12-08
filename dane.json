@@ -1,5 +1,5 @@
 {
-  "aktualizacja_utc": "2026-12-08 15:18",
+  "aktualizacja_utc": "2026-12-08 16:31",
   "liczba_zdarzen": 26,
   "zdarzenia": [
     {
@@ -20,6 +20,16 @@
       "procent": 100.0,
       "kwota": 129.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 8, 18:00 Egyptian Premier Al Ittihad (EGY) — ENPPI",
+      "typ": "X HT",
+      "kurs": "1.98",
+      "procent": 99.2,
+      "kwota": 242.0,
+      "przyrost": 44.0,
       "alert": false
     },
     {
@@ -53,16 +63,6 @@
       "alert": false
     },
     {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 8, 18:00 Egyptian Premier Al Ittihad (EGY) — ENPPI",
-      "typ": "X HT",
-      "kurs": "1.99",
-      "procent": 99.0,
-      "kwota": 198.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 9, 18:00 Egyptian Premier Zamalek — Al-Masry",
       "typ": "O 1.5",
@@ -73,32 +73,12 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 8, 19:00 Other Competitions Soccer Fulham U21 — Brøndby U21",
-      "typ": "2",
-      "kurs": "1.76",
-      "procent": 98.0,
-      "kwota": 1764.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 9, 18:00 Egyptian Premier Modern Sport FC — Olympic El Qanal",
       "typ": "O 1.5",
       "kurs": "1.52",
       "procent": 97.9,
       "kwota": 179.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 8, 23:00 Peruvian Primera Division Universitario de Deportes — Alianza Lima",
-      "typ": "U 2.5",
-      "kurs": "1.6",
-      "procent": 97.7,
-      "kwota": 475.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -116,9 +96,19 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 9, 13:00 Tunisian Ligue Professionelle 1 Etoile Sportive Sahel — Club Africain",
       "typ": "O 3.5",
-      "kurs": "6.0",
+      "kurs": "6.2",
       "procent": 96.2,
       "kwota": 107.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 8, 23:00 Peruvian Primera Division Universitario de Deportes — Alianza Lima",
+      "typ": "U 2.5",
+      "kurs": "1.6",
+      "procent": 96.1,
+      "kwota": 475.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -143,10 +133,20 @@
       "alert": false
     },
     {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 9, 23:00 Chilean Primera B Antofagasta — San Luis",
+      "typ": "O 3.5",
+      "kurs": "3.6",
+      "procent": 95.0,
+      "kwota": 225.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 8, 23:00 Peruvian Primera Division Universitario de Deportes — Alianza Lima",
       "typ": "O 1.5",
-      "kurs": "1.51",
+      "kurs": "1.52",
       "procent": 92.7,
       "kwota": 323.0,
       "przyrost": 0.0,
@@ -156,39 +156,9 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 10, 00:30 Colombian Primera A Santa Fe — Ind Medellin",
       "typ": "1",
-      "kurs": "1.9",
+      "kurs": "1.91",
       "procent": 92.3,
       "kwota": 298.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 8, 18:00 Egyptian Premier Al Ittihad (EGY) — ENPPI",
-      "typ": "O 1.5",
-      "kurs": "1.6",
-      "procent": 92.1,
-      "kwota": 264.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 9, 18:00 Egyptian Premier Zamalek — Al-Masry",
-      "typ": "1",
-      "kurs": "2.4",
-      "procent": 91.1,
-      "kwota": 193.0,
-      "przyrost": 41.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 8, 15:30 Other Competitions Soccer Al Shabab — Al-Duhail SC",
-      "typ": "O 3.5",
-      "kurs": "2.68",
-      "procent": 90.8,
-      "kwota": 3442.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -203,23 +173,23 @@
       "alert": false
     },
     {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 8, 15:30 Other Competitions Soccer Al Shabab — Al-Duhail SC",
+      "typ": "2 LIVE",
+      "kurs": "2.22",
+      "procent": 87.5,
+      "kwota": 12418.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 9, 01:15 Colombian Primera A Millonarios — Deportivo Cali",
       "typ": "1",
       "kurs": "1.6",
-      "procent": 87.9,
-      "kwota": 1246.0,
-      "przyrost": 9.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 8, 15:00 Egyptian Premier El Geish — Wadi Degla",
-      "typ": "U 2.5 LIVE",
-      "kurs": "2.12",
-      "procent": 85.5,
-      "kwota": 1542.0,
-      "przyrost": 0.0,
+      "procent": 87.5,
+      "kwota": 1271.0,
+      "przyrost": 25.0,
       "alert": false
     },
     {
@@ -236,19 +206,19 @@
       "rynek": "1X2 (LIVE)",
       "mecz": "Dec 8, 14:50 Saudi 1st Division Al Najma Club — Al-Adalh",
       "typ": "1 LIVE",
-      "kurs": "1.11",
-      "procent": 80.0,
-      "kwota": 1431.0,
-      "przyrost": 0.0,
+      "kurs": "3.1",
+      "procent": 79.6,
+      "kwota": 8722.0,
+      "przyrost": 7291.0,
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 8, 14:50 Saudi 1st Division Al Najma Club — Al-Adalh",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.08",
-      "procent": 68.9,
-      "kwota": 1166.0,
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 9, 10:00 Indian I-League Bengaluru United — Shillong Lajong",
+      "typ": "O 3.5",
+      "kurs": "2.52",
+      "procent": 79.4,
+      "kwota": 100.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -257,9 +227,39 @@
       "mecz": "Dec 8, 17:30 South African Premier Division Siwelele FC — Durban City",
       "typ": "X HT",
       "kurs": "2.04",
-      "procent": 68.8,
-      "kwota": 104.0,
+      "procent": 69.7,
+      "kwota": 109.0,
+      "przyrost": 5.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 8, 15:30 Other Competitions Soccer Al Shabab — Al-Duhail SC",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.21",
+      "procent": 64.9,
+      "kwota": 2911.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 8, 15:30 Other Competitions Soccer Erbil SC — Ajman Club",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.77",
+      "procent": 55.5,
+      "kwota": 695.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 8, 15:00 Egyptian Premier El Geish — Wadi Degla",
+      "typ": "U 2.5 LIVE",
+      "kurs": "2.0",
+      "procent": 54.4,
+      "kwota": 4827.0,
+      "przyrost": 3285.0,
       "alert": false
     }
   ]
