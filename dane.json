@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-08 21:28",
-  "liczba_zdarzen": 31,
+  "aktualizacja_utc": "2026-12-08 22:30",
+  "liczba_zdarzen": 33,
   "zdarzenia": [
     {
       "rynek": "1X2 (Pre)",
@@ -9,7 +9,17 @@
       "kurs": "12.0",
       "procent": 100.0,
       "kwota": 187.0,
-      "przyrost": 29.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 8, 22:45 Colombian Primera B Real Cartagena — Envigado",
+      "typ": "O 1.5",
+      "kurs": "1.44",
+      "procent": 99.3,
+      "kwota": 1270.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -36,7 +46,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 9, 18:00 Egyptian Premier Zamalek — Al-Masry",
       "typ": "O 2.5",
-      "kurs": "2.2",
+      "kurs": "2.18",
       "procent": 99.0,
       "kwota": 327.0,
       "przyrost": 0.0,
@@ -73,10 +83,20 @@
       "alert": false
     },
     {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 8, 22:45 Colombian Primera B Real Cartagena — Envigado",
+      "typ": "2 HT",
+      "kurs": "6.4",
+      "procent": 97.5,
+      "kwota": 164.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 10, 21:00 Chilean Cup Universidad de Chile — Coquimbo Unido",
       "typ": "O 3.5",
-      "kurs": "1.2",
+      "kurs": "1.29",
       "procent": 96.3,
       "kwota": 116.0,
       "przyrost": 0.0,
@@ -94,6 +114,16 @@
     },
     {
       "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 11, 02:00 Costa Rican Primera Division Sporting San Jose FC — Cs Cartagines",
+      "typ": "U 2.5",
+      "kurs": "1.84",
+      "procent": 95.8,
+      "kwota": 224.0,
+      "przyrost": 6.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 12, 14:25 Saudi Professional League Al-Ettifaq — Al-Hazm (KSA)",
       "typ": "O 2.5",
       "kurs": "1.75",
@@ -103,20 +133,10 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 11, 02:00 Costa Rican Primera Division Sporting San Jose FC — Cs Cartagines",
-      "typ": "U 2.5",
-      "kurs": "1.84",
-      "procent": 95.7,
-      "kwota": 218.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 9, 08:30 Indonesian Liga 3 Pesik Kuningan — Pekanbaru FC",
       "typ": "O 3.5",
-      "kurs": "1.23",
+      "kurs": "1.26",
       "procent": 95.3,
       "kwota": 225.0,
       "przyrost": 0.0,
@@ -126,7 +146,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 9, 15:30 Other Competitions Soccer Al-Hadhramaut SC — NEOM Sports Club",
       "typ": "O 1.5",
-      "kurs": "1.06",
+      "kurs": "1.07",
       "procent": 95.2,
       "kwota": 415.0,
       "przyrost": 0.0,
@@ -143,20 +163,10 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 10, 00:30 Colombian Primera A Santa Fe — Ind Medellin",
-      "typ": "1",
-      "kurs": "1.91",
-      "procent": 92.3,
-      "kwota": 298.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 9, 10:00 Japanese Emperor Cup Kawasaki — Yokohama FM",
       "typ": "U 2.5",
-      "kurs": "2.64",
+      "kurs": "2.68",
       "procent": 91.9,
       "kwota": 171.0,
       "przyrost": 0.0,
@@ -173,32 +183,12 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
+      "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 9, 01:15 Colombian Primera A Millonarios — Deportivo Cali",
-      "typ": "1",
-      "kurs": "1.62",
-      "procent": 86.2,
-      "kwota": 1539.0,
-      "przyrost": 135.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 9, 01:15 Colombian Primera A Millonarios — Deportivo Cali",
-      "typ": "O 1.5",
-      "kurs": "1.43",
-      "procent": 84.7,
-      "kwota": 497.0,
-      "przyrost": 41.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 8, 22:00 Argentinian Primera Division Reserves CA Talleres de Cordoba (R — Boca Juniors Reserves",
-      "typ": "O 1.5",
-      "kurs": "1.42",
-      "procent": 84.5,
-      "kwota": 87.0,
+      "typ": "U 3.5",
+      "kurs": "1.26",
+      "procent": 85.0,
+      "kwota": 451.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -213,6 +203,16 @@
       "alert": false
     },
     {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 8, 23:00 Peruvian Primera Division Universitario de Deportes — Alianza Lima",
+      "typ": "O 1.5",
+      "kurs": "1.47",
+      "procent": 79.6,
+      "kwota": 1688.0,
+      "przyrost": 1294.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 9, 10:00 Indian I-League Bengaluru United — Shillong Lajong",
       "typ": "O 3.5",
@@ -223,43 +223,13 @@
       "alert": false
     },
     {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 8, 23:00 Peruvian Primera Division Universitario de Deportes — Alianza Lima",
-      "typ": "O 3.5",
-      "kurs": "5.3",
-      "procent": 78.7,
-      "kwota": 107.0,
-      "przyrost": 2.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 9, 01:15 Colombian Primera A Millonarios — Deportivo Cali",
-      "typ": "1 HT",
-      "kurs": "2.28",
-      "procent": 78.2,
-      "kwota": 217.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 9, 01:15 Colombian Primera A America de Cali S.A — Atletico Bucaramanga",
+      "mecz": "Dec 9, 01:15 Colombian Primera A Millonarios — Deportivo Cali",
       "typ": "O 1.5",
-      "kurs": "1.34",
-      "procent": 78.1,
-      "kwota": 248.0,
-      "przyrost": 62.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 8, 23:00 Peruvian Primera Division Universitario de Deportes — Alianza Lima",
-      "typ": "X HT",
-      "kurs": "2.12",
-      "procent": 75.6,
-      "kwota": 185.0,
-      "przyrost": 56.0,
+      "kurs": "1.45",
+      "procent": 79.2,
+      "kwota": 584.0,
+      "przyrost": 87.0,
       "alert": false
     },
     {
@@ -284,22 +254,52 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 8, 23:00 Peruvian Primera Division Universitario de Deportes — Alianza Lima",
+      "mecz": "Dec 9, 01:15 Colombian Primera A America de Cali S.A — Atletico Bucaramanga",
       "typ": "O 1.5",
-      "kurs": "1.53",
-      "procent": 62.7,
-      "kwota": 394.0,
-      "przyrost": 71.0,
+      "kurs": "1.32",
+      "procent": 69.7,
+      "kwota": 459.0,
+      "przyrost": 211.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 9, 01:15 Colombian Primera A Millonarios — Deportivo Cali",
+      "typ": "1 HT",
+      "kurs": "2.28",
+      "procent": 67.5,
+      "kwota": 217.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 9, 01:15 Colombian Primera A America de Cali S.A — Atletico Bucaramanga",
+      "mecz": "Dec 8, 22:45 Colombian Primera B Real Cartagena — Envigado",
       "typ": "U 3.5",
-      "kurs": "1.36",
-      "procent": 59.7,
-      "kwota": 153.0,
+      "kurs": "1.26",
+      "procent": 67.5,
+      "kwota": 217.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 8, 22:00 Argentinian Primera Division Reserves CA Talleres de Cordoba (R — Boca Juniors Reserves",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.38",
+      "procent": 63.6,
+      "kwota": 3144.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 8, 23:00 Peruvian Primera Division Universitario de Deportes — Alianza Lima",
+      "typ": "X HT",
+      "kurs": "2.16",
+      "procent": 60.8,
+      "kwota": 214.0,
+      "przyrost": 29.0,
       "alert": false
     },
     {
@@ -310,6 +310,26 @@
       "procent": 54.4,
       "kwota": 183.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 9, 01:15 Colombian Primera A America de Cali S.A — Atletico Bucaramanga",
+      "typ": "O 3.5",
+      "kurs": "3.5",
+      "procent": 50.9,
+      "kwota": 167.0,
+      "przyrost": 64.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 8, 23:00 Peruvian Primera Division Universitario de Deportes — Alianza Lima",
+      "typ": "O 3.5",
+      "kurs": "4.7",
+      "procent": 50.7,
+      "kwota": 450.0,
+      "przyrost": 343.0,
       "alert": false
     }
   ]
