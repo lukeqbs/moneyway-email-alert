@@ -1,25 +1,25 @@
 {
-  "aktualizacja_utc": "2026-12-08 10:44",
-  "liczba_zdarzen": 23,
+  "aktualizacja_utc": "2026-12-08 11:44",
+  "liczba_zdarzen": 30,
   "zdarzenia": [
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 8, 10:00 Thai League Cup Burapha United — Rasi Salai United FC",
+      "typ": "1 LIVE",
+      "kurs": "1.01",
+      "procent": 86.1,
+      "kwota": 21608.0,
+      "przyrost": 9736.0,
+      "alert": true
+    },
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 8, 10:30 Indian I-League Dempo — Rajasthan United Football Club",
       "typ": "O 1.5",
-      "kurs": "1.28",
+      "kurs": "1.27",
       "procent": 100.0,
       "kwota": 1328.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 8, 18:00 Egyptian Premier Al Ittihad (EGY) — ENPPI",
-      "typ": "X HT",
-      "kurs": "1.98",
-      "procent": 100.0,
-      "kwota": 156.0,
-      "przyrost": 46.0,
       "alert": false
     },
     {
@@ -46,10 +46,20 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 9, 18:00 Egyptian Premier Zamalek — Al-Masry",
       "typ": "O 2.5",
-      "kurs": "2.16",
+      "kurs": "2.18",
       "procent": 99.0,
       "kwota": 327.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 8, 18:00 Egyptian Premier Al Ittihad (EGY) — ENPPI",
+      "typ": "X HT",
+      "kurs": "1.98",
+      "procent": 99.0,
+      "kwota": 198.0,
+      "przyrost": 42.0,
       "alert": false
     },
     {
@@ -64,9 +74,19 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 8, 12:15 Saudi 1st Division Al-Raed (KSA) — Al Bukayriyah",
+      "typ": "O 1.5",
+      "kurs": "1.36",
+      "procent": 97.9,
+      "kwota": 190.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 9, 18:00 Egyptian Premier Modern Sport FC — Olympic El Qanal",
       "typ": "O 1.5",
-      "kurs": "1.51",
+      "kurs": "1.52",
       "procent": 97.9,
       "kwota": 179.0,
       "przyrost": 0.0,
@@ -79,16 +99,6 @@
       "kurs": "1.6",
       "procent": 97.7,
       "kwota": 475.0,
-      "przyrost": 4.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 8, 17:30 South African Premier Division Siwelele FC — Durban City",
-      "typ": "X",
-      "kurs": "2.86",
-      "procent": 97.7,
-      "kwota": 323.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -96,10 +106,10 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 9, 01:15 Colombian Primera A America de Cali S.A — Atletico Bucaramanga",
       "typ": "O 1.5",
-      "kurs": "1.41",
-      "procent": 97.5,
-      "kwota": 175.0,
-      "przyrost": 10.0,
+      "kurs": "1.4",
+      "procent": 97.7,
+      "kwota": 186.0,
+      "przyrost": 11.0,
       "alert": false
     },
     {
@@ -107,7 +117,7 @@
       "mecz": "Dec 8, 15:00 Egyptian Premier El Geish — Wadi Degla",
       "typ": "U 3.5",
       "kurs": "1.15",
-      "procent": 97.2,
+      "procent": 96.7,
       "kwota": 300.0,
       "przyrost": 0.0,
       "alert": false
@@ -123,11 +133,21 @@
       "alert": false
     },
     {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 12, 14:25 Saudi Professional League Al-Ettifaq — Al-Hazm (KSA)",
+      "typ": "O 2.5",
+      "kurs": "1.75",
+      "procent": 95.7,
+      "kwota": 1134.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 8, 15:30 Other Competitions Soccer Al Shabab — Al-Duhail SC",
       "typ": "O 3.5",
       "kurs": "2.6",
-      "procent": 95.9,
+      "procent": 95.5,
       "kwota": 3442.0,
       "przyrost": 0.0,
       "alert": false
@@ -139,17 +159,17 @@
       "kurs": "1.93",
       "procent": 94.9,
       "kwota": 211.0,
-      "przyrost": 3.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 8, 14:00 Other Competitions Soccer Kazma Sc — Al-Ettifaq",
       "typ": "U 2.5",
-      "kurs": "2.1",
-      "procent": 94.3,
-      "kwota": 2380.0,
-      "przyrost": 0.0,
+      "kurs": "2.16",
+      "procent": 94.4,
+      "kwota": 2392.0,
+      "przyrost": 12.0,
       "alert": false
     },
     {
@@ -164,19 +184,39 @@
     },
     {
       "rynek": "1X2 (Pre)",
+      "mecz": "Dec 8, 12:15 Saudi 1st Division Al-Raed (KSA) — Al Bukayriyah",
+      "typ": "1",
+      "kurs": "1.76",
+      "procent": 92.7,
+      "kwota": 131.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
       "mecz": "Dec 9, 01:15 Colombian Primera A Millonarios — Deportivo Cali",
       "typ": "1",
-      "kurs": "1.59",
-      "procent": 92.3,
-      "kwota": 1223.0,
-      "przyrost": 43.0,
+      "kurs": "1.58",
+      "procent": 92.4,
+      "kwota": 1236.0,
+      "przyrost": 13.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 8, 17:30 South African Premier Division Siwelele FC — Durban City",
+      "typ": "X",
+      "kurs": "2.84",
+      "procent": 92.4,
+      "kwota": 376.0,
+      "przyrost": 53.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 10, 00:30 Colombian Primera A Santa Fe — Ind Medellin",
       "typ": "1",
-      "kurs": "2.0",
+      "kurs": "1.98",
       "procent": 92.0,
       "kwota": 287.0,
       "przyrost": 0.0,
@@ -186,19 +226,9 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 9, 10:00 Japanese Emperor Cup Kawasaki — Yokohama FM",
       "typ": "U 2.5",
-      "kurs": "2.34",
+      "kurs": "2.6",
       "procent": 91.9,
       "kwota": 171.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 8, 10:00 Thai League Cup Burapha United — Rasi Salai United FC",
-      "typ": "1 LIVE",
-      "kurs": "2.62",
-      "procent": 86.7,
-      "kwota": 11872.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -206,10 +236,10 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 8, 14:00 Other Competitions Soccer Kazma Sc — Al-Ettifaq",
       "typ": "1",
-      "kurs": "6.4",
-      "procent": 86.3,
-      "kwota": 339.0,
-      "przyrost": 0.0,
+      "kurs": "6.2",
+      "procent": 85.5,
+      "kwota": 463.0,
+      "przyrost": 124.0,
       "alert": false
     },
     {
@@ -218,8 +248,8 @@
       "typ": "1 LIVE",
       "kurs": "1.78",
       "procent": 77.0,
-      "kwota": 2024.0,
-      "przyrost": 0.0,
+      "kwota": 2023.0,
+      "przyrost": -1.0,
       "alert": false
     },
     {
@@ -228,7 +258,47 @@
       "typ": "U 2.5 LIVE",
       "kurs": "1.7",
       "procent": 76.5,
-      "kwota": 2465.0,
+      "kwota": 2464.0,
+      "przyrost": -1.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 8, 11:00 Thai League Cup Thap Luang United — Bangkok Utd",
+      "typ": "2 LIVE",
+      "kurs": "1.09",
+      "procent": 69.6,
+      "kwota": 713.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 8, 11:00 Thai League Cup Thap Luang United — Bangkok Utd",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.44",
+      "procent": 68.4,
+      "kwota": 599.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 8, 11:00 Thai League Cup Khonkaen — Sukhothai",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.18",
+      "procent": 57.4,
+      "kwota": 231.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 8, 11:30 Thai League Cup Phichit United — Chonburi",
+      "typ": "2 LIVE",
+      "kurs": "1.66",
+      "procent": 51.3,
+      "kwota": 172.0,
       "przyrost": 0.0,
       "alert": false
     }
