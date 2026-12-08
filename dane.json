@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-08 20:32",
-  "liczba_zdarzen": 33,
+  "aktualizacja_utc": "2026-12-08 21:28",
+  "liczba_zdarzen": 31,
   "zdarzenia": [
     {
       "rynek": "1X2 (Pre)",
@@ -8,18 +8,8 @@
       "typ": "2",
       "kurs": "12.0",
       "procent": 100.0,
-      "kwota": 158.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 8, 23:00 Peruvian Primera Division Universitario de Deportes — Alianza Lima",
-      "typ": "X HT",
-      "kurs": "2.14",
-      "procent": 100.0,
-      "kwota": 129.0,
-      "przyrost": 0.0,
+      "kwota": 187.0,
+      "przyrost": 29.0,
       "alert": false
     },
     {
@@ -84,6 +74,16 @@
     },
     {
       "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 10, 21:00 Chilean Cup Universidad de Chile — Coquimbo Unido",
+      "typ": "O 3.5",
+      "kurs": "1.2",
+      "procent": 96.3,
+      "kwota": 116.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 9, 13:00 Tunisian Ligue Professionelle 1 Etoile Sportive Sahel — Club Africain",
       "typ": "O 3.5",
       "kurs": "7.2",
@@ -116,9 +116,19 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 9, 08:30 Indonesian Liga 3 Pesik Kuningan — Pekanbaru FC",
       "typ": "O 3.5",
-      "kurs": "1.19",
+      "kurs": "1.23",
       "procent": 95.3,
       "kwota": 225.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 9, 15:30 Other Competitions Soccer Al-Hadhramaut SC — NEOM Sports Club",
+      "typ": "O 1.5",
+      "kurs": "1.06",
+      "procent": 95.2,
+      "kwota": 415.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -129,26 +139,6 @@
       "kurs": "3.6",
       "procent": 95.0,
       "kwota": 225.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 10, 15:00 Egyptian Premier Asyut Petroleum — ZED FC",
-      "typ": "2",
-      "kurs": "1.9",
-      "procent": 93.2,
-      "kwota": 155.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 8, 23:00 Peruvian Primera Division Universitario de Deportes — Alianza Lima",
-      "typ": "O 3.5",
-      "kurs": "5.1",
-      "procent": 92.6,
-      "kwota": 105.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -173,16 +163,6 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 8, 19:00 Other Competitions Soccer Southampton U21 — Valencia U21",
-      "typ": "1 LIVE",
-      "kurs": "1.23",
-      "procent": 91.0,
-      "kwota": 2178.0,
-      "przyrost": 419.0,
-      "alert": false
-    },
-    {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 9, 18:00 Egyptian Premier Modern Sport FC — Olympic El Qanal",
       "typ": "1",
@@ -193,82 +173,42 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 9, 15:30 Other Competitions Soccer Al-Hadhramaut SC — NEOM Sports Club",
-      "typ": "O 2.5",
-      "kurs": "1.24",
-      "procent": 89.7,
-      "kwota": 121.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 9, 01:15 Colombian Primera A America de Cali S.A — Atletico Bucaramanga",
-      "typ": "O 1.5",
-      "kurs": "1.4",
-      "procent": 87.7,
-      "kwota": 186.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 9, 01:15 Colombian Primera A Millonarios — Deportivo Cali",
       "typ": "1",
-      "kurs": "1.6",
-      "procent": 86.5,
-      "kwota": 1404.0,
-      "przyrost": 96.0,
+      "kurs": "1.62",
+      "procent": 86.2,
+      "kwota": 1539.0,
+      "przyrost": 135.0,
       "alert": false
     },
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 9, 01:15 Colombian Primera A Millonarios — Deportivo Cali",
       "typ": "O 1.5",
-      "kurs": "1.4",
-      "procent": 85.7,
-      "kwota": 456.0,
-      "przyrost": 196.0,
+      "kurs": "1.43",
+      "procent": 84.7,
+      "kwota": 497.0,
+      "przyrost": 41.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 8, 22:00 Argentinian Primera Division Reserves CA Talleres de Cordoba (R — Boca Juniors Reserves",
+      "typ": "O 1.5",
+      "kurs": "1.42",
+      "procent": 84.5,
+      "kwota": 87.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 9, 11:00 Thai League Cup Bangkok FC — Buriram Utd",
       "typ": "O 3.5",
-      "kurs": "1.76",
+      "kurs": "1.72",
       "procent": 83.9,
       "kwota": 140.0,
-      "przyrost": 2.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 8, 19:00 Other Competitions Soccer Fulham U21 — Brøndby U21",
-      "typ": "2 LIVE",
-      "kurs": "1.07",
-      "procent": 83.4,
-      "kwota": 5609.0,
-      "przyrost": 1363.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 8, 22:45 Colombian Primera B Real Cartagena — Envigado",
-      "typ": "1",
-      "kurs": "1.7",
-      "procent": 81.0,
-      "kwota": 461.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 9, 01:15 Colombian Primera A Millonarios — Deportivo Cali",
-      "typ": "1 HT",
-      "kurs": "2.22",
-      "procent": 79.5,
-      "kwota": 217.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -280,6 +220,46 @@
       "procent": 79.4,
       "kwota": 100.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 8, 23:00 Peruvian Primera Division Universitario de Deportes — Alianza Lima",
+      "typ": "O 3.5",
+      "kurs": "5.3",
+      "procent": 78.7,
+      "kwota": 107.0,
+      "przyrost": 2.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 9, 01:15 Colombian Primera A Millonarios — Deportivo Cali",
+      "typ": "1 HT",
+      "kurs": "2.28",
+      "procent": 78.2,
+      "kwota": 217.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 9, 01:15 Colombian Primera A America de Cali S.A — Atletico Bucaramanga",
+      "typ": "O 1.5",
+      "kurs": "1.34",
+      "procent": 78.1,
+      "kwota": 248.0,
+      "przyrost": 62.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 8, 23:00 Peruvian Primera Division Universitario de Deportes — Alianza Lima",
+      "typ": "X HT",
+      "kurs": "2.12",
+      "procent": 75.6,
+      "kwota": 185.0,
+      "przyrost": 56.0,
       "alert": false
     },
     {
@@ -303,22 +283,22 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 8, 19:00 Other Competitions Soccer Everton U21 — FC Nordsjaelland U21",
-      "typ": "1 LIVE",
-      "kurs": "1.31",
-      "procent": 64.6,
-      "kwota": 716.0,
-      "przyrost": 329.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 8, 23:00 Peruvian Primera Division Universitario de Deportes — Alianza Lima",
       "typ": "O 1.5",
-      "kurs": "1.5",
-      "procent": 61.4,
-      "kwota": 323.0,
+      "kurs": "1.53",
+      "procent": 62.7,
+      "kwota": 394.0,
+      "przyrost": 71.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 9, 01:15 Colombian Primera A America de Cali S.A — Atletico Bucaramanga",
+      "typ": "U 3.5",
+      "kurs": "1.36",
+      "procent": 59.7,
+      "kwota": 153.0,
       "przyrost": 0.0,
       "alert": false
     },
