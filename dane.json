@@ -1,7 +1,17 @@
 {
-  "aktualizacja_utc": "2026-12-09 06:28",
-  "liczba_zdarzen": 34,
+  "aktualizacja_utc": "2026-12-09 08:38",
+  "liczba_zdarzen": 56,
   "zdarzenia": [
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 12, 00:30 Bolivian Liga de Futbol Profesional Oriente Petrolero — CDT Real Oruro",
+      "typ": "2",
+      "kurs": "1.1",
+      "procent": 100.0,
+      "kwota": 455.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 11, 11:40 Saudi Professional League Al-Quadisiya (KSA) — Al-Fateh (KSA)",
@@ -13,12 +23,12 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 9, 10:00 South Korean Playoffs Seoul E-Land FC — Gwangju FC",
-      "typ": "U 2.5",
-      "kurs": "1.92",
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 9, 09:00 Japanese Emperor Cup G-Osaka — Urawa",
+      "typ": "1 HT",
+      "kurs": "3.95",
       "procent": 100.0,
-      "kwota": 152.0,
+      "kwota": 110.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -36,29 +46,19 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 9, 10:00 Azerbaijan 1st Division Karvan Evlakh — FK Sahdag Qusar",
       "typ": "O 2.5",
-      "kurs": "1.86",
+      "kurs": "1.88",
       "procent": 99.1,
-      "kwota": 708.0,
-      "przyrost": 0.0,
+      "kwota": 709.0,
+      "przyrost": 1.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 9, 12:20 Saudi 2nd Division Al Qotah — Al Safa",
       "typ": "O 2.5",
-      "kurs": "1.81",
+      "kurs": "1.82",
       "procent": 99.1,
       "kwota": 493.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 9, 12:30 Egyptian Second Division B Banha — Levels FC",
-      "typ": "O 2.5",
-      "kurs": "2.5",
-      "procent": 99.0,
-      "kwota": 2765.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -113,13 +113,13 @@
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 9, 18:00 Egyptian Premier Modern Sport FC — Olympic El Qanal",
-      "typ": "O 1.5",
-      "kurs": "1.51",
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 9, 11:30 Other Competitions Soccer Kuching FA — Pusamania Borneo FC",
+      "typ": "O 2.5",
+      "kurs": "1.99",
       "procent": 98.2,
-      "kwota": 210.0,
-      "przyrost": 30.0,
+      "kwota": 1292.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -143,6 +143,36 @@
       "alert": false
     },
     {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 9, 10:00 Japanese Emperor Cup Kashiwa — Okayama",
+      "typ": "1 HT",
+      "kurs": "2.14",
+      "procent": 97.7,
+      "kwota": 191.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 9, 10:00 Japanese Emperor Cup Kawasaki — Yokohama FM",
+      "typ": "1",
+      "kurs": "2.12",
+      "procent": 97.3,
+      "kwota": 6909.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 9, 10:00 Azerbaijan 1st Division Karvan Evlakh — FK Sahdag Qusar",
+      "typ": "O 3.5",
+      "kurs": "3.35",
+      "procent": 97.2,
+      "kwota": 1908.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 11, 02:00 Costa Rican Primera Division Sporting San Jose FC — Cs Cartagines",
       "typ": "U 2.5",
@@ -154,19 +184,29 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 9, 12:30 Egyptian Second Division B Banha — Levels FC",
+      "mecz": "Dec 9, 10:00 Japanese Emperor Cup Kashima — Cerezo Osaka",
       "typ": "U 1.5",
-      "kurs": "2.74",
-      "procent": 96.5,
-      "kwota": 568.0,
-      "przyrost": 11.0,
+      "kurs": "6.0",
+      "procent": 97.0,
+      "kwota": 216.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 9, 09:30 Japanese Emperor Cup FC Machida — Tokyo-V",
+      "typ": "1",
+      "kurs": "1.42",
+      "procent": 96.7,
+      "kwota": 40560.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 10, 21:00 Chilean Cup Universidad de Chile — Coquimbo Unido",
       "typ": "O 3.5",
-      "kurs": "1.2",
+      "kurs": "3.0",
       "procent": 96.3,
       "kwota": 116.0,
       "przyrost": 0.0,
@@ -176,9 +216,29 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 9, 13:00 Tunisian Ligue Professionelle 1 Etoile Sportive Sahel — Club Africain",
       "typ": "O 3.5",
-      "kurs": "7.4",
+      "kurs": "7.6",
       "procent": 96.2,
       "kwota": 107.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 9, 10:00 Japanese Emperor Cup Yokohama FC — FC Tokyo",
+      "typ": "2",
+      "kurs": "1.62",
+      "procent": 96.1,
+      "kwota": 10241.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 9, 12:30 Egyptian Second Division B Banha — Levels FC",
+      "typ": "U 1.5",
+      "kurs": "2.74",
+      "procent": 95.9,
+      "kwota": 568.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -194,11 +254,11 @@
     },
     {
       "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 9, 08:30 Indonesian Liga 3 Pesik Kuningan — Pekanbaru FC",
+      "mecz": "Dec 9, 11:30 Other Competitions Soccer Kuching FA — Pusamania Borneo FC",
       "typ": "O 3.5",
-      "kurs": "3.25",
-      "procent": 95.3,
-      "kwota": 225.0,
+      "kurs": "3.65",
+      "procent": 95.2,
+      "kwota": 768.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -206,7 +266,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 9, 15:30 Other Competitions Soccer Al-Hadhramaut SC — NEOM Sports Club",
       "typ": "O 1.5",
-      "kurs": "1.07",
+      "kurs": "1.08",
       "procent": 95.2,
       "kwota": 415.0,
       "przyrost": 0.0,
@@ -216,7 +276,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 10, 21:00 Chilean Cup Colo Colo — OHiggins",
       "typ": "O 3.5",
-      "kurs": "1.22",
+      "kurs": "2.36",
       "procent": 95.1,
       "kwota": 110.0,
       "przyrost": 0.0,
@@ -233,32 +293,22 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 10, 21:00 Chilean Cup Colo Colo — OHiggins",
-      "typ": "O 2.5",
-      "kurs": "1.22",
-      "procent": 95.0,
-      "kwota": 97.0,
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 9, 11:30 Other Competitions Soccer Tampines Rovers — Ho Chi Minh City",
+      "typ": "O 3.5",
+      "kurs": "3.8",
+      "procent": 93.6,
+      "kwota": 1283.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 9, 09:00 Japanese Emperor Cup G-Osaka — Urawa",
-      "typ": "O 1.5",
-      "kurs": "1.27",
-      "procent": 94.6,
-      "kwota": 303.0,
-      "przyrost": 9.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 9, 10:00 Japanese Emperor Cup Kashiwa — Okayama",
-      "typ": "1",
-      "kurs": "1.7",
-      "procent": 93.7,
-      "kwota": 95.0,
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 9, 08:30 Indonesian Liga 3 Persinab Nabire — Pasuruan United",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.99",
+      "procent": 93.6,
+      "kwota": 858.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -266,7 +316,7 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 10, 15:00 Egyptian Premier Asyut Petroleum — ZED FC",
       "typ": "2",
-      "kurs": "1.91",
+      "kurs": "1.92",
       "procent": 93.2,
       "kwota": 155.0,
       "przyrost": 0.0,
@@ -283,33 +333,193 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 10, 00:30 Colombian Primera A Atletico Nacional Medellin — Once Caldas",
-      "typ": "1",
-      "kurs": "1.82",
-      "procent": 89.2,
-      "kwota": 438.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 9, 18:00 Egyptian Premier Modern Sport FC — Olympic El Qanal",
-      "typ": "1",
-      "kurs": "2.16",
-      "procent": 85.5,
-      "kwota": 128.0,
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 9, 11:00 Thai League Cup Bangkok FC — Buriram Utd",
+      "typ": "O 3.5",
+      "kurs": "1.92",
+      "procent": 90.1,
+      "kwota": 806.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 9, 09:00 Japanese Emperor Cup G-Osaka — Urawa",
+      "mecz": "Dec 9, 09:30 Japanese Emperor Cup FC Machida — Tokyo-V",
       "typ": "U 3.5",
-      "kurs": "1.45",
-      "procent": 71.3,
-      "kwota": 158.0,
-      "przyrost": 20.0,
+      "kurs": "1.38",
+      "procent": 89.7,
+      "kwota": 742.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 10, 00:30 Colombian Primera A Atletico Nacional Medellin — Once Caldas",
+      "typ": "1",
+      "kurs": "1.82",
+      "procent": 89.2,
+      "kwota": 440.0,
+      "przyrost": 2.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 9, 10:00 Japanese Emperor Cup Kawasaki — Yokohama FM",
+      "typ": "U 3.5",
+      "kurs": "1.8",
+      "procent": 86.2,
+      "kwota": 251.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 9, 12:20 Saudi 2nd Division Al Qotah — Al Safa",
+      "typ": "U 1.5",
+      "kurs": "4.3",
+      "procent": 85.6,
+      "kwota": 200.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 9, 10:00 Japanese Emperor Cup Kashima — Cerezo Osaka",
+      "typ": "U 3.5",
+      "kurs": "1.67",
+      "procent": 85.2,
+      "kwota": 131.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 9, 10:00 Indian I-League Bengaluru United — Shillong Lajong",
+      "typ": "O 3.5",
+      "kurs": "2.6",
+      "procent": 79.6,
+      "kwota": 101.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 9, 11:30 Thai League Cup Nongbua Pitchaya FC — Uthai Thani",
+      "typ": "O 3.5",
+      "kurs": "2.48",
+      "procent": 79.5,
+      "kwota": 1025.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 9, 10:00 Japanese Emperor Cup Kobe — Shimizu",
+      "typ": "U 3.5",
+      "kurs": "1.34",
+      "procent": 79.1,
+      "kwota": 150.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 9, 12:00 Thai League Cup Khonkaen — Sisaket United",
+      "typ": "U 1.5",
+      "kurs": "4.4",
+      "procent": 78.0,
+      "kwota": 150.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 9, 11:30 Thai League Cup Nongbua Pitchaya FC — Uthai Thani",
+      "typ": "U 1.5",
+      "kurs": "5.9",
+      "procent": 76.4,
+      "kwota": 238.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 9, 10:00 Japanese Emperor Cup Yokohama FC — FC Tokyo",
+      "typ": "2 HT",
+      "kurs": "2.12",
+      "procent": 75.0,
+      "kwota": 241.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 9, 11:30 Other Competitions Soccer Tampines Rovers — Ho Chi Minh City",
+      "typ": "U 1.5",
+      "kurs": "3.5",
+      "procent": 74.9,
+      "kwota": 237.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 9, 10:00 South Korean Playoffs Seoul E-Land FC — Gwangju FC",
+      "typ": "O 1.5",
+      "kurs": "1.34",
+      "procent": 72.8,
+      "kwota": 129.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 9, 08:30 Indonesian Liga 3 Pesik Kuningan — Pekanbaru FC",
+      "typ": "2 LIVE",
+      "kurs": "1.95",
+      "procent": 72.6,
+      "kwota": 90.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 9, 11:00 Thai League Cup Mahasarakham Sam Bai Tao FC — Chiangrai Utd",
+      "typ": "U 1.5",
+      "kurs": "5.2",
+      "procent": 70.2,
+      "kwota": 105.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 9, 10:00 Japanese Emperor Cup Kashiwa — Okayama",
+      "typ": "O 1.5",
+      "kurs": "1.27",
+      "procent": 67.7,
+      "kwota": 82.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 9, 09:30 Japanese Emperor Cup FC Machida — Tokyo-V",
+      "typ": "O 1.5",
+      "kurs": "1.33",
+      "procent": 65.1,
+      "kwota": 404.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 9, 08:30 Indonesian Liga 3 Pesik Kuningan — Pekanbaru FC",
+      "typ": "U 2.5 LIVE",
+      "kurs": "2.04",
+      "procent": 64.7,
+      "kwota": 125.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -333,12 +543,22 @@
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 10, 15:00 Egyptian Premier Petrojet — Pyramids",
-      "typ": "O 1.5",
-      "kurs": "1.3",
-      "procent": 54.4,
-      "kwota": 183.0,
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 9, 08:30 Indonesian Liga 3 Persekabpas Pasuruan — Persipal FC",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.67",
+      "procent": 58.8,
+      "kwota": 133.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 9, 09:30 Japanese Emperor Cup FC Machida — Tokyo-V",
+      "typ": "2 HT",
+      "kurs": "8.8",
+      "procent": 55.9,
+      "kwota": 157.0,
       "przyrost": 0.0,
       "alert": false
     }
