@@ -1,5 +1,5 @@
 {
-  "aktualizacja_utc": "2026-12-09 20:54",
+  "aktualizacja_utc": "2026-12-09 22:00",
   "liczba_zdarzen": 21,
   "zdarzenia": [
     {
@@ -9,7 +9,7 @@
       "kurs": "1.14",
       "procent": 100.0,
       "kwota": 372.0,
-      "przyrost": 12.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -29,16 +29,6 @@
       "kurs": "1.52",
       "procent": 99.0,
       "kwota": 436.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 12, 15:30 UAE Arabian Gulf League Al Wasl — Al Sharjah",
-      "typ": "O 2.5",
-      "kurs": "1.61",
-      "procent": 99.0,
-      "kwota": 423.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -119,17 +109,37 @@
       "kurs": "1.94",
       "procent": 91.5,
       "kwota": 219.0,
-      "przyrost": 77.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
-      "mecz": "Dec 9, 23:00 Chilean Primera B Antofagasta — San Luis",
+      "mecz": "Dec 10, 01:30 Honduras Liga Nacional Real Espana — CD Olimpia",
       "typ": "X",
-      "kurs": "3.5",
-      "procent": 88.6,
-      "kwota": 550.0,
-      "przyrost": 1.0,
+      "kurs": "2.96",
+      "procent": 88.8,
+      "kwota": 192.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 12, 19:00 Bolivian Liga de Futbol Profesional Real Tomayapo — Universitario de Vinto",
+      "typ": "O 2.5",
+      "kurs": "1.2",
+      "procent": 87.4,
+      "kwota": 285.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 9, 23:00 Chilean Primera B Antofagasta — San Luis",
+      "typ": "O 3.5",
+      "kurs": "3.6",
+      "procent": 84.9,
+      "kwota": 391.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -137,48 +147,28 @@
       "mecz": "Dec 10, 02:00 Costa Rican Primera Division LD Alajuelense — Deportivo Saprissa",
       "typ": "O 1.5",
       "kurs": "1.45",
-      "procent": 87.7,
-      "kwota": 130.0,
-      "przyrost": 0.0,
+      "procent": 83.5,
+      "kwota": 135.0,
+      "przyrost": 5.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 9, 19:00 Other Competitions Soccer West Ham U21 — Genk (Res)",
-      "typ": "1 LIVE",
-      "kurs": "1.06",
-      "procent": 82.0,
-      "kwota": 1482.0,
-      "przyrost": 1298.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 9, 20:00 Moroccan Botola Pro 1 RSB Berkane — FAR Rabat",
-      "typ": "O 2.5 LIVE",
-      "kurs": "7.0",
-      "procent": 67.5,
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 10, 01:30 Honduras Liga Nacional Real Espana — CD Olimpia",
+      "typ": "U 3.5",
+      "kurs": "1.26",
+      "procent": 81.3,
       "kwota": 116.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 10, 00:30 Colombian Primera A Santa Fe — Ind Medellin",
+      "mecz": "Dec 10, 01:30 Honduras Liga Nacional Real Espana — CD Olimpia",
       "typ": "O 1.5",
-      "kurs": "1.24",
-      "procent": 64.9,
-      "kwota": 163.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 9, 20:00 Moroccan Botola Pro 1 RSB Berkane — FAR Rabat",
-      "typ": "1 LIVE",
-      "kurs": "2.76",
-      "procent": 63.7,
-      "kwota": 1549.0,
+      "kurs": "1.44",
+      "procent": 69.6,
+      "kwota": 147.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -186,10 +176,30 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 10, 00:30 Colombian Primera A Santa Fe — Ind Medellin",
       "typ": "U 3.5",
-      "kurs": "1.52",
-      "procent": 63.6,
-      "kwota": 450.0,
-      "przyrost": 0.0,
+      "kurs": "1.51",
+      "procent": 66.8,
+      "kwota": 607.0,
+      "przyrost": 157.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 10, 00:30 Colombian Primera A Santa Fe — Ind Medellin",
+      "typ": "O 1.5",
+      "kurs": "1.23",
+      "procent": 64.5,
+      "kwota": 220.0,
+      "przyrost": 57.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 9, 23:00 Chilean Primera B Antofagasta — San Luis",
+      "typ": "O 1.5",
+      "kurs": "1.35",
+      "procent": 64.1,
+      "kwota": 142.0,
+      "przyrost": 90.0,
       "alert": false
     },
     {
@@ -199,16 +209,6 @@
       "kurs": "1.27",
       "procent": 54.8,
       "kwota": 185.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 9, 23:00 Chilean Primera B Antofagasta — San Luis",
-      "typ": "U 1.5",
-      "kurs": "3.7",
-      "procent": 51.9,
-      "kwota": 56.0,
       "przyrost": 0.0,
       "alert": false
     }
