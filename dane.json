@@ -1,25 +1,15 @@
 {
-  "aktualizacja_utc": "2026-12-09 19:43",
-  "liczba_zdarzen": 22,
+  "aktualizacja_utc": "2026-12-09 20:54",
+  "liczba_zdarzen": 21,
   "zdarzenia": [
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 9, 18:00 Egyptian Premier Modern Sport FC — Olympic El Qanal",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.01",
-      "procent": 88.4,
-      "kwota": 6276.0,
-      "przyrost": 4693.0,
-      "alert": true
-    },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 12, 19:00 Bolivian Liga de Futbol Profesional Academia de Balompie Boliviano — Nacional Potosi",
       "typ": "1",
       "kurs": "1.14",
       "procent": 100.0,
-      "kwota": 360.0,
-      "przyrost": 19.0,
+      "kwota": 372.0,
+      "przyrost": 12.0,
       "alert": false
     },
     {
@@ -96,19 +86,9 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 10, 21:00 Chilean Cup Colo Colo — OHiggins",
       "typ": "O 3.5",
-      "kurs": "2.26",
+      "kurs": "2.28",
       "procent": 95.1,
       "kwota": 110.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 9, 23:00 Chilean Primera B Antofagasta — San Luis",
-      "typ": "O 3.5",
-      "kurs": "3.85",
-      "procent": 95.0,
-      "kwota": 225.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -116,7 +96,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 10, 21:00 Chilean Cup Colo Colo — OHiggins",
       "typ": "O 2.5",
-      "kurs": "1.51",
+      "kurs": "1.52",
       "procent": 95.0,
       "kwota": 97.0,
       "przyrost": 0.0,
@@ -133,33 +113,23 @@
       "alert": false
     },
     {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 10, 12:30 Saudi Professional League Abha — Al Riyadh SC",
+      "typ": "O 2.5",
+      "kurs": "1.94",
+      "procent": 91.5,
+      "kwota": 219.0,
+      "przyrost": 77.0,
+      "alert": false
+    },
+    {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 9, 23:00 Chilean Primera B Antofagasta — San Luis",
       "typ": "X",
       "kurs": "3.5",
-      "procent": 90.8,
-      "kwota": 549.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 10, 02:00 Costa Rican Primera Division LD Alajuelense — Deportivo Saprissa",
-      "typ": "2",
-      "kurs": "2.78",
-      "procent": 89.2,
-      "kwota": 132.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 10, 12:30 Saudi Professional League Abha — Al Riyadh SC",
-      "typ": "O 2.5",
-      "kurs": "1.96",
       "procent": 88.6,
-      "kwota": 142.0,
-      "przyrost": 0.0,
+      "kwota": 550.0,
+      "przyrost": 1.0,
       "alert": false
     },
     {
@@ -174,21 +144,51 @@
     },
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 9, 18:00 Egyptian Premier Modern Sport FC — Olympic El Qanal",
+      "mecz": "Dec 9, 19:00 Other Competitions Soccer West Ham U21 — Genk (Res)",
       "typ": "1 LIVE",
-      "kurs": "4.6",
-      "procent": 65.4,
-      "kwota": 16853.0,
-      "przyrost": 9296.0,
+      "kurs": "1.06",
+      "procent": 82.0,
+      "kwota": 1482.0,
+      "przyrost": 1298.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 9, 20:00 Moroccan Botola Pro 1 RSB Berkane — FAR Rabat",
+      "typ": "O 2.5 LIVE",
+      "kurs": "7.0",
+      "procent": 67.5,
+      "kwota": 116.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 10, 00:30 Colombian Primera A Santa Fe — Ind Medellin",
+      "typ": "O 1.5",
+      "kurs": "1.24",
+      "procent": 64.9,
+      "kwota": 163.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 9, 19:00 Other Competitions Soccer West Ham U21 — Genk (Res)",
+      "mecz": "Dec 9, 20:00 Moroccan Botola Pro 1 RSB Berkane — FAR Rabat",
       "typ": "1 LIVE",
-      "kurs": "1.7",
-      "procent": 60.0,
-      "kwota": 184.0,
+      "kurs": "2.76",
+      "procent": 63.7,
+      "kwota": 1549.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 10, 00:30 Colombian Primera A Santa Fe — Ind Medellin",
+      "typ": "U 3.5",
+      "kurs": "1.52",
+      "procent": 63.6,
+      "kwota": 450.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -199,17 +199,7 @@
       "kurs": "1.27",
       "procent": 54.8,
       "kwota": 185.0,
-      "przyrost": 2.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 9, 18:00 Egyptian Premier Zamalek — Al-Masry",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.6",
-      "procent": 51.9,
-      "kwota": 20076.0,
-      "przyrost": 19575.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
