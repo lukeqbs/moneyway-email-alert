@@ -1,7 +1,27 @@
 {
-  "aktualizacja_utc": "2026-12-09 17:09",
-  "liczba_zdarzen": 26,
+  "aktualizacja_utc": "2026-12-09 18:29",
+  "liczba_zdarzen": 24,
   "zdarzenia": [
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 9, 17:00 FIFA Intercontinental Cup SE Palmeiras — Toluca",
+      "typ": "1 LIVE",
+      "kurs": "3.35",
+      "procent": 87.5,
+      "kwota": 652697.0,
+      "przyrost": 620692.0,
+      "alert": true
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 12, 19:00 Bolivian Liga de Futbol Profesional Academia de Balompie Boliviano — Nacional Potosi",
+      "typ": "1",
+      "kurs": "1.11",
+      "procent": 100.0,
+      "kwota": 341.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 11, 11:40 Saudi Professional League Al-Quadisiya (KSA) — Al-Fateh (KSA)",
@@ -26,7 +46,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 12, 15:30 UAE Arabian Gulf League Al Wasl — Al Sharjah",
       "typ": "O 2.5",
-      "kurs": "1.62",
+      "kurs": "1.61",
       "procent": 99.0,
       "kwota": 423.0,
       "przyrost": 0.0,
@@ -46,8 +66,8 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 11, 02:00 Costa Rican Primera Division Sporting San Jose FC — Cs Cartagines",
       "typ": "U 2.5",
-      "kurs": "1.92",
-      "procent": 97.0,
+      "kurs": "1.86",
+      "procent": 96.4,
       "kwota": 320.0,
       "przyrost": 0.0,
       "alert": false
@@ -70,16 +90,6 @@
       "procent": 95.7,
       "kwota": 1134.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 9, 18:00 Egyptian Premier Zamalek — Al-Masry",
-      "typ": "O 2.5",
-      "kurs": "2.46",
-      "procent": 95.6,
-      "kwota": 366.0,
-      "przyrost": 2.0,
       "alert": false
     },
     {
@@ -127,48 +137,18 @@
       "mecz": "Dec 10, 02:00 Costa Rican Primera Division LD Alajuelense — Deportivo Saprissa",
       "typ": "2",
       "kurs": "2.78",
-      "procent": 92.7,
+      "procent": 89.3,
       "kwota": 132.0,
-      "przyrost": 4.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 9, 17:30 Other Competitions Soccer Al-Zawraa — Qatar SC",
-      "typ": "1",
-      "kurs": "1.85",
-      "procent": 89.6,
-      "kwota": 859.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
+      "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 9, 18:00 Egyptian Premier Zamalek — Al-Masry",
-      "typ": "O 1.5",
-      "kurs": "1.47",
-      "procent": 88.8,
-      "kwota": 451.0,
-      "przyrost": 20.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 9, 18:00 Egyptian Premier Zamalek — Al-Masry",
-      "typ": "X HT",
-      "kurs": "2.12",
-      "procent": 88.8,
-      "kwota": 95.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 10, 12:30 Saudi Professional League Abha — Al Riyadh SC",
-      "typ": "O 2.5",
-      "kurs": "1.89",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.23",
       "procent": 88.6,
-      "kwota": 142.0,
+      "kwota": 3879.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -183,22 +163,32 @@
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 9, 18:00 Egyptian Premier Modern Sport FC — Olympic El Qanal",
-      "typ": "O 1.5",
-      "kurs": "1.53",
-      "procent": 82.0,
-      "kwota": 217.0,
-      "przyrost": 2.0,
-      "alert": false
-    },
-    {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 9, 17:00 FIFA Intercontinental Cup SE Palmeiras — Toluca",
+      "mecz": "Dec 9, 18:00 Egyptian Premier Modern Sport FC — Olympic El Qanal",
       "typ": "1 LIVE",
-      "kurs": "2.16",
-      "procent": 80.4,
-      "kwota": 32005.0,
+      "kurs": "2.54",
+      "procent": 79.1,
+      "kwota": 7557.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 9, 18:00 Egyptian Premier Modern Sport FC — Olympic El Qanal",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.29",
+      "procent": 74.1,
+      "kwota": 1583.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 9, 17:30 Other Competitions Soccer Al-Zawraa — Qatar SC",
+      "typ": "1 LIVE",
+      "kurs": "7.4",
+      "procent": 65.7,
+      "kwota": 6776.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -206,50 +196,20 @@
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 9, 17:00 FIFA Intercontinental Cup SE Palmeiras — Toluca",
       "typ": "U 2.5 LIVE",
-      "kurs": "1.81",
-      "procent": 79.3,
-      "kwota": 12517.0,
-      "przyrost": 0.0,
+      "kurs": "2.04",
+      "procent": 59.3,
+      "kwota": 79909.0,
+      "przyrost": 67392.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 9, 15:30 Other Competitions Soccer Al-Hadhramaut SC — NEOM Sports Club",
-      "typ": "2 LIVE",
-      "kurs": "2.22",
-      "procent": 77.8,
-      "kwota": 7876.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 9, 15:30 Other Competitions Soccer Al-Hadhramaut SC — NEOM Sports Club",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.01",
-      "procent": 71.0,
-      "kwota": 1693.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 9, 18:00 Egyptian Premier Modern Sport FC — Olympic El Qanal",
-      "typ": "X HT",
-      "kurs": "2.06",
-      "procent": 57.6,
-      "kwota": 93.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 9, 17:00 Guatemalan Liga Nacional Deportivo Mixco — CSD Municipal",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.54",
-      "procent": 57.2,
-      "kwota": 135.0,
-      "przyrost": 0.0,
+      "typ": "1 LIVE",
+      "kurs": "4.5",
+      "procent": 55.6,
+      "kwota": 1615.0,
+      "przyrost": 1523.0,
       "alert": false
     },
     {
@@ -259,6 +219,26 @@
       "kurs": "1.27",
       "procent": 54.4,
       "kwota": 183.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 9, 23:00 Chilean Primera B Antofagasta — San Luis",
+      "typ": "U 1.5",
+      "kurs": "3.7",
+      "procent": 51.9,
+      "kwota": 56.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 9, 17:30 Other Competitions Soccer Al-Zawraa — Qatar SC",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.8",
+      "procent": 51.5,
+      "kwota": 2570.0,
       "przyrost": 0.0,
       "alert": false
     }
