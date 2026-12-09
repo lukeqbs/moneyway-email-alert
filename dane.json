@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-09 02:00",
-  "liczba_zdarzen": 34,
+  "aktualizacja_utc": "2026-12-09 03:12",
+  "liczba_zdarzen": 32,
   "zdarzenia": [
     {
       "rynek": "1X2 (Pre)",
@@ -16,7 +16,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 9, 10:00 South Korean Playoffs Seoul E-Land FC — Gwangju FC",
       "typ": "U 2.5",
-      "kurs": "1.89",
+      "kurs": "1.9",
       "procent": 100.0,
       "kwota": 111.0,
       "przyrost": 0.0,
@@ -26,7 +26,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 9, 12:30 Egyptian Second Division B Banha — Levels FC",
       "typ": "O 2.5",
-      "kurs": "2.16",
+      "kurs": "2.1",
       "procent": 99.1,
       "kwota": 2765.0,
       "przyrost": 0.0,
@@ -34,9 +34,19 @@
     },
     {
       "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 9, 10:00 Azerbaijan 1st Division Karvan Evlakh — FK Sahdag Qusar",
+      "typ": "O 2.5",
+      "kurs": "1.85",
+      "procent": 99.1,
+      "kwota": 708.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 9, 12:20 Saudi 2nd Division Al Qotah — Al Safa",
       "typ": "O 2.5",
-      "kurs": "1.72",
+      "kurs": "1.79",
       "procent": 99.1,
       "kwota": 493.0,
       "przyrost": 0.0,
@@ -99,7 +109,7 @@
       "kurs": "1.41",
       "procent": 98.1,
       "kwota": 147.0,
-      "przyrost": 1.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -110,6 +120,26 @@
       "procent": 97.9,
       "kwota": 180.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 9, 10:00 Azerbaijan 1st Division Karvan Evlakh — FK Sahdag Qusar",
+      "typ": "O 3.5",
+      "kurs": "3.0",
+      "procent": 97.2,
+      "kwota": 1904.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 11, 02:00 Costa Rican Primera Division Sporting San Jose FC — Cs Cartagines",
+      "typ": "U 2.5",
+      "kurs": "1.85",
+      "procent": 97.0,
+      "kwota": 320.0,
+      "przyrost": 96.0,
       "alert": false
     },
     {
@@ -144,16 +174,6 @@
     },
     {
       "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 11, 02:00 Costa Rican Primera Division Sporting San Jose FC — Cs Cartagines",
-      "typ": "U 2.5",
-      "kurs": "1.84",
-      "procent": 95.8,
-      "kwota": 224.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 12, 14:25 Saudi Professional League Al-Ettifaq — Al-Hazm (KSA)",
       "typ": "O 2.5",
       "kurs": "1.75",
@@ -166,7 +186,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 9, 08:30 Indonesian Liga 3 Pesik Kuningan — Pekanbaru FC",
       "typ": "O 3.5",
-      "kurs": "1.37",
+      "kurs": "2.86",
       "procent": 95.3,
       "kwota": 225.0,
       "przyrost": 0.0,
@@ -216,7 +236,7 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 10, 15:00 Egyptian Premier Asyut Petroleum — ZED FC",
       "typ": "2",
-      "kurs": "1.89",
+      "kurs": "1.9",
       "procent": 93.2,
       "kwota": 155.0,
       "przyrost": 0.0,
@@ -226,7 +246,7 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 9, 18:00 Egyptian Premier Modern Sport FC — Olympic El Qanal",
       "typ": "1",
-      "kurs": "2.14",
+      "kurs": "2.16",
       "procent": 90.5,
       "kwota": 128.0,
       "przyrost": 0.0,
@@ -236,7 +256,7 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 9, 10:00 Japanese Emperor Cup Kyoto — Hiroshima",
       "typ": "2",
-      "kurs": "1.89",
+      "kurs": "1.9",
       "procent": 87.4,
       "kwota": 98.0,
       "przyrost": 0.0,
@@ -246,7 +266,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 9, 12:20 Saudi 2nd Division Al Qotah — Al Safa",
       "typ": "U 1.5",
-      "kurs": "4.0",
+      "kurs": "4.1",
       "procent": 85.6,
       "kwota": 200.0,
       "przyrost": 0.0,
@@ -256,10 +276,10 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 9, 11:00 Thai League Cup Bangkok FC — Buriram Utd",
       "typ": "O 3.5",
-      "kurs": "1.79",
-      "procent": 83.9,
-      "kwota": 140.0,
-      "przyrost": 0.0,
+      "kurs": "1.94",
+      "procent": 82.5,
+      "kwota": 144.0,
+      "przyrost": 4.0,
       "alert": false
     },
     {
@@ -273,30 +293,10 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 9, 01:15 Colombian Primera A America de Cali S.A — Atletico Bucaramanga",
-      "typ": "1 LIVE",
-      "kurs": "4.2",
-      "procent": 78.5,
-      "kwota": 54832.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 9, 01:15 Colombian Primera A America de Cali S.A — Atletico Bucaramanga",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.29",
-      "procent": 77.3,
-      "kwota": 35705.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 9, 12:00 Thai League Cup Khonkaen — Sisaket United",
       "typ": "O 3.5",
-      "kurs": "2.52",
+      "kurs": "2.54",
       "procent": 74.5,
       "kwota": 91.0,
       "przyrost": 0.0,
@@ -309,26 +309,6 @@
       "kurs": "4.6",
       "procent": 73.3,
       "kwota": 116.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 9, 01:15 Colombian Primera A Millonarios — Deportivo Cali",
-      "typ": "1 LIVE",
-      "kurs": "2.22",
-      "procent": 61.6,
-      "kwota": 45946.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 9, 01:15 Colombian Primera A Millonarios — Deportivo Cali",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.31",
-      "procent": 54.9,
-      "kwota": 7039.0,
       "przyrost": 0.0,
       "alert": false
     },
