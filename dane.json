@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-10 04:07",
-  "liczba_zdarzen": 24,
+  "aktualizacja_utc": "2026-12-10 05:53",
+  "liczba_zdarzen": 28,
   "zdarzenia": [
     {
       "rynek": "1X2 (Pre)",
@@ -9,16 +9,6 @@
       "kurs": "1.62",
       "procent": 100.0,
       "kwota": 372.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 10, 14:20 Kuwaiti Division 1 Sporty FC — Al Shamiya",
-      "typ": "O 2.5",
-      "kurs": "1.22",
-      "procent": 99.1,
-      "kwota": 990.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -56,7 +46,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 10, 21:00 Guatemalan Liga Nacional Xelaju — Antigua GFC",
       "typ": "O 2.5",
-      "kurs": "2.16",
+      "kurs": "2.18",
       "procent": 98.5,
       "kwota": 1020.0,
       "przyrost": 0.0,
@@ -86,7 +76,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 10, 21:00 Guatemalan Liga Nacional Xelaju — Antigua GFC",
       "typ": "O 3.5",
-      "kurs": "3.9",
+      "kurs": "4.1",
       "procent": 97.8,
       "kwota": 1214.0,
       "przyrost": 0.0,
@@ -99,14 +89,24 @@
       "kurs": "3.9",
       "procent": 97.0,
       "kwota": 563.0,
-      "przyrost": 4.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 10, 13:00 Uzbekistan Cup FK Navbahor Namangan — Lokomotiv Tashkent",
+      "typ": "U 1.5",
+      "kurs": "3.85",
+      "procent": 96.9,
+      "kwota": 514.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 10, 21:00 Guatemalan Liga Nacional Xelaju — Antigua GFC",
       "typ": "U 1.5",
-      "kurs": "3.3",
+      "kurs": "3.2",
       "procent": 96.4,
       "kwota": 587.0,
       "przyrost": 0.0,
@@ -116,7 +116,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 11, 02:00 Costa Rican Primera Division Sporting San Jose FC — Cs Cartagines",
       "typ": "U 2.5",
-      "kurs": "1.87",
+      "kurs": "1.89",
       "procent": 96.4,
       "kwota": 320.0,
       "przyrost": 0.0,
@@ -126,9 +126,39 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 10, 21:00 Chilean Cup Universidad de Chile — Coquimbo Unido",
       "typ": "O 3.5",
-      "kurs": "3.15",
+      "kurs": "3.25",
       "procent": 96.3,
       "kwota": 116.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 12, 05:00 South Korean Playoffs Gwangju FC — Seoul E-Land FC",
+      "typ": "U 3.5",
+      "kurs": "1.34",
+      "procent": 96.2,
+      "kwota": 103.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 12, 05:00 Japanese J League 2 Fujieda Myfc — Tochigi Uva FC",
+      "typ": "O 1.5",
+      "kurs": "1.23",
+      "procent": 95.9,
+      "kwota": 109.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 12, 14:25 Saudi Professional League Al-Ettifaq — Al-Hazm (KSA)",
+      "typ": "O 2.5",
+      "kurs": "1.79",
+      "procent": 95.7,
+      "kwota": 1134.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -136,49 +166,39 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 10, 08:00 Thai League Cup Udon Banjan United — Rayong FC",
       "typ": "O 1.5",
-      "kurs": "1.15",
-      "procent": 95.2,
-      "kwota": 434.0,
-      "przyrost": 0.0,
+      "kurs": "1.16",
+      "procent": 95.4,
+      "kwota": 462.0,
+      "przyrost": 28.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 10, 21:00 Chilean Cup Colo Colo — OHiggins",
       "typ": "O 2.5",
-      "kurs": "1.71",
+      "kurs": "1.74",
       "procent": 95.0,
       "kwota": 97.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 10, 14:45 Saudi Professional League Al Faisaly ( KSA ) — Al-Khaleej Saihat",
-      "typ": "X",
-      "kurs": "3.6",
-      "procent": 93.0,
-      "kwota": 103.0,
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 10, 12:30 Saudi Professional League Abha — Al Riyadh SC",
+      "typ": "O 2.5",
+      "kurs": "1.95",
+      "procent": 93.7,
+      "kwota": 302.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
-      "mecz": "Dec 11, 11:40 Saudi Professional League Al-Quadisiya (KSA) — Al-Fateh (KSA)",
-      "typ": "2",
-      "kurs": "12.0",
-      "procent": 91.9,
-      "kwota": 187.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 10, 11:30 Other Competitions Soccer Lion City Sailors FC — Persib Bandung",
+      "mecz": "Dec 10, 21:00 Chilean Cup Colo Colo — OHiggins",
       "typ": "1",
-      "kurs": "2.38",
-      "procent": 90.1,
-      "kwota": 107.0,
+      "kurs": "1.36",
+      "procent": 92.6,
+      "kwota": 770.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -186,30 +206,30 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 10, 15:00 Egyptian Premier Asyut Petroleum — ZED FC",
       "typ": "2",
-      "kurs": "1.96",
-      "procent": 89.1,
-      "kwota": 166.0,
-      "przyrost": 0.0,
+      "kurs": "1.93",
+      "procent": 89.9,
+      "kwota": 180.0,
+      "przyrost": 14.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 10, 21:00 Chilean Cup Colo Colo — OHiggins",
       "typ": "O 3.5",
-      "kurs": "2.84",
+      "kurs": "2.9",
       "procent": 86.8,
       "kwota": 110.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 10, 01:30 Honduras Liga Nacional Real Espana — CD Olimpia",
-      "typ": "2 LIVE",
-      "kurs": "1.13",
-      "procent": 84.8,
-      "kwota": 4467.0,
-      "przyrost": 4343.0,
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 10, 11:30 Other Competitions Soccer Lion City Sailors FC — Persib Bandung",
+      "typ": "U 1.5",
+      "kurs": "4.8",
+      "procent": 85.9,
+      "kwota": 102.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -223,6 +243,36 @@
       "alert": false
     },
     {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 10, 08:00 Thai League Cup Udon Banjan United — Rayong FC",
+      "typ": "O 3.5",
+      "kurs": "2.22",
+      "procent": 69.3,
+      "kwota": 129.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 10, 15:00 Egyptian Premier Asyut Petroleum — ZED FC",
+      "typ": "O 1.5",
+      "kurs": "1.56",
+      "procent": 63.1,
+      "kwota": 91.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 10, 13:00 Uzbekistan Cup FK Navbahor Namangan — Lokomotiv Tashkent",
+      "typ": "O 3.5",
+      "kurs": "1.29",
+      "procent": 59.7,
+      "kwota": 1290.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 10, 15:00 Egyptian Premier Petrojet — Pyramids",
       "typ": "O 1.5",
@@ -230,16 +280,6 @@
       "procent": 54.8,
       "kwota": 185.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 10, 01:30 Honduras Liga Nacional Real Espana — CD Olimpia",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.04",
-      "procent": 53.6,
-      "kwota": 1040.0,
-      "przyrost": 437.0,
       "alert": false
     }
   ]
