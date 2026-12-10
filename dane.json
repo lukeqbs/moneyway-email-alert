@@ -1,7 +1,27 @@
 {
-  "aktualizacja_utc": "2026-12-10 18:12",
+  "aktualizacja_utc": "2026-12-10 19:48",
   "liczba_zdarzen": 27,
   "zdarzenia": [
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 10, 21:00 Chilean Cup Colo Colo — OHiggins",
+      "typ": "1",
+      "kurs": "1.49",
+      "procent": 95.9,
+      "kwota": 9764.0,
+      "przyrost": 1025.0,
+      "alert": true
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 10, 18:00 Egyptian Premier Abo Qair Semads — Smouha",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.06",
+      "procent": 91.9,
+      "kwota": 8797.0,
+      "przyrost": 8139.0,
+      "alert": true
+    },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 12, 19:00 Bolivian Liga de Futbol Profesional Academia de Balompie Boliviano — Nacional Potosi",
@@ -9,7 +29,17 @@
       "kurs": "1.63",
       "procent": 100.0,
       "kwota": 383.0,
-      "przyrost": 6.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 11, 11:40 Saudi Professional League Al-Quadisiya (KSA) — Al-Fateh (KSA)",
+      "typ": "O 1.5",
+      "kurs": "1.08",
+      "procent": 99.8,
+      "kwota": 293.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -43,16 +73,6 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 10, 21:00 Guatemalan Liga Nacional Xelaju — Antigua GFC",
-      "typ": "O 2.5",
-      "kurs": "2.24",
-      "procent": 98.0,
-      "kwota": 1037.0,
-      "przyrost": 4.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 10, 21:00 Guatemalan Liga Nacional Xelaju — Antigua GFC",
       "typ": "O 3.5",
@@ -73,10 +93,20 @@
       "alert": false
     },
     {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 10, 21:00 Guatemalan Liga Nacional Xelaju — Antigua GFC",
+      "typ": "O 2.5",
+      "kurs": "2.18",
+      "procent": 97.1,
+      "kwota": 1037.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 12, 05:00 South Korean Playoffs Gwangju FC — Seoul E-Land FC",
       "typ": "U 3.5",
-      "kurs": "1.36",
+      "kurs": "1.37",
       "procent": 96.2,
       "kwota": 103.0,
       "przyrost": 0.0,
@@ -86,7 +116,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 12, 05:00 Japanese J League 2 Fujieda Myfc — Tochigi Uva FC",
       "typ": "O 1.5",
-      "kurs": "1.24",
+      "kurs": "1.26",
       "procent": 95.9,
       "kwota": 109.0,
       "przyrost": 0.0,
@@ -96,27 +126,17 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 12, 14:25 Saudi Professional League Al-Ettifaq — Al-Hazm (KSA)",
       "typ": "O 2.5",
-      "kurs": "1.76",
+      "kurs": "1.77",
       "procent": 95.7,
       "kwota": 1134.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 10, 21:00 Chilean Cup Colo Colo — OHiggins",
-      "typ": "1",
-      "kurs": "1.48",
-      "procent": 95.4,
-      "kwota": 8739.0,
-      "przyrost": 139.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 10, 21:00 Guatemalan Liga Nacional Xelaju — Antigua GFC",
       "typ": "U 1.5",
-      "kurs": "3.25",
+      "kurs": "3.35",
       "procent": 95.1,
       "kwota": 587.0,
       "przyrost": 0.0,
@@ -126,19 +146,19 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 12, 07:00 Japanese J League G-Osaka — Tokyo-V",
       "typ": "1",
-      "kurs": "1.8",
+      "kurs": "1.81",
       "procent": 90.6,
       "kwota": 191.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 10, 18:00 Egyptian Premier Abo Qair Semads — Smouha",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.31",
-      "procent": 89.5,
-      "kwota": 658.0,
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 10, 21:00 Chilean Cup Colo Colo — OHiggins",
+      "typ": "O 2.5",
+      "kurs": "1.75",
+      "procent": 87.7,
+      "kwota": 2037.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -163,12 +183,12 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 10, 18:00 Egyptian Premier Ghazl El Mahallah — Al Ahly Cairo",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.56",
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 11, 02:00 Costa Rican Primera Division Sporting San Jose FC — Cs Cartagines",
+      "typ": "U 2.5",
+      "kurs": "1.74",
       "procent": 84.9,
-      "kwota": 2474.0,
+      "kwota": 328.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -176,17 +196,17 @@
       "rynek": "1X2 (LIVE)",
       "mecz": "Dec 10, 18:00 Egyptian Premier Ghazl El Mahallah — Al Ahly Cairo",
       "typ": "2 LIVE",
-      "kurs": "1.63",
-      "procent": 80.2,
-      "kwota": 8663.0,
-      "przyrost": 0.0,
+      "kurs": "1.11",
+      "procent": 83.5,
+      "kwota": 52732.0,
+      "przyrost": 44069.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 11, 06:00 Ethiopian Higher League Yirgachefe Buna — Batu Ketema",
       "typ": "O 3.5",
-      "kurs": "1.2",
+      "kurs": "1.16",
       "procent": 79.7,
       "kwota": 92.0,
       "przyrost": 0.0,
@@ -196,30 +216,20 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 10, 21:00 Chilean Cup Colo Colo — OHiggins",
       "typ": "O 1.5",
-      "kurs": "1.26",
-      "procent": 71.5,
-      "kwota": 165.0,
-      "przyrost": 0.0,
+      "kurs": "1.25",
+      "procent": 73.4,
+      "kwota": 181.0,
+      "przyrost": 16.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 10, 17:30 Saudi Professional League Al Draih — Al-Feiha",
-      "typ": "1 LIVE",
-      "kurs": "4.1",
-      "procent": 71.2,
-      "kwota": 37390.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 10, 17:30 Saudi Professional League Al Draih — Al-Feiha",
-      "typ": "U 2.5 LIVE",
-      "kurs": "2.2",
-      "procent": 68.4,
-      "kwota": 22417.0,
-      "przyrost": 0.0,
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 10, 21:00 Chilean Cup Universidad de Chile — Coquimbo Unido",
+      "typ": "U 3.5",
+      "kurs": "1.36",
+      "procent": 63.7,
+      "kwota": 223.0,
+      "przyrost": 46.0,
       "alert": false
     },
     {
@@ -233,13 +243,13 @@
       "alert": false
     },
     {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 10, 21:00 Chilean Cup Universidad de Chile — Coquimbo Unido",
-      "typ": "U 3.5",
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 10, 18:00 Egyptian Premier Abo Qair Semads — Smouha",
+      "typ": "1 LIVE",
       "kurs": "1.37",
-      "procent": 58.2,
-      "kwota": 177.0,
-      "przyrost": 0.0,
+      "procent": 54.4,
+      "kwota": 16724.0,
+      "przyrost": 16390.0,
       "alert": false
     },
     {
@@ -247,9 +257,9 @@
       "mecz": "Dec 10, 21:00 Chilean Cup Colo Colo — OHiggins",
       "typ": "O 3.5",
       "kurs": "2.86",
-      "procent": 51.7,
-      "kwota": 428.0,
-      "przyrost": 0.0,
+      "procent": 51.9,
+      "kwota": 494.0,
+      "przyrost": 66.0,
       "alert": false
     },
     {
@@ -259,16 +269,6 @@
       "kurs": "1.34",
       "procent": 51.0,
       "kwota": 79.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 10, 18:00 Egyptian Premier Abo Qair Semads — Smouha",
-      "typ": "X LIVE",
-      "kurs": "2.78",
-      "procent": 50.1,
-      "kwota": 3756.0,
       "przyrost": 0.0,
       "alert": false
     }
