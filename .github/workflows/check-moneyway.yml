@@ -2,7 +2,7 @@ name: check-moneyway
 
 on:
   schedule:
-    # Uruchamia się co 15 minut (możesz dostosować harmonogram)
+    # Uruchamia się co 15 minut
     - cron: '*/15 * * * *'
   workflow_dispatch: # Pozwala na ręczne uruchomienie w zakładce Actions
 
@@ -45,7 +45,10 @@ jobs:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           ODBIORCA_EMAIL: ${{ secrets.ODBIORCA_EMAIL }}
-        run: python main.py # Zmień nazwę pliku, jeśli Twój skrypt nazywa się inaczej
+        run: |
+          SCRIPT=$(find . -maxdepth 2 -name "*.py" | head -n 1)
+          echo "Uruchamiam plik: $SCRIPT"
+          python "$SCRIPT"
 
       - name: Zapisanie zaktualizowanych plików JSON w repozytorium
         run: |
