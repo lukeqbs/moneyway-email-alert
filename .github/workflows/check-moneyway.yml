@@ -1,0 +1,55 @@
+name: check-moneyway
+
+on:
+  schedule:
+    # Uruchamia się co 15 minut (możesz dostosować harmonogram)
+    - cron: '*/15 * * * *'
+  workflow_dispatch: # Pozwala na ręczne uruchomienie w zakładce Actions
+
+permissions:
+  contents: write # Wymagane do zapisywania historia_kwot.json i dane.json
+
+jobs:
+  check-moneyway:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Pobranie kodu repozytorium
+        uses: actions/checkout@v7
+
+      - name: Konfiguracja Pythona
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Cache dla pakietów pip i Playwright
+        uses: actions/cache@v5
+        with:
+          path: |
+            ~/.cache/pip
+            ~/.cache/ms-playwright
+          key: ${{ runner.os }}-playwright-${{ hashFiles('**/requirements.txt') }}
+          restore-keys: |
+            ${{ runner.os }}-playwright-
+
+      - name: Instalacja zależności Python
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; else pip install playwright; fi
+
+      - name: Instalacja przeglądarki Chromium dla Playwright
+        run: playwright install --with-deps chromium
+
+      - name: Uruchomienie skryptu sprawdzającego Moneyway
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          ODBIORCA_EMAIL: ${{ secrets.ODBIORCA_EMAIL }}
+        run: python main.py # Zmień nazwę pliku, jeśli Twój skrypt nazywa się inaczej
+
+      - name: Zapisanie zaktualizowanych plików JSON w repozytorium
+        run: |
+          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add historia_kwot.json dane.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Aktualizacja danych Moneyway [skip ci]" && git push)
