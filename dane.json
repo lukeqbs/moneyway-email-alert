@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-15 00:19",
-  "liczba_zdarzen": 41,
+  "aktualizacja_utc": "2026-12-15 02:10",
+  "liczba_zdarzen": 44,
   "zdarzenia": [
     {
       "rynek": "O/U 3.5 (Pre)",
@@ -9,7 +9,7 @@
       "kurs": "1.89",
       "procent": 99.7,
       "kwota": 329.0,
-      "przyrost": 141.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -17,9 +17,19 @@
       "mecz": "Dec 15, 11:30 Thai Cup Ayutthaya United — Bangkapi FC",
       "typ": "1",
       "kurs": "1.04",
-      "procent": 98.5,
-      "kwota": 177.0,
-      "przyrost": 2.0,
+      "procent": 99.1,
+      "kwota": 282.0,
+      "przyrost": 105.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 17, 00:30 Colombian Primera A Atletico Bucaramanga — Santa Fe",
+      "typ": "O 1.5",
+      "kurs": "1.37",
+      "procent": 98.1,
+      "kwota": 174.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -44,9 +54,19 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 16, 18:00 Egyptian Premier Al-Masry — Ghazl El Mahallah",
+      "typ": "O 1.5",
+      "kurs": "1.5",
+      "procent": 96.6,
+      "kwota": 97.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 15, 11:55 Saudi 2nd Division Al Najoom — Al Sharq",
       "typ": "O 1.5",
-      "kurs": "1.37",
+      "kurs": "1.41",
       "procent": 96.3,
       "kwota": 686.0,
       "przyrost": 0.0,
@@ -83,6 +103,16 @@
       "alert": false
     },
     {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 17, 00:30 Colombian Primera A Atletico Bucaramanga — Santa Fe",
+      "typ": "U 3.5",
+      "kurs": "1.29",
+      "procent": 96.1,
+      "kwota": 107.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 15, 14:50 Saudi Professional League Al-Hazm (KSA) — Al-Quadisiya (KSA)",
       "typ": "O 1.5",
@@ -96,7 +126,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 16, 15:00 Egyptian Premier Al Mokawloon — Modern Sport FC",
       "typ": "O 1.5",
-      "kurs": "1.68",
+      "kurs": "1.69",
       "procent": 95.8,
       "kwota": 179.0,
       "przyrost": 0.0,
@@ -116,7 +146,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 15, 12:20 Saudi 2nd Division Al-Arabi Al-Saudi — Al-Lewaa",
       "typ": "O 1.5",
-      "kurs": "1.1",
+      "kurs": "1.25",
       "procent": 95.6,
       "kwota": 474.0,
       "przyrost": 0.0,
@@ -146,7 +176,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 15, 22:00 Argentinian Primera Division Reserves CA Talleres (Res) — Racing Club (Res)",
       "typ": "U 1.5",
-      "kurs": "1.07",
+      "kurs": "3.9",
       "procent": 88.8,
       "kwota": 2059.0,
       "przyrost": 0.0,
@@ -156,10 +186,10 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 15, 17:30 South African Premier Division Durban City — Marumo Gallants FC",
       "typ": "1",
-      "kurs": "2.02",
+      "kurs": "2.1",
       "procent": 88.4,
       "kwota": 172.0,
-      "przyrost": 10.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -189,27 +219,17 @@
       "kurs": "1.13",
       "procent": 83.2,
       "kwota": 1018.0,
-      "przyrost": 23.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 15, 22:00 Argentinian Primera Division Reserves CA Talleres (Res) — Racing Club (Res)",
       "typ": "U 2.5",
-      "kurs": "1.07",
+      "kurs": "2.04",
       "procent": 83.2,
       "kwota": 688.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 15, 00:30 Aruban Division di Honor SV Racing Club Aruba — SV Bubali",
-      "typ": "O 2.5",
-      "kurs": "1.55",
-      "procent": 82.4,
-      "kwota": 239.0,
-      "przyrost": 84.0,
       "alert": false
     },
     {
@@ -226,20 +246,10 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 15, 12:00 Thai Cup Chiangrai Utd — Mahasarakham FC",
       "typ": "O 2.5",
-      "kurs": "1.08",
+      "kurs": "1.09",
       "procent": 80.2,
       "kwota": 148.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 15, 00:30 Aruban Division di Honor SV Racing Club Aruba — SV Bubali",
-      "typ": "U 3.5",
-      "kurs": "1.72",
-      "procent": 80.0,
-      "kwota": 299.0,
-      "przyrost": 65.0,
       "alert": false
     },
     {
@@ -279,7 +289,7 @@
       "kurs": "2.56",
       "procent": 78.6,
       "kwota": 237.0,
-      "przyrost": 88.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -296,9 +306,19 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 15, 11:30 Thai Cup Ayutthaya United — Bangkapi FC",
       "typ": "O 3.5",
-      "kurs": "1.37",
+      "kurs": "1.39",
       "procent": 77.5,
       "kwota": 165.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 15, 00:30 Aruban Division di Honor SV Racing Club Aruba — SV Bubali",
+      "typ": "1 LIVE",
+      "kurs": "1.15",
+      "procent": 76.9,
+      "kwota": 6620.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -306,7 +326,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 15, 12:20 Saudi 1st Division Al Bukayriyah — Jeddah Club",
       "typ": "O 2.5",
-      "kurs": "2.32",
+      "kurs": "2.36",
       "procent": 76.7,
       "kwota": 305.0,
       "przyrost": 0.0,
@@ -333,10 +353,20 @@
       "alert": false
     },
     {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 15, 17:30 South African Premier Division Kaizer Chiefs — TS Galaxy FC",
+      "typ": "1",
+      "kurs": "1.57",
+      "procent": 73.5,
+      "kwota": 102.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 15, 16:00 Bahraini 2nd Division Al-Shabbab (BRN) — Al Hala",
       "typ": "O 2.5",
-      "kurs": "1.91",
+      "kurs": "1.92",
       "procent": 72.7,
       "kwota": 246.0,
       "przyrost": 0.0,
@@ -346,7 +376,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 15, 11:55 Saudi 2nd Division Al Najoom — Al Sharq",
       "typ": "O 2.5",
-      "kurs": "2.12",
+      "kurs": "2.2",
       "procent": 71.0,
       "kwota": 130.0,
       "przyrost": 0.0,
@@ -363,12 +393,12 @@
       "alert": false
     },
     {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 15, 12:35 Saudi 2nd Division Najran — Qilwah",
-      "typ": "O 3.5",
-      "kurs": "1.06",
-      "procent": 67.0,
-      "kwota": 108.0,
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 15, 11:55 Saudi 2nd Division Al Jubail — Al-Washm",
+      "typ": "O 2.5",
+      "kurs": "1.99",
+      "procent": 69.3,
+      "kwota": 107.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -376,29 +406,29 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 15, 08:00 Thai Cup Udon Banjan United — Phitsanulok FC",
       "typ": "U 1.5",
-      "kurs": "5.7",
-      "procent": 66.9,
-      "kwota": 113.0,
-      "przyrost": 9.0,
+      "kurs": "5.3",
+      "procent": 67.7,
+      "kwota": 121.0,
+      "przyrost": 8.0,
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 15, 14:45 Israeli Liga Alef Hapoel Eran Hadera — MS Jerusalem",
-      "typ": "O 1.5",
-      "kurs": "1.22",
-      "procent": 61.5,
-      "kwota": 105.0,
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 15, 12:35 Saudi 2nd Division Najran — Qilwah",
+      "typ": "O 3.5",
+      "kurs": "3.85",
+      "procent": 67.0,
+      "kwota": 108.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 15, 11:00 Thai Cup Sisaket United — Samui United",
-      "typ": "U 1.5",
-      "kurs": "7.2",
-      "procent": 58.7,
-      "kwota": 66.0,
+      "mecz": "Dec 15, 12:35 Saudi 2nd Division Najran — Qilwah",
+      "typ": "O 1.5",
+      "kurs": "1.37",
+      "procent": 63.4,
+      "kwota": 80.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -407,9 +437,9 @@
       "mecz": "Dec 15, 14:50 Saudi Professional League Al-Hazm (KSA) — Al-Quadisiya (KSA)",
       "typ": "U 3.5",
       "kurs": "1.88",
-      "procent": 50.3,
-      "kwota": 367.0,
-      "przyrost": 0.0,
+      "procent": 51.8,
+      "kwota": 391.0,
+      "przyrost": 24.0,
       "alert": false
     }
   ]
