@@ -1,15 +1,15 @@
 {
-  "aktualizacja_utc": "2026-12-14 23:05",
-  "liczba_zdarzen": 43,
+  "aktualizacja_utc": "2026-12-15 00:19",
+  "liczba_zdarzen": 41,
   "zdarzenia": [
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 16, 16:00 FIFA Intercontinental Cup Paris St-G — Mamelodi Sundowns",
       "typ": "O 3.5",
-      "kurs": "2.02",
-      "procent": 100.0,
-      "kwota": 188.0,
-      "przyrost": 0.0,
+      "kurs": "1.89",
+      "procent": 99.7,
+      "kwota": 329.0,
+      "przyrost": 141.0,
       "alert": false
     },
     {
@@ -17,9 +17,9 @@
       "mecz": "Dec 15, 11:30 Thai Cup Ayutthaya United — Bangkapi FC",
       "typ": "1",
       "kurs": "1.04",
-      "procent": 99.9,
-      "kwota": 175.0,
-      "przyrost": 66.0,
+      "procent": 98.5,
+      "kwota": 177.0,
+      "przyrost": 2.0,
       "alert": false
     },
     {
@@ -36,7 +36,7 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 15, 12:00 Thai Cup Chiangrai Utd — Mahasarakham FC",
       "typ": "1",
-      "kurs": "1.04",
+      "kurs": "1.05",
       "procent": 97.2,
       "kwota": 200.0,
       "przyrost": 0.0,
@@ -44,19 +44,9 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 16, 18:00 Egyptian Premier Al-Masry — Ghazl El Mahallah",
-      "typ": "O 1.5",
-      "kurs": "1.5",
-      "procent": 96.6,
-      "kwota": 97.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 15, 11:55 Saudi 2nd Division Al Najoom — Al Sharq",
       "typ": "O 1.5",
-      "kurs": "1.1",
+      "kurs": "1.37",
       "procent": 96.3,
       "kwota": 686.0,
       "przyrost": 0.0,
@@ -106,10 +96,10 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 16, 15:00 Egyptian Premier Al Mokawloon — Modern Sport FC",
       "typ": "O 1.5",
-      "kurs": "1.69",
+      "kurs": "1.68",
       "procent": 95.8,
       "kwota": 179.0,
-      "przyrost": 1.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -134,7 +124,7 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 16, 17:30 Saudi Professional League Al-Feiha — Al Nassr",
+      "mecz": "Dec 16, 16:00 Saudi Professional League Al-Feiha — Al Nassr",
       "typ": "O 1.5",
       "kurs": "1.16",
       "procent": 95.3,
@@ -146,9 +136,19 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 16, 16:00 FIFA Intercontinental Cup Paris St-G — Mamelodi Sundowns",
       "typ": "O 1.5",
-      "kurs": "1.14",
+      "kurs": "1.12",
       "procent": 95.2,
       "kwota": 230.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 15, 22:00 Argentinian Primera Division Reserves CA Talleres (Res) — Racing Club (Res)",
+      "typ": "U 1.5",
+      "kurs": "1.07",
+      "procent": 88.8,
+      "kwota": 2059.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -157,19 +157,9 @@
       "mecz": "Dec 15, 17:30 South African Premier Division Durban City — Marumo Gallants FC",
       "typ": "1",
       "kurs": "2.02",
-      "procent": 90.8,
-      "kwota": 162.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 15, 22:00 Argentinian Primera Division Reserves CA Talleres (Res) — Racing Club (Res)",
-      "typ": "U 1.5",
-      "kurs": "1.16",
-      "procent": 88.8,
-      "kwota": 2059.0,
-      "przyrost": 0.0,
+      "procent": 88.4,
+      "kwota": 172.0,
+      "przyrost": 10.0,
       "alert": false
     },
     {
@@ -186,7 +176,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 15, 11:50 Saudi 2nd Division Al Hada — Jerash",
       "typ": "O 2.5",
-      "kurs": "1.2",
+      "kurs": "1.74",
       "procent": 86.5,
       "kwota": 397.0,
       "przyrost": 0.0,
@@ -197,9 +187,29 @@
       "mecz": "Dec 16, 16:00 FIFA Intercontinental Cup Paris St-G — Mamelodi Sundowns",
       "typ": "1",
       "kurs": "1.13",
-      "procent": 84.8,
-      "kwota": 995.0,
+      "procent": 83.2,
+      "kwota": 1018.0,
+      "przyrost": 23.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 15, 22:00 Argentinian Primera Division Reserves CA Talleres (Res) — Racing Club (Res)",
+      "typ": "U 2.5",
+      "kurs": "1.07",
+      "procent": 83.2,
+      "kwota": 688.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 15, 00:30 Aruban Division di Honor SV Racing Club Aruba — SV Bubali",
+      "typ": "O 2.5",
+      "kurs": "1.55",
+      "procent": 82.4,
+      "kwota": 239.0,
+      "przyrost": 84.0,
       "alert": false
     },
     {
@@ -220,6 +230,16 @@
       "procent": 80.2,
       "kwota": 148.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 15, 00:30 Aruban Division di Honor SV Racing Club Aruba — SV Bubali",
+      "typ": "U 3.5",
+      "kurs": "1.72",
+      "procent": 80.0,
+      "kwota": 299.0,
+      "przyrost": 65.0,
       "alert": false
     },
     {
@@ -247,9 +267,19 @@
       "mecz": "Dec 15, 10:00 Thai Cup Phetchaburi — Khonkaen",
       "typ": "O 2.5",
       "kurs": "1.2",
-      "procent": 79.5,
+      "procent": 79.3,
       "kwota": 272.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 15, 18:00 Egyptian Premier Wadi Degla — Ceramica Cleopatra",
+      "typ": "2",
+      "kurs": "2.56",
+      "procent": 78.6,
+      "kwota": 237.0,
+      "przyrost": 88.0,
       "alert": false
     },
     {
@@ -266,27 +296,17 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 15, 11:30 Thai Cup Ayutthaya United — Bangkapi FC",
       "typ": "O 3.5",
-      "kurs": "1.38",
+      "kurs": "1.37",
       "procent": 77.5,
       "kwota": 165.0,
-      "przyrost": 1.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 15, 00:30 Aruban Division di Honor SV Racing Club Aruba — SV Bubali",
-      "typ": "U 3.5",
-      "kurs": "1.86",
-      "procent": 77.1,
-      "kwota": 234.0,
-      "przyrost": 7.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 15, 12:20 Saudi 1st Division Al Bukayriyah — Jeddah Club",
       "typ": "O 2.5",
-      "kurs": "2.3",
+      "kurs": "2.32",
       "procent": 76.7,
       "kwota": 305.0,
       "przyrost": 0.0,
@@ -304,16 +324,6 @@
     },
     {
       "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 15, 00:30 Aruban Division di Honor SV Racing Club Aruba — SV Bubali",
-      "typ": "O 2.5",
-      "kurs": "1.4",
-      "procent": 75.5,
-      "kwota": 155.0,
-      "przyrost": 28.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 15, 17:30 South African Premier Division Stellenbosch FC — Milford",
       "typ": "O 2.5",
       "kurs": "3.1",
@@ -326,19 +336,9 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 15, 16:00 Bahraini 2nd Division Al-Shabbab (BRN) — Al Hala",
       "typ": "O 2.5",
-      "kurs": "1.9",
+      "kurs": "1.91",
       "procent": 72.7,
       "kwota": 246.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 15, 18:00 Egyptian Premier Wadi Degla — Ceramica Cleopatra",
-      "typ": "2",
-      "kurs": "2.4",
-      "procent": 72.4,
-      "kwota": 149.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -346,7 +346,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 15, 11:55 Saudi 2nd Division Al Najoom — Al Sharq",
       "typ": "O 2.5",
-      "kurs": "1.2",
+      "kurs": "2.12",
       "procent": 71.0,
       "kwota": 130.0,
       "przyrost": 0.0,
@@ -359,16 +359,6 @@
       "kurs": "3.35",
       "procent": 69.6,
       "kwota": 100.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 15, 11:55 Saudi 2nd Division Al Jubail — Al-Washm",
-      "typ": "O 2.5",
-      "kurs": "1.2",
-      "procent": 69.3,
-      "kwota": 107.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -386,20 +376,10 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 15, 08:00 Thai Cup Udon Banjan United — Phitsanulok FC",
       "typ": "U 1.5",
-      "kurs": "6.6",
-      "procent": 65.1,
-      "kwota": 104.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 15, 12:35 Saudi 2nd Division Najran — Qilwah",
-      "typ": "O 1.5",
-      "kurs": "1.02",
-      "procent": 63.4,
-      "kwota": 80.0,
-      "przyrost": 0.0,
+      "kurs": "5.7",
+      "procent": 66.9,
+      "kwota": 113.0,
+      "przyrost": 9.0,
       "alert": false
     },
     {
