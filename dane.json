@@ -1,16 +1,26 @@
 {
-  "aktualizacja_utc": "2026-12-15 21:05",
-  "liczba_zdarzen": 37,
+  "aktualizacja_utc": "2026-12-15 22:24",
+  "liczba_zdarzen": 39,
   "zdarzenia": [
     {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 16, 19:00 Other Competitions Soccer Tottenham U21 — AC Milan U21",
-      "typ": "U 2.5",
-      "kurs": "1.18",
-      "procent": 92.7,
-      "kwota": 3269.0,
-      "przyrost": 1024.0,
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 16, 16:00 FIFA Intercontinental Cup Paris St-G — Mamelodi Sundowns",
+      "typ": "1",
+      "kurs": "1.12",
+      "procent": 97.3,
+      "kwota": 13107.0,
+      "przyrost": 2465.0,
       "alert": true
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 16, 08:00 Indonesian Liga 3 Persinga Ngawi — Persiba Bantul",
+      "typ": "O 2.5",
+      "kurs": "1.2",
+      "procent": 99.1,
+      "kwota": 343.0,
+      "przyrost": 0.0,
+      "alert": false
     },
     {
       "rynek": "O/U 1.5 (Pre)",
@@ -74,32 +84,12 @@
     },
     {
       "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 16, 15:15 Saudi 1st Division Al-Wahda (KSA) — Al-Ula FC",
+      "mecz": "Dec 16, 10:00 Japanese J League Kashima — FC Machida",
       "typ": "O 2.5",
-      "kurs": "1.63",
-      "procent": 97.4,
-      "kwota": 366.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 16, 10:00 Japanese J League G-Osaka — Kashiwa",
-      "typ": "O 2.5",
-      "kurs": "1.68",
-      "procent": 97.3,
-      "kwota": 239.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 16, 16:00 FIFA Intercontinental Cup Paris St-G — Mamelodi Sundowns",
-      "typ": "1",
-      "kurs": "1.12",
+      "kurs": "2.08",
       "procent": 96.8,
-      "kwota": 10642.0,
-      "przyrost": -3.0,
+      "kwota": 305.0,
+      "przyrost": 172.0,
       "alert": false
     },
     {
@@ -113,20 +103,10 @@
       "alert": false
     },
     {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 16, 16:00 FIFA Intercontinental Cup Paris St-G — Mamelodi Sundowns",
-      "typ": "O 3.5",
-      "kurs": "1.87",
-      "procent": 96.5,
-      "kwota": 328.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 16, 08:30 Indonesian Liga 3 Persikotas Nusantara — Batavia FC",
       "typ": "U 1.5",
-      "kurs": "1.18",
+      "kurs": "1.41",
       "procent": 96.3,
       "kwota": 1810.0,
       "przyrost": 0.0,
@@ -136,7 +116,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 16, 09:00 Myanmar Ladies League Ispe FC (W) — Thitsar Arman FC (W)",
       "typ": "U 1.5",
-      "kurs": "1.02",
+      "kurs": "1.18",
       "procent": 96.3,
       "kwota": 713.0,
       "przyrost": 0.0,
@@ -156,7 +136,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 16, 08:00 Ethiopian Higher League Mekelle 70 Enderta — Shashemene Kenema",
       "typ": "U 1.5",
-      "kurs": "1.23",
+      "kurs": "1.41",
       "procent": 96.2,
       "kwota": 155.0,
       "przyrost": 0.0,
@@ -226,7 +206,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 16, 16:00 Saudi Professional League Al-Feiha — Al Nassr",
       "typ": "O 1.5",
-      "kurs": "1.16",
+      "kurs": "1.15",
       "procent": 95.3,
       "kwota": 103.0,
       "przyrost": 0.0,
@@ -248,8 +228,8 @@
       "typ": "U 3.5",
       "kurs": "1.17",
       "procent": 94.9,
-      "kwota": 98.0,
-      "przyrost": 0.0,
+      "kwota": 99.0,
+      "przyrost": 1.0,
       "alert": false
     },
     {
@@ -263,30 +243,10 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 16, 10:00 Japanese J League Kashima — FC Machida",
-      "typ": "O 2.5",
-      "kurs": "2.08",
-      "procent": 94.5,
-      "kwota": 133.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 16, 14:45 Saudi Professional League Al-Shabab (KSA) — NEOM Sports Club",
-      "typ": "O 2.5",
-      "kurs": "1.7",
-      "procent": 94.1,
-      "kwota": 208.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 17, 02:00 Costa Rican Primera Division LD Alajuelense — CS Cartagines",
       "typ": "U 3.5",
-      "kurs": "1.22",
+      "kurs": "1.21",
       "procent": 93.8,
       "kwota": 137.0,
       "przyrost": 0.0,
@@ -303,6 +263,26 @@
       "alert": false
     },
     {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 16, 14:30 Saudi Professional League Al-Fateh (KSA) — Al-Kholood Club",
+      "typ": "O 1.5",
+      "kurs": "1.21",
+      "procent": 92.8,
+      "kwota": 140.0,
+      "przyrost": 2.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 16, 19:00 Other Competitions Soccer Tottenham U21 — AC Milan U21",
+      "typ": "U 2.5",
+      "kurs": "1.18",
+      "procent": 92.7,
+      "kwota": 3269.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 16, 08:00 Indonesian Liga 3 Persibangga Purbalingga — Gresik United",
       "typ": "O 2.5",
@@ -313,22 +293,22 @@
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 16, 14:30 Saudi Professional League Al-Fateh (KSA) — Al-Kholood Club",
-      "typ": "O 1.5",
-      "kurs": "1.21",
-      "procent": 92.7,
-      "kwota": 138.0,
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 16, 12:30 Egyptian Second Division B Nogoom El Mostakbal — Diamond FC",
+      "typ": "O 2.5",
+      "kurs": "1.23",
+      "procent": 92.3,
+      "kwota": 493.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 16, 12:30 Egyptian Second Division B Nogoom El Mostakbal — Diamond FC",
+      "mecz": "Dec 16, 14:45 Saudi Professional League Al-Shabab (KSA) — NEOM Sports Club",
       "typ": "O 2.5",
-      "kurs": "1.22",
-      "procent": 92.3,
-      "kwota": 493.0,
+      "kurs": "1.7",
+      "procent": 91.4,
+      "kwota": 208.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -343,12 +323,12 @@
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 15, 22:00 Argentinian Primera Division Reserves CA Talleres (Res) — Racing Club (Res)",
-      "typ": "U 1.5",
-      "kurs": "5.6",
-      "procent": 88.7,
-      "kwota": 2059.0,
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 16, 11:00 Other Competitions Soccer Manila Digger FC — Buriram Utd",
+      "typ": "O 3.5",
+      "kurs": "2.4",
+      "procent": 81.9,
+      "kwota": 89.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -363,12 +343,52 @@
       "alert": false
     },
     {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 16, 00:30 Colombian Cup America de Cali S.A — Once Caldas",
+      "typ": "O 1.5",
+      "kurs": "1.46",
+      "procent": 80.3,
+      "kwota": 379.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 16, 12:40 Saudi 1st Division Al-Akhdoud — Al Jeel",
       "typ": "O 3.5",
       "kurs": "3.1",
       "procent": 78.4,
       "kwota": 82.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 15, 22:00 Argentinian Primera Division Reserves CA Talleres (Res) — Racing Club (Res)",
+      "typ": "1 LIVE",
+      "kurs": "2.08",
+      "procent": 63.8,
+      "kwota": 7667.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 16, 00:30 Colombian Cup America de Cali S.A — Once Caldas",
+      "typ": "U 3.5",
+      "kurs": "1.25",
+      "procent": 62.9,
+      "kwota": 296.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 15, 22:00 Argentinian Primera Division Reserves CA Talleres (Res) — Racing Club (Res)",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.98",
+      "procent": 50.4,
+      "kwota": 1369.0,
       "przyrost": 0.0,
       "alert": false
     }
