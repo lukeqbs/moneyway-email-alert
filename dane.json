@@ -1,25 +1,55 @@
 {
-  "aktualizacja_utc": "2026-12-16 13:00",
-  "liczba_zdarzen": 56,
+  "aktualizacja_utc": "2026-12-16 13:52",
+  "liczba_zdarzen": 58,
   "zdarzenia": [
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 16, 16:00 FIFA Intercontinental Cup Paris St-G — Mamelodi Sundowns",
       "typ": "1",
       "kurs": "1.12",
-      "procent": 95.6,
-      "kwota": 45141.0,
-      "przyrost": 1752.0,
+      "procent": 95.1,
+      "kwota": 51335.0,
+      "przyrost": 6194.0,
       "alert": true
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 16, 12:30 Egyptian Second Division B El Alameen — G FC Cairo",
+      "typ": "X LIVE",
+      "kurs": "2.04",
+      "procent": 87.2,
+      "kwota": 2754.0,
+      "przyrost": 2712.0,
+      "alert": true
+    },
+    {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 16, 18:00 Egyptian Premier ENPPI — El Geish",
+      "typ": "X HT",
+      "kurs": "1.9",
+      "procent": 100.0,
+      "kwota": 187.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 16, 15:00 Egyptian Premier Al Mokawloon — Modern Sport FC",
+      "typ": "X HT",
+      "kurs": "1.94",
+      "procent": 100.0,
+      "kwota": 131.0,
+      "przyrost": 0.0,
+      "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 17, 12:00 Other Competitions Soccer Persib Bandung — Johor Darul Ta'zim",
       "typ": "1",
-      "kurs": "1.67",
+      "kurs": "1.46",
       "procent": 99.5,
-      "kwota": 704.0,
-      "przyrost": 0.0,
+      "kwota": 874.0,
+      "przyrost": 170.0,
       "alert": false
     },
     {
@@ -34,32 +64,22 @@
     },
     {
       "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 16, 13:30 South African Premier Division Richards Bay FC — Orlando Pirates (SA)",
+      "mecz": "Dec 16, 18:00 Egyptian Premier Al-Masry — Ghazl El Mahallah",
       "typ": "U 3.5",
-      "kurs": "1.32",
-      "procent": 98.1,
-      "kwota": 120.0,
-      "przyrost": 0.0,
+      "kurs": "1.12",
+      "procent": 97.9,
+      "kwota": 606.0,
+      "przyrost": 291.0,
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 16, 16:00 Saudi Professional League Al-Feiha — Al Nassr",
-      "typ": "O 2.5",
-      "kurs": "1.49",
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 16, 16:00 FIFA Intercontinental Cup Paris St-G — Mamelodi Sundowns",
+      "typ": "O 1.5",
+      "kurs": "1.1",
       "procent": 97.8,
-      "kwota": 3613.0,
-      "przyrost": 10.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 16, 15:15 Saudi 1st Division Al-Wahda (KSA) — Al-Ula FC",
-      "typ": "O 2.5",
-      "kurs": "1.69",
-      "procent": 97.4,
-      "kwota": 372.0,
-      "przyrost": 0.0,
+      "kwota": 999.0,
+      "przyrost": 515.0,
       "alert": false
     },
     {
@@ -67,9 +87,29 @@
       "mecz": "Dec 16, 16:00 FIFA Intercontinental Cup Paris St-G — Mamelodi Sundowns",
       "typ": "1 HT",
       "kurs": "1.42",
+      "procent": 97.4,
+      "kwota": 4671.0,
+      "przyrost": 557.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 16, 16:00 Saudi Professional League Al-Feiha — Al Nassr",
+      "typ": "O 2.5",
+      "kurs": "1.48",
+      "procent": 97.1,
+      "kwota": 3612.0,
+      "przyrost": -1.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 16, 15:15 Saudi 1st Division Al-Wahda (KSA) — Al-Ula FC",
+      "typ": "O 2.5",
+      "kurs": "1.66",
       "procent": 97.0,
-      "kwota": 4114.0,
-      "przyrost": 0.0,
+      "kwota": 373.0,
+      "przyrost": 1.0,
       "alert": false
     },
     {
@@ -83,16 +123,6 @@
       "alert": false
     },
     {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 16, 18:00 Egyptian Premier Al-Masry — Ghazl El Mahallah",
-      "typ": "U 3.5",
-      "kurs": "1.14",
-      "procent": 96.1,
-      "kwota": 315.0,
-      "przyrost": 221.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 17, 02:00 Honduras Liga Nacional CD Marathon — CD Olimpia",
       "typ": "U 2.5",
@@ -100,16 +130,6 @@
       "procent": 96.1,
       "kwota": 100.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 16, 16:00 FIFA Intercontinental Cup Paris St-G — Mamelodi Sundowns",
-      "typ": "O 1.5",
-      "kurs": "1.1",
-      "procent": 95.6,
-      "kwota": 484.0,
-      "przyrost": 135.0,
       "alert": false
     },
     {
@@ -143,33 +163,53 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 16, 14:30 Azerbaijan 1st Division Sabail — Baku Sporting",
-      "typ": "1",
-      "kurs": "1.29",
-      "procent": 94.7,
-      "kwota": 437.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 17, 02:00 Costa Rican Primera Division LD Alajuelense — CS Cartagines",
       "typ": "U 3.5",
       "kurs": "1.12",
-      "procent": 94.6,
+      "procent": 94.1,
       "kwota": 159.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 16, 13:30 South African Premier Division Richards Bay FC — Orlando Pirates (SA)",
-      "typ": "O 1.5",
-      "kurs": "1.36",
-      "procent": 94.4,
-      "kwota": 251.0,
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 16, 14:30 Saudi Professional League Al-Fateh (KSA) — Al-Kholood Club",
+      "typ": "2",
+      "kurs": "2.4",
+      "procent": 93.3,
+      "kwota": 6591.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 16, 14:30 Azerbaijan 1st Division Sabail — Baku Sporting",
+      "typ": "1",
+      "kurs": "1.18",
+      "procent": 92.9,
+      "kwota": 594.0,
+      "przyrost": 157.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 16, 14:30 Saudi Professional League Al-Fateh (KSA) — Al-Kholood Club",
+      "typ": "O 1.5",
+      "kurs": "1.24",
+      "procent": 92.8,
+      "kwota": 551.0,
+      "przyrost": 127.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 16, 14:30 Azerbaijan 1st Division Sabail — Baku Sporting",
+      "typ": "O 1.5",
+      "kurs": "1.1",
+      "procent": 92.8,
+      "kwota": 184.0,
+      "przyrost": 47.0,
       "alert": false
     },
     {
@@ -183,23 +223,23 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 16, 16:00 Saudi Professional League Al-Feiha — Al Nassr",
-      "typ": "2",
-      "kurs": "1.32",
-      "procent": 92.3,
-      "kwota": 7017.0,
-      "przyrost": 75.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 16, 12:30 Egyptian Second Division B Nogoom El Mostakbal — Diamond FC",
       "typ": "O 2.5",
       "kurs": "2.24",
       "procent": 92.2,
       "kwota": 514.0,
-      "przyrost": 21.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 16, 16:00 Saudi Professional League Al-Feiha — Al Nassr",
+      "typ": "2",
+      "kurs": "1.3",
+      "procent": 91.9,
+      "kwota": 7693.0,
+      "przyrost": 676.0,
       "alert": false
     },
     {
@@ -207,59 +247,19 @@
       "mecz": "Dec 17, 00:30 Colombian Primera A Atletico Bucaramanga — Santa Fe",
       "typ": "U 2.5",
       "kurs": "1.8",
-      "procent": 91.3,
-      "kwota": 4969.0,
-      "przyrost": 0.0,
+      "procent": 91.4,
+      "kwota": 5018.0,
+      "przyrost": 49.0,
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 16, 14:30 Azerbaijan 1st Division Sabail — Baku Sporting",
-      "typ": "O 1.5",
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 16, 18:00 Egyptian Premier ENPPI — El Geish",
+      "typ": "U 3.5",
       "kurs": "1.13",
-      "procent": 91.2,
-      "kwota": 137.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 16, 14:30 Saudi Professional League Al-Fateh (KSA) — Al-Kholood Club",
-      "typ": "O 1.5",
-      "kurs": "1.23",
-      "procent": 90.9,
-      "kwota": 424.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 16, 12:40 Saudi 1st Division Al-Akhdoud — Al Jeel",
-      "typ": "1 LIVE",
-      "kurs": "2.3",
-      "procent": 90.0,
-      "kwota": 12599.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 16, 12:30 Egyptian Second Division B Raa SC — Levels FC",
-      "typ": "O 2.5 LIVE",
-      "kurs": "2.96",
-      "procent": 88.9,
-      "kwota": 445.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 16, 12:30 Egyptian Second Division B El-Obour SC — Gomhoryet Shebin",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.25",
-      "procent": 87.4,
-      "kwota": 423.0,
-      "przyrost": 0.0,
+      "procent": 89.6,
+      "kwota": 314.0,
+      "przyrost": 211.0,
       "alert": false
     },
     {
@@ -267,38 +267,68 @@
       "mecz": "Dec 16, 16:00 Saudi Professional League Al-Feiha — Al Nassr",
       "typ": "O 1.5",
       "kurs": "1.16",
-      "procent": 86.9,
-      "kwota": 150.0,
-      "przyrost": 7.0,
+      "procent": 87.6,
+      "kwota": 160.0,
+      "przyrost": 10.0,
       "alert": false
     },
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 16, 15:00 Egyptian Premier Al Mokawloon — Modern Sport FC",
       "typ": "O 1.5",
-      "kurs": "1.7",
+      "kurs": "1.71",
       "procent": 85.6,
       "kwota": 265.0,
-      "przyrost": 23.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 16, 11:00 Other Competitions Soccer Manila Digger FC — Buriram Utd",
+      "mecz": "Dec 16, 12:30 Hong Kong U22 Tai Po U22 — Southern District U22",
       "typ": "2 LIVE",
-      "kurs": "1.55",
-      "procent": 84.1,
-      "kwota": 9783.0,
-      "przyrost": 6857.0,
+      "kurs": "1.02",
+      "procent": 84.8,
+      "kwota": 1055.0,
+      "przyrost": 880.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 16, 12:30 Egyptian Second Division B El-Obour SC — Gomhoryet Shebin",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.31",
+      "procent": 84.4,
+      "kwota": 593.0,
+      "przyrost": 170.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 16, 12:30 Hong Kong U22 Tai Po U22 — Southern District U22",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.27",
+      "procent": 83.8,
+      "kwota": 838.0,
+      "przyrost": 676.0,
       "alert": false
     },
     {
       "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 16, 16:00 Saudi Professional League Al-Feiha — Al Nassr",
       "typ": "2 HT",
-      "kurs": "1.75",
+      "kurs": "1.73",
       "procent": 82.7,
       "kwota": 124.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 16, 13:30 South African Premier Division Richards Bay FC — Orlando Pirates (SA)",
+      "typ": "2 LIVE",
+      "kurs": "1.5",
+      "procent": 81.9,
+      "kwota": 3776.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -313,43 +343,23 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 16, 11:00 Other Competitions Soccer Ho Chi Minh City — Kuching FA",
-      "typ": "U 2.5 LIVE",
-      "kurs": "2.14",
-      "procent": 81.3,
-      "kwota": 6024.0,
-      "przyrost": 5487.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 16, 12:30 Hong Kong U22 Tai Po U22 — Southern District U22",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.03",
-      "procent": 81.0,
-      "kwota": 162.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 17, 00:30 Colombian Primera A Atletico Bucaramanga — Santa Fe",
       "typ": "O 1.5",
       "kurs": "1.39",
       "procent": 80.8,
       "kwota": 259.0,
-      "przyrost": 3.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 16, 16:00 South African Premier Division Polokwane City — Golden Arrows",
-      "typ": "O 1.5",
-      "kurs": "1.62",
-      "procent": 78.0,
-      "kwota": 318.0,
-      "przyrost": 49.0,
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 16, 13:30 South African Premier Division Richards Bay FC — Orlando Pirates (SA)",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.53",
+      "procent": 79.6,
+      "kwota": 419.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -357,78 +367,148 @@
       "mecz": "Dec 16, 16:00 FIFA Intercontinental Cup Paris St-G — Mamelodi Sundowns",
       "typ": "O 3.5",
       "kurs": "1.84",
-      "procent": 77.6,
-      "kwota": 609.0,
-      "przyrost": 196.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 16, 12:00 Other Competitions Soccer Pusamania Borneo FC — Ratchaburi",
-      "typ": "1 LIVE",
-      "kurs": "3.75",
-      "procent": 77.3,
-      "kwota": 14679.0,
-      "przyrost": 4741.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 16, 18:00 Egyptian Premier ENPPI — El Geish",
-      "typ": "O 1.5",
-      "kurs": "1.61",
-      "procent": 76.6,
-      "kwota": 105.0,
-      "przyrost": 2.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 16, 12:25 Saudi 1st Division Al-Jndal — Al Orubah",
-      "typ": "2 LIVE",
-      "kurs": "2.6",
-      "procent": 75.6,
-      "kwota": 1494.0,
-      "przyrost": 0.0,
+      "procent": 77.8,
+      "kwota": 854.0,
+      "przyrost": 245.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 16, 18:00 Egyptian Premier ENPPI — El Geish",
-      "typ": "U 3.5",
-      "kurs": "1.17",
-      "procent": 73.8,
-      "kwota": 103.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 16, 12:30 Egyptian Second Division B Raa SC — Levels FC",
-      "typ": "X LIVE",
-      "kurs": "3.05",
-      "procent": 72.0,
+      "mecz": "Dec 16, 14:45 Saudi Professional League Al-Shabab (KSA) — NEOM Sports Club",
+      "typ": "O 3.5",
+      "kurs": "2.84",
+      "procent": 74.4,
       "kwota": 97.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 16, 12:40 Saudi 1st Division Al-Akhdoud — Al Jeel",
+      "typ": "1 LIVE",
+      "kurs": "18.5",
+      "procent": 73.9,
+      "kwota": 14269.0,
+      "przyrost": 1670.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 16, 11:00 Other Competitions Soccer Manila Digger FC — Buriram Utd",
+      "mecz": "Dec 16, 12:25 Saudi 1st Division Al-Jndal — Al Orubah",
       "typ": "U 2.5 LIVE",
-      "kurs": "2.24",
-      "procent": 70.0,
-      "kwota": 6519.0,
-      "przyrost": 5802.0,
+      "kurs": "1.03",
+      "procent": 73.4,
+      "kwota": 1301.0,
+      "przyrost": 874.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 16, 18:00 Egyptian Premier Al-Masry — Ghazl El Mahallah",
+      "typ": "X HT",
+      "kurs": "1.95",
+      "procent": 73.3,
+      "kwota": 109.0,
+      "przyrost": 25.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 16, 12:40 Omani Sultan Cup Fanja — Al-Nasr",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.07",
+      "procent": 70.8,
+      "kwota": 945.0,
+      "przyrost": 527.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 16, 12:30 Egyptian Second Division B Raa SC — Levels FC",
+      "typ": "O 2.5 LIVE",
+      "kurs": "9.0",
+      "procent": 69.9,
+      "kwota": 531.0,
+      "przyrost": 86.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 16, 16:00 South African Premier Division Polokwane City — Golden Arrows",
+      "typ": "O 1.5",
+      "kurs": "1.63",
+      "procent": 69.8,
+      "kwota": 318.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 16, 12:40 Saudi 1st Division Al-Akhdoud — Al Jeel",
       "typ": "U 2.5 LIVE",
-      "kurs": "1.68",
+      "kurs": "4.0",
       "procent": 68.7,
-      "kwota": 1823.0,
+      "kwota": 2220.0,
+      "przyrost": 397.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 16, 18:00 Egyptian Premier ENPPI — El Geish",
+      "typ": "O 1.5",
+      "kurs": "1.78",
+      "procent": 67.9,
+      "kwota": 146.0,
+      "przyrost": 41.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 16, 16:00 Saudi Professional League Al-Feiha — Al Nassr",
+      "typ": "U 3.5",
+      "kurs": "1.79",
+      "procent": 66.3,
+      "kwota": 240.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 16, 18:00 Egyptian Premier Al-Masry — Ghazl El Mahallah",
+      "typ": "O 1.5",
+      "kurs": "1.82",
+      "procent": 64.1,
+      "kwota": 964.0,
+      "przyrost": 260.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 16, 12:30 Egyptian Second Division B El Alameen — G FC Cairo",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.05",
+      "procent": 64.0,
+      "kwota": 952.0,
+      "przyrost": 736.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 16, 12:30 Egyptian 2nd Division Team FC — Haras El Hodood",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.29",
+      "procent": 63.2,
+      "kwota": 2045.0,
+      "przyrost": 140.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 16, 14:30 Azerbaijan 1st Division Sabail — Baku Sporting",
+      "typ": "O 3.5",
+      "kurs": "1.87",
+      "procent": 62.1,
+      "kwota": 1326.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -436,119 +516,39 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 16, 14:30 Saudi 1st Division Al-Adalh — Hajer Club",
       "typ": "O 1.5",
-      "kurs": "1.34",
-      "procent": 68.5,
-      "kwota": 396.0,
-      "przyrost": 31.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 16, 18:00 Egyptian Premier Al-Masry — Ghazl El Mahallah",
-      "typ": "X HT",
-      "kurs": "2.0",
-      "procent": 67.9,
-      "kwota": 84.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 16, 12:30 Egyptian 2nd Division Team FC — Haras El Hodood",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.81",
-      "procent": 67.6,
-      "kwota": 1905.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 16, 12:00 Other Competitions Soccer Pusamania Borneo FC — Ratchaburi",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.84",
-      "procent": 66.7,
-      "kwota": 2327.0,
-      "przyrost": 1248.0,
+      "kurs": "1.35",
+      "procent": 58.6,
+      "kwota": 400.0,
+      "przyrost": 4.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 16, 12:30 Egyptian Second Division B El Alameen — G FC Cairo",
-      "typ": "1 LIVE",
-      "kurs": "2.58",
-      "procent": 64.9,
-      "kwota": 210.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 16, 12:30 Egyptian Second Division B El Alameen — G FC Cairo",
-      "typ": "O 2.5 LIVE",
-      "kurs": "3.9",
-      "procent": 64.7,
-      "kwota": 395.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 16, 12:30 Hong Kong U22 Tai Po U22 — Southern District U22",
+      "mecz": "Dec 16, 12:25 Saudi 1st Division Al-Jndal — Al Orubah",
       "typ": "2 LIVE",
-      "kurs": "1.04",
-      "procent": 64.2,
-      "kwota": 175.0,
+      "kurs": "3.5",
+      "procent": 58.3,
+      "kwota": 1711.0,
+      "przyrost": 217.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 16, 12:30 Egyptian Second Division B Nogoom El Mostakbal — Diamond FC",
+      "typ": "O 1.5",
+      "kurs": "1.51",
+      "procent": 55.0,
+      "kwota": 398.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 16, 18:00 Egyptian Premier Al-Masry — Ghazl El Mahallah",
-      "typ": "O 1.5",
-      "kurs": "1.75",
-      "procent": 62.4,
-      "kwota": 704.0,
-      "przyrost": 598.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 16, 12:40 Omani Sultan Cup Fanja — Al-Nasr",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.34",
-      "procent": 60.7,
-      "kwota": 418.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 16, 12:30 Egyptian 2nd Division Team FC — Haras El Hodood",
-      "typ": "1 LIVE",
-      "kurs": "12.5",
-      "procent": 56.8,
-      "kwota": 695.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 16, 12:40 Omani Sultan Cup Fanja — Al-Nasr",
-      "typ": "X LIVE",
-      "kurs": "2.8",
-      "procent": 55.1,
-      "kwota": 190.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 16, 12:25 Saudi 1st Division Al-Jndal — Al Orubah",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.27",
-      "procent": 53.1,
-      "kwota": 427.0,
+      "mecz": "Dec 16, 15:15 Saudi 1st Division Al-Wahda (KSA) — Al-Ula FC",
+      "typ": "U 1.5",
+      "kurs": "5.1",
+      "procent": 54.6,
+      "kwota": 293.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -556,10 +556,30 @@
       "rynek": "1X2 (LIVE)",
       "mecz": "Dec 16, 12:10 Saudi 1st Division Al-Anwar Club — Al Jabalain",
       "typ": "1 LIVE",
-      "kurs": "1.82",
-      "procent": 51.8,
-      "kwota": 5745.0,
-      "przyrost": 0.0,
+      "kurs": "1.42",
+      "procent": 53.9,
+      "kwota": 11070.0,
+      "przyrost": 5325.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 16, 12:30 Egyptian Second Division B Raa SC — Levels FC",
+      "typ": "X LIVE",
+      "kurs": "2.28",
+      "procent": 53.6,
+      "kwota": 167.0,
+      "przyrost": 70.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 16, 12:30 Egyptian 2nd Division Team FC — Haras El Hodood",
+      "typ": "1 LIVE",
+      "kurs": "20.0",
+      "procent": 50.0,
+      "kwota": 741.0,
+      "przyrost": 46.0,
       "alert": false
     }
   ]
