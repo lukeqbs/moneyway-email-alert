@@ -1,7 +1,17 @@
 {
-  "aktualizacja_utc": "2026-12-16 00:43",
-  "liczba_zdarzen": 44,
+  "aktualizacja_utc": "2026-12-16 01:48",
+  "liczba_zdarzen": 42,
   "zdarzenia": [
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 16, 00:30 Colombian Cup America de Cali S.A — Once Caldas",
+      "typ": "1 LIVE",
+      "kurs": "1.31",
+      "procent": 85.6,
+      "kwota": 112087.0,
+      "przyrost": 86545.0,
+      "alert": true
+    },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 16, 08:00 Indonesian Liga 3 Persinga Ngawi — Persiba Bantul",
@@ -26,8 +36,8 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 16, 08:30 Indonesian Liga 3 Persikotas Nusantara — Batavia FC",
       "typ": "O 3.5",
-      "kurs": "1.13",
-      "procent": 98.8,
+      "kurs": "1.15",
+      "procent": 98.5,
       "kwota": 613.0,
       "przyrost": 0.0,
       "alert": false
@@ -63,16 +73,6 @@
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 17, 02:00 Costa Rican Primera Division LD Alajuelense — CS Cartagines",
-      "typ": "O 1.5",
-      "kurs": "1.02",
-      "procent": 97.5,
-      "kwota": 115.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 16, 15:15 Saudi 1st Division Al-Wahda (KSA) — Al-Ula FC",
       "typ": "O 2.5",
@@ -90,16 +90,6 @@
       "procent": 96.8,
       "kwota": 357.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 16, 16:00 FIFA Intercontinental Cup Paris St-G — Mamelodi Sundowns",
-      "typ": "1",
-      "kurs": "1.11",
-      "procent": 96.6,
-      "kwota": 17109.0,
-      "przyrost": 761.0,
       "alert": false
     },
     {
@@ -133,13 +123,23 @@
       "alert": false
     },
     {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 16, 16:00 FIFA Intercontinental Cup Paris St-G — Mamelodi Sundowns",
+      "typ": "1",
+      "kurs": "1.12",
+      "procent": 96.2,
+      "kwota": 17462.0,
+      "przyrost": 353.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 16, 16:00 FIFA Intercontinental Cup Paris St-G — Mamelodi Sundowns",
       "typ": "O 1.5",
       "kurs": "1.11",
       "procent": 96.2,
       "kwota": 296.0,
-      "przyrost": 8.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -149,7 +149,7 @@
       "kurs": "1.34",
       "procent": 96.2,
       "kwota": 222.0,
-      "przyrost": 1.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -166,7 +166,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 16, 09:00 Myanmar Ladies League Ispe FC (W) — Thitsar Arman FC (W)",
       "typ": "U 1.5",
-      "kurs": "1.4",
+      "kurs": "1.34",
       "procent": 96.0,
       "kwota": 713.0,
       "przyrost": 0.0,
@@ -203,6 +203,16 @@
       "alert": false
     },
     {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 17, 02:00 Costa Rican Primera Division LD Alajuelense — CS Cartagines",
+      "typ": "O 1.5",
+      "kurs": "1.02",
+      "procent": 95.4,
+      "kwota": 115.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 17, 00:30 Colombian Primera A Atletico Bucaramanga — Santa Fe",
       "typ": "U 3.5",
@@ -226,7 +236,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 16, 11:00 Other Competitions Soccer Ho Chi Minh City — Kuching FA",
       "typ": "O 3.5",
-      "kurs": "2.84",
+      "kurs": "2.8",
       "procent": 95.1,
       "kwota": 98.0,
       "przyrost": 0.0,
@@ -257,9 +267,9 @@
       "mecz": "Dec 16, 10:00 Japanese J League Kashima — FC Machida",
       "typ": "O 1.5",
       "kurs": "1.37",
-      "procent": 94.0,
-      "kwota": 227.0,
-      "przyrost": 0.0,
+      "procent": 94.6,
+      "kwota": 251.0,
+      "przyrost": 24.0,
       "alert": false
     },
     {
@@ -289,7 +299,7 @@
       "kurs": "1.66",
       "procent": 93.0,
       "kwota": 181.0,
-      "przyrost": 2.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -316,7 +326,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 16, 08:00 Indonesian Liga 3 Persibangga Purbalingga — Gresik United",
       "typ": "O 2.5",
-      "kurs": "1.25",
+      "kurs": "1.27",
       "procent": 92.7,
       "kwota": 144.0,
       "przyrost": 0.0,
@@ -338,8 +348,8 @@
       "typ": "O 2.5",
       "kurs": "2.1",
       "procent": 92.2,
-      "kwota": 385.0,
-      "przyrost": 53.0,
+      "kwota": 387.0,
+      "przyrost": 2.0,
       "alert": false
     },
     {
@@ -366,10 +376,10 @@
       "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 16, 11:00 Vietnamese V-League Nam Dinh — Bac Ninh FC",
       "typ": "1 HT",
-      "kurs": "2.08",
-      "procent": 88.8,
-      "kwota": 142.0,
-      "przyrost": 0.0,
+      "kurs": "1.97",
+      "procent": 88.9,
+      "kwota": 143.0,
+      "przyrost": 1.0,
       "alert": false
     },
     {
@@ -403,43 +413,13 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 16, 00:30 Colombian Cup America de Cali S.A — Once Caldas",
-      "typ": "1 LIVE",
-      "kurs": "2.16",
-      "procent": 74.6,
-      "kwota": 25542.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 16, 00:30 Colombian Cup America de Cali S.A — Once Caldas",
       "typ": "U 2.5 LIVE",
-      "kurs": "1.58",
-      "procent": 66.6,
-      "kwota": 8718.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 16, 14:30 Saudi 1st Division Al-Adalh — Hajer Club",
-      "typ": "O 1.5",
-      "kurs": "1.27",
-      "procent": 66.4,
-      "kwota": 293.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 16, 12:10 Saudi 1st Division Al-Anwar Club — Al Jabalain",
-      "typ": "O 1.5",
-      "kurs": "1.35",
-      "procent": 64.6,
-      "kwota": 685.0,
-      "przyrost": 0.0,
+      "kurs": "1.34",
+      "procent": 74.8,
+      "kwota": 20688.0,
+      "przyrost": 11970.0,
       "alert": false
     }
   ]
