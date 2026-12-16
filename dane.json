@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-16 20:30",
-  "liczba_zdarzen": 16,
+  "aktualizacja_utc": "2026-12-16 21:20",
+  "liczba_zdarzen": 14,
   "zdarzenia": [
     {
       "rynek": "O/U 1.5 (Pre)",
@@ -64,22 +64,22 @@
     },
     {
       "rynek": "1X2 (Pre)",
-      "mecz": "Dec 17, 12:00 Other Competitions Soccer Persib Bandung — Johor Darul Ta'zim",
-      "typ": "1",
-      "kurs": "1.39",
-      "procent": 93.5,
-      "kwota": 1146.0,
-      "przyrost": 21.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
       "mecz": "Dec 16, 19:00 Other Competitions Soccer Tottenham U21 — AC Milan U21",
       "typ": "2",
       "kurs": "3.05",
       "procent": 92.9,
       "kwota": 15094.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 17, 12:00 Other Competitions Soccer Persib Bandung — Johor Darul Ta'zim",
+      "typ": "1",
+      "kurs": "1.42",
+      "procent": 92.6,
+      "kwota": 1183.0,
+      "przyrost": 37.0,
       "alert": false
     },
     {
@@ -109,7 +109,7 @@
       "kurs": "1.33",
       "procent": 82.2,
       "kwota": 737.0,
-      "przyrost": 80.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -127,29 +127,9 @@
       "mecz": "Dec 17, 00:30 Colombian Primera A Atletico Bucaramanga — Santa Fe",
       "typ": "U 3.5",
       "kurs": "1.37",
-      "procent": 73.3,
+      "procent": 73.2,
       "kwota": 868.0,
-      "przyrost": 667.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 16, 19:00 Other Competitions Soccer Nottingham Forest U21 — Real Sociedad U21",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.07",
-      "procent": 72.2,
-      "kwota": 3972.0,
-      "przyrost": 411.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 16, 19:00 Other Competitions Soccer Nottingham Forest U21 — Real Sociedad U21",
-      "typ": "2 LIVE",
-      "kurs": "3.1",
-      "procent": 69.0,
-      "kwota": 2900.0,
-      "przyrost": 42.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
