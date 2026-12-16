@@ -1,15 +1,15 @@
 {
-  "aktualizacja_utc": "2026-12-16 19:22",
-  "liczba_zdarzen": 21,
+  "aktualizacja_utc": "2026-12-16 19:57",
+  "liczba_zdarzen": 18,
   "zdarzenia": [
     {
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 16, 18:00 Egyptian Premier ENPPI — El Geish",
       "typ": "U 2.5 LIVE",
-      "kurs": "1.19",
-      "procent": 85.6,
-      "kwota": 9586.0,
-      "przyrost": 4685.0,
+      "kurs": "1.33",
+      "procent": 88.8,
+      "kwota": 19820.0,
+      "przyrost": 10234.0,
       "alert": true
     },
     {
@@ -38,8 +38,8 @@
       "typ": "U 2.5",
       "kurs": "1.76",
       "procent": 96.0,
-      "kwota": 101.0,
-      "przyrost": 0.0,
+      "kwota": 100.0,
+      "przyrost": -1.0,
       "alert": false
     },
     {
@@ -47,9 +47,9 @@
       "mecz": "Dec 17, 12:00 Other Competitions Soccer Persib Bandung — Johor Darul Ta'zim",
       "typ": "1",
       "kurs": "1.45",
-      "procent": 95.6,
+      "procent": 95.5,
       "kwota": 1125.0,
-      "przyrost": -1.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -99,36 +99,6 @@
       "kurs": "3.05",
       "procent": 92.9,
       "kwota": 15094.0,
-      "przyrost": 461.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 16, 23:00 Bolivian Liga de Futbol Profesional Mineros Potosi — ADB Boliviano",
-      "typ": "2",
-      "kurs": "2.56",
-      "procent": 92.1,
-      "kwota": 665.0,
-      "przyrost": 87.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 16, 19:00 Other Competitions Soccer Tottenham U21 — AC Milan U21",
-      "typ": "U 2.5",
-      "kurs": "1.2",
-      "procent": 89.8,
-      "kwota": 3308.0,
-      "przyrost": 8.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 16, 19:00 Other Competitions Soccer Nottingham Forest U21 — Real Sociedad U21",
-      "typ": "U 2.5 LIVE",
-      "kurs": "2.48",
-      "procent": 87.1,
-      "kwota": 3489.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -136,10 +106,20 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 17, 00:30 Colombian Primera A Atletico Bucaramanga — Santa Fe",
       "typ": "O 1.5",
-      "kurs": "1.31",
-      "procent": 85.8,
-      "kwota": 629.0,
-      "przyrost": 368.0,
+      "kurs": "1.32",
+      "procent": 86.3,
+      "kwota": 657.0,
+      "przyrost": 28.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 16, 19:00 Other Competitions Soccer Nottingham Forest U21 — Real Sociedad U21",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.45",
+      "procent": 81.8,
+      "kwota": 3561.0,
+      "przyrost": 72.0,
       "alert": false
     },
     {
@@ -154,52 +134,42 @@
     },
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 16, 18:00 Egyptian Premier ENPPI — El Geish",
-      "typ": "X LIVE",
-      "kurs": "3.85",
-      "procent": 80.8,
-      "kwota": 35222.0,
-      "przyrost": 22056.0,
+      "mecz": "Dec 16, 18:00 Egyptian Premier Al-Masry — Ghazl El Mahallah",
+      "typ": "2 LIVE",
+      "kurs": "1.2",
+      "procent": 79.7,
+      "kwota": 52578.0,
+      "przyrost": 23079.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
       "mecz": "Dec 16, 19:00 Other Competitions Soccer Nottingham Forest U21 — Real Sociedad U21",
       "typ": "2 LIVE",
-      "kurs": "2.28",
-      "procent": 79.9,
-      "kwota": 2657.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 16, 18:00 Egyptian Premier Al-Masry — Ghazl El Mahallah",
-      "typ": "2 LIVE",
-      "kurs": "1.22",
-      "procent": 75.5,
-      "kwota": 29499.0,
-      "przyrost": 21248.0,
+      "kurs": "2.4",
+      "procent": 75.0,
+      "kwota": 2858.0,
+      "przyrost": 201.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 17, 00:30 Colombian Primera A Atletico Bucaramanga — Santa Fe",
       "typ": "U 3.5",
-      "kurs": "1.4",
+      "kurs": "1.39",
       "procent": 65.9,
       "kwota": 201.0,
-      "przyrost": 89.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 16, 18:00 Egyptian Premier Al-Masry — Ghazl El Mahallah",
-      "typ": "U 2.5 LIVE",
-      "kurs": "3.2",
-      "procent": 59.1,
-      "kwota": 7210.0,
-      "przyrost": 1825.0,
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 16, 18:00 Egyptian Premier ENPPI — El Geish",
+      "typ": "1 LIVE",
+      "kurs": "1.07",
+      "procent": 59.5,
+      "kwota": 61099.0,
+      "przyrost": 54744.0,
       "alert": false
     },
     {
@@ -209,7 +179,7 @@
       "kurs": "3.45",
       "procent": 50.8,
       "kwota": 140.0,
-      "przyrost": 22.0,
+      "przyrost": 0.0,
       "alert": false
     }
   ]
