@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-16 21:20",
-  "liczba_zdarzen": 14,
+  "aktualizacja_utc": "2026-12-16 22:02",
+  "liczba_zdarzen": 15,
   "zdarzenia": [
     {
       "rynek": "O/U 1.5 (Pre)",
@@ -26,7 +26,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 17, 02:00 Costa Rican Primera Division LD Alajuelense — CS Cartagines",
       "typ": "O 1.5",
-      "kurs": "1.13",
+      "kurs": "1.23",
       "procent": 95.4,
       "kwota": 115.0,
       "przyrost": 0.0,
@@ -76,10 +76,20 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 17, 12:00 Other Competitions Soccer Persib Bandung — Johor Darul Ta'zim",
       "typ": "1",
-      "kurs": "1.42",
+      "kurs": "1.39",
       "procent": 92.6,
       "kwota": 1183.0,
-      "przyrost": 37.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 17, 02:00 Honduras Liga Nacional CD Marathon — CD Olimpia",
+      "typ": "X",
+      "kurs": "3.05",
+      "procent": 91.9,
+      "kwota": 563.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -87,9 +97,9 @@
       "mecz": "Dec 17, 12:15 Vietnamese V-League Cong An Ha Noi — Hai Phong",
       "typ": "O 1.5",
       "kurs": "1.18",
-      "procent": 91.1,
-      "kwota": 170.0,
-      "przyrost": 0.0,
+      "procent": 91.2,
+      "kwota": 173.0,
+      "przyrost": 3.0,
       "alert": false
     },
     {
@@ -106,10 +116,10 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 17, 00:30 Colombian Primera A Atletico Bucaramanga — Santa Fe",
       "typ": "O 1.5",
-      "kurs": "1.33",
-      "procent": 82.2,
-      "kwota": 737.0,
-      "przyrost": 0.0,
+      "kurs": "1.34",
+      "procent": 82.4,
+      "kwota": 747.0,
+      "przyrost": 10.0,
       "alert": false
     },
     {
