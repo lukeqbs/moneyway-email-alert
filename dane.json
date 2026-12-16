@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-16 05:31",
-  "liczba_zdarzen": 43,
+  "aktualizacja_utc": "2026-12-16 06:21",
+  "liczba_zdarzen": 44,
   "zdarzenia": [
     {
       "rynek": "O/U 1.5 (Pre)",
@@ -16,10 +16,10 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 16, 08:00 Indonesian Liga 3 Persinga Ngawi — Persiba Bantul",
       "typ": "O 2.5",
-      "kurs": "1.78",
+      "kurs": "1.81",
       "procent": 98.9,
-      "kwota": 346.0,
-      "przyrost": 2.0,
+      "kwota": 347.0,
+      "przyrost": 1.0,
       "alert": false
     },
     {
@@ -36,10 +36,10 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 16, 09:00 Myanmar Ladies League Ispe FC (W) — Thitsar Arman FC (W)",
       "typ": "O 2.5",
-      "kurs": "1.46",
+      "kurs": "1.49",
       "procent": 98.4,
-      "kwota": 557.0,
-      "przyrost": 0.0,
+      "kwota": 559.0,
+      "przyrost": 2.0,
       "alert": false
     },
     {
@@ -83,13 +83,23 @@
       "alert": false
     },
     {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 16, 10:00 Japanese J League Kashima — FC Machida",
+      "typ": "O 3.5",
+      "kurs": "4.0",
+      "procent": 96.6,
+      "kwota": 144.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 16, 16:00 FIFA Intercontinental Cup Paris St-G — Mamelodi Sundowns",
       "typ": "1",
       "kurs": "1.12",
       "procent": 96.5,
-      "kwota": 19655.0,
-      "przyrost": 4.0,
+      "kwota": 20105.0,
+      "przyrost": 450.0,
       "alert": false
     },
     {
@@ -106,7 +116,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 16, 08:30 Indonesian Liga 3 Persikotas Nusantara — Batavia FC",
       "typ": "U 1.5",
-      "kurs": "4.4",
+      "kurs": "4.7",
       "procent": 96.3,
       "kwota": 1812.0,
       "przyrost": 0.0,
@@ -144,6 +154,16 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 16, 10:00 Japanese J League G-Osaka — Kashiwa",
+      "typ": "U 1.5",
+      "kurs": "4.4",
+      "procent": 95.9,
+      "kwota": 168.0,
+      "przyrost": 15.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 16, 16:00 South African Premier Division Polokwane City — Golden Arrows",
       "typ": "O 1.5",
       "kurs": "1.61",
@@ -164,16 +184,6 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 16, 10:00 Japanese J League G-Osaka — Kashiwa",
-      "typ": "U 1.5",
-      "kurs": "4.4",
-      "procent": 95.5,
-      "kwota": 153.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 17, 02:00 Costa Rican Primera Division LD Alajuelense — CS Cartagines",
       "typ": "O 1.5",
       "kurs": "1.03",
@@ -186,7 +196,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 17, 00:30 Colombian Primera A Atletico Bucaramanga — Santa Fe",
       "typ": "U 3.5",
-      "kurs": "1.31",
+      "kurs": "1.32",
       "procent": 95.4,
       "kwota": 112.0,
       "przyrost": 0.0,
@@ -196,7 +206,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 16, 16:00 Saudi Professional League Al-Feiha — Al Nassr",
       "typ": "O 1.5",
-      "kurs": "1.16",
+      "kurs": "1.15",
       "procent": 95.3,
       "kwota": 103.0,
       "przyrost": 0.0,
@@ -206,10 +216,10 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 16, 16:00 FIFA Intercontinental Cup Paris St-G — Mamelodi Sundowns",
       "typ": "O 3.5",
-      "kurs": "1.9",
+      "kurs": "1.89",
       "procent": 95.2,
       "kwota": 362.0,
-      "przyrost": 2.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -233,36 +243,6 @@
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 16, 08:00 Ethiopian Higher League Mekelle 70 Enderta — Shashemene Kenema",
-      "typ": "U 1.5",
-      "kurs": "2.36",
-      "procent": 94.7,
-      "kwota": 180.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 16, 12:00 Other Competitions Soccer Pusamania Borneo FC — Ratchaburi",
-      "typ": "O 3.5",
-      "kurs": "3.75",
-      "procent": 94.6,
-      "kwota": 423.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 16, 10:00 Japanese J League Kashima — FC Machida",
-      "typ": "O 1.5",
-      "kurs": "1.38",
-      "procent": 94.6,
-      "kwota": 251.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 17, 02:00 Costa Rican Primera Division LD Alajuelense — CS Cartagines",
       "typ": "U 3.5",
@@ -276,20 +256,40 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 16, 15:00 Egyptian Premier Al Mokawloon — Modern Sport FC",
       "typ": "O 1.5",
-      "kurs": "1.69",
+      "kurs": "1.68",
+      "procent": 93.2,
+      "kwota": 187.0,
+      "przyrost": 6.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 16, 12:00 Other Competitions Soccer Pusamania Borneo FC — Ratchaburi",
+      "typ": "O 2.5",
+      "kurs": "2.06",
+      "procent": 93.1,
+      "kwota": 365.0,
+      "przyrost": 35.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 16, 12:00 Other Competitions Soccer Pusamania Borneo FC — Ratchaburi",
+      "typ": "O 3.5",
+      "kurs": "3.7",
       "procent": 93.0,
-      "kwota": 181.0,
-      "przyrost": 0.0,
+      "kwota": 454.0,
+      "przyrost": 31.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 16, 08:00 Indonesian Liga 3 Persibangga Purbalingga — Gresik United",
       "typ": "O 2.5",
-      "kurs": "1.84",
-      "procent": 92.8,
-      "kwota": 145.0,
-      "przyrost": 0.0,
+      "kurs": "1.83",
+      "procent": 92.9,
+      "kwota": 147.0,
+      "przyrost": 2.0,
       "alert": false
     },
     {
@@ -303,22 +303,12 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 16, 12:00 Other Competitions Soccer Pusamania Borneo FC — Ratchaburi",
-      "typ": "O 2.5",
-      "kurs": "2.08",
-      "procent": 92.4,
-      "kwota": 330.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 16, 12:30 Egyptian Second Division B Nogoom El Mostakbal — Diamond FC",
-      "typ": "O 2.5",
-      "kurs": "2.24",
-      "procent": 92.3,
-      "kwota": 493.0,
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 16, 08:00 Ethiopian Higher League Mekelle 70 Enderta — Shashemene Kenema",
+      "typ": "U 1.5",
+      "kurs": "2.48",
+      "procent": 92.2,
+      "kwota": 180.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -326,49 +316,9 @@
       "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 16, 16:00 FIFA Intercontinental Cup Paris St-G — Mamelodi Sundowns",
       "typ": "1 HT",
-      "kurs": "1.42",
+      "kurs": "1.43",
       "procent": 92.0,
       "kwota": 281.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 16, 14:45 Saudi Professional League Al-Shabab (KSA) — NEOM Sports Club",
-      "typ": "O 2.5",
-      "kurs": "1.74",
-      "procent": 91.4,
-      "kwota": 208.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 16, 08:00 Ethiopian Higher League Mekelle 70 Enderta — Shashemene Kenema",
-      "typ": "O 2.5",
-      "kurs": "2.68",
-      "procent": 90.9,
-      "kwota": 471.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 16, 19:00 Other Competitions Soccer Nottingham Forest U21 — Real Sociedad U21",
-      "typ": "U 2.5",
-      "kurs": "2.02",
-      "procent": 90.8,
-      "kwota": 3377.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 16, 14:30 Saudi Professional League Al-Fateh (KSA) — Al-Kholood Club",
-      "typ": "O 1.5",
-      "kurs": "1.21",
-      "procent": 90.5,
-      "kwota": 172.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -377,8 +327,58 @@
       "mecz": "Dec 16, 14:30 Saudi Professional League Al-Fateh (KSA) — Al-Kholood Club",
       "typ": "2",
       "kurs": "2.5",
-      "procent": 87.8,
-      "kwota": 348.0,
+      "procent": 91.5,
+      "kwota": 519.0,
+      "przyrost": 171.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 16, 14:45 Saudi Professional League Al-Shabab (KSA) — NEOM Sports Club",
+      "typ": "O 2.5",
+      "kurs": "1.75",
+      "procent": 91.4,
+      "kwota": 208.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 16, 18:00 Egyptian Premier Al-Masry — Ghazl El Mahallah",
+      "typ": "U 3.5",
+      "kurs": "1.22",
+      "procent": 91.1,
+      "kwota": 92.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 16, 08:00 Ethiopian Higher League Mekelle 70 Enderta — Shashemene Kenema",
+      "typ": "O 2.5",
+      "kurs": "2.66",
+      "procent": 90.9,
+      "kwota": 471.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 16, 14:30 Saudi Professional League Al-Fateh (KSA) — Al-Kholood Club",
+      "typ": "O 1.5",
+      "kurs": "1.22",
+      "procent": 89.7,
+      "kwota": 172.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 16, 09:00 Myanmar Ladies League Ispe FC (W) — Thitsar Arman FC (W)",
+      "typ": "1",
+      "kurs": "1.32",
+      "procent": 88.4,
+      "kwota": 160.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -386,20 +386,10 @@
       "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 16, 11:00 Vietnamese V-League Nam Dinh — Bac Ninh FC",
       "typ": "1 HT",
-      "kurs": "1.93",
+      "kurs": "1.92",
       "procent": 86.9,
       "kwota": 143.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 16, 11:00 Other Competitions Soccer Manila Digger FC — Buriram Utd",
-      "typ": "O 3.5",
-      "kurs": "2.44",
-      "procent": 86.1,
-      "kwota": 123.0,
-      "przyrost": 22.0,
       "alert": false
     },
     {
@@ -413,6 +403,16 @@
       "alert": false
     },
     {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 16, 10:00 Japanese J League Kashima — FC Machida",
+      "typ": "O 1.5",
+      "kurs": "1.38",
+      "procent": 79.3,
+      "kwota": 323.0,
+      "przyrost": 72.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 16, 12:40 Saudi 1st Division Al-Akhdoud — Al Jeel",
       "typ": "O 3.5",
@@ -420,6 +420,16 @@
       "procent": 78.4,
       "kwota": 82.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 16, 11:00 Other Competitions Soccer Manila Digger FC — Buriram Utd",
+      "typ": "O 3.5",
+      "kurs": "2.54",
+      "procent": 75.8,
+      "kwota": 155.0,
+      "przyrost": 32.0,
       "alert": false
     },
     {
