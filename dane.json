@@ -1,35 +1,15 @@
 {
-  "aktualizacja_utc": "2026-12-16 17:26",
-  "liczba_zdarzen": 24,
+  "aktualizacja_utc": "2026-12-16 17:58",
+  "liczba_zdarzen": 22,
   "zdarzenia": [
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 16, 16:00 FIFA Intercontinental Cup Paris St-G — Mamelodi Sundowns",
-      "typ": "1 LIVE",
-      "kurs": "1.05",
-      "procent": 98.2,
-      "kwota": 979238.0,
-      "przyrost": 120256.0,
-      "alert": true
-    },
     {
       "rynek": "1X2 (LIVE)",
       "mecz": "Dec 16, 16:00 Saudi Professional League Al-Feiha — Al Nassr",
       "typ": "2 LIVE",
-      "kurs": "1.12",
-      "procent": 93.3,
-      "kwota": 113129.0,
-      "przyrost": 36927.0,
-      "alert": true
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 16, 16:00 South African Premier Division Polokwane City — Golden Arrows",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.02",
-      "procent": 89.0,
-      "kwota": 9251.0,
-      "przyrost": 3042.0,
+      "kurs": "1.27",
+      "procent": 93.8,
+      "kwota": 133893.0,
+      "przyrost": 20764.0,
       "alert": true
     },
     {
@@ -53,13 +33,23 @@
       "alert": false
     },
     {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 16, 16:00 FIFA Intercontinental Cup Paris St-G — Mamelodi Sundowns",
+      "typ": "1 LIVE",
+      "kurs": "1.09",
+      "procent": 98.1,
+      "kwota": 1.13,
+      "przyrost": -979236.87,
+      "alert": false
+    },
+    {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 17, 12:00 Other Competitions Soccer Persib Bandung — Johor Darul Ta'zim",
       "typ": "1",
-      "kurs": "1.45",
-      "procent": 97.7,
+      "kurs": "1.44",
+      "procent": 96.6,
       "kwota": 1126.0,
-      "przyrost": -1.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -86,7 +76,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 17, 02:00 Costa Rican Primera Division LD Alajuelense — CS Cartagines",
       "typ": "O 1.5",
-      "kurs": "1.1",
+      "kurs": "1.12",
       "procent": 95.4,
       "kwota": 115.0,
       "przyrost": 0.0,
@@ -138,37 +128,37 @@
       "typ": "U 3.5",
       "kurs": "1.11",
       "procent": 93.3,
-      "kwota": 948.0,
-      "przyrost": 583.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 16, 18:00 Egyptian Premier Al-Masry — Ghazl El Mahallah",
-      "typ": "U 3.5",
-      "kurs": "1.15",
-      "procent": 92.4,
-      "kwota": 787.0,
-      "przyrost": 181.0,
+      "kwota": 991.0,
+      "przyrost": 43.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 16, 19:00 Other Competitions Soccer Tottenham U21 — AC Milan U21",
       "typ": "U 2.5",
-      "kurs": "2.9",
+      "kurs": "2.94",
       "procent": 92.3,
       "kwota": 3271.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 16, 18:00 Egyptian Premier Al-Masry — Ghazl El Mahallah",
+      "typ": "U 3.5",
+      "kurs": "1.16",
+      "procent": 91.1,
+      "kwota": 1022.0,
+      "przyrost": 235.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 17, 00:30 Colombian Primera A Atletico Bucaramanga — Santa Fe",
+      "mecz": "Dec 16, 19:00 Other Competitions Soccer Nottingham Forest U21 — Real Sociedad U21",
       "typ": "U 2.5",
-      "kurs": "1.82",
-      "procent": 91.3,
-      "kwota": 5035.0,
+      "kurs": "3.25",
+      "procent": 90.5,
+      "kwota": 3380.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -186,60 +176,50 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 17, 00:30 Colombian Primera A Atletico Bucaramanga — Santa Fe",
       "typ": "O 1.5",
-      "kurs": "1.4",
-      "procent": 80.7,
-      "kwota": 259.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 16, 18:00 Egyptian Premier Al-Masry — Ghazl El Mahallah",
-      "typ": "X HT",
-      "kurs": "2.0",
-      "procent": 76.8,
-      "kwota": 138.0,
-      "przyrost": 29.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 16, 18:00 Egyptian Premier ENPPI — El Geish",
-      "typ": "O 1.5",
-      "kurs": "1.84",
-      "procent": 71.4,
-      "kwota": 312.0,
-      "przyrost": 105.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 16, 18:00 Egyptian Premier Al-Masry — Ghazl El Mahallah",
-      "typ": "O 1.5",
-      "kurs": "1.71",
-      "procent": 67.7,
-      "kwota": 1894.0,
-      "przyrost": 1.0,
+      "kurs": "1.39",
+      "procent": 80.8,
+      "kwota": 261.0,
+      "przyrost": 2.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 16, 16:00 FIFA Intercontinental Cup Paris St-G — Mamelodi Sundowns",
       "typ": "U 2.5 LIVE",
-      "kurs": "1.61",
-      "procent": 51.3,
-      "kwota": 136930.0,
-      "przyrost": 97138.0,
+      "kurs": "4.3",
+      "procent": 72.9,
+      "kwota": 380662.0,
+      "przyrost": 243732.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 16, 16:15 Other Competitions Soccer FC Kallon — Star Sport Academy",
-      "typ": "X LIVE",
-      "kurs": "1.16",
-      "procent": 50.9,
-      "kwota": 71.0,
-      "przyrost": 6.0,
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 16, 18:00 Egyptian Premier Al-Masry — Ghazl El Mahallah",
+      "typ": "X HT",
+      "kurs": "2.02",
+      "procent": 70.0,
+      "kwota": 242.0,
+      "przyrost": 104.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 16, 18:00 Egyptian Premier ENPPI — El Geish",
+      "typ": "O 1.5",
+      "kurs": "1.83",
+      "procent": 65.6,
+      "kwota": 355.0,
+      "przyrost": 43.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 16, 18:00 Egyptian Premier Al-Masry — Ghazl El Mahallah",
+      "typ": "O 1.5",
+      "kurs": "1.67",
+      "procent": 65.4,
+      "kwota": 2591.0,
+      "przyrost": 697.0,
       "alert": false
     }
   ]
