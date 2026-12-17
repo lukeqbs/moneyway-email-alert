@@ -1,15 +1,25 @@
 {
-  "aktualizacja_utc": "2026-12-17 17:25",
+  "aktualizacja_utc": "2026-12-17 17:58",
   "liczba_zdarzen": 30,
   "zdarzenia": [
     {
       "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 17, 16:00 Other Competitions Soccer Al Shamal — Al Ahli (UAE)",
+      "typ": "1 LIVE",
+      "kurs": "2.42",
+      "procent": 89.9,
+      "kwota": 9944.0,
+      "przyrost": 4912.0,
+      "alert": true
+    },
+    {
+      "rynek": "1X2 (LIVE)",
       "mecz": "Dec 17, 16:00 Saudi Professional League Al-Hilal — Abha",
       "typ": "1 LIVE",
-      "kurs": "1.34",
-      "procent": 96.4,
-      "kwota": 290219.0,
-      "przyrost": 68111.0,
+      "kurs": "1.06",
+      "procent": 87.2,
+      "kwota": 440209.0,
+      "przyrost": 149990.0,
       "alert": true
     },
     {
@@ -73,6 +83,16 @@
       "alert": false
     },
     {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 18, 12:30 Egyptian 2nd Division El Mansurah — Proxy Work Club",
+      "typ": "O 3.5",
+      "kurs": "5.8",
+      "procent": 98.1,
+      "kwota": 132.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 05:30 Japanese J League Fukuoka — Shimizu",
       "typ": "O 1.5",
@@ -106,7 +126,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 18, 12:15 Vietnamese V-League Viettel FC — Hoang Anh Gia Lai",
       "typ": "O 2.5",
-      "kurs": "1.84",
+      "kurs": "1.85",
       "procent": 97.6,
       "kwota": 229.0,
       "przyrost": 0.0,
@@ -186,7 +206,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 18, 12:30 Egyptian 2nd Division Baladeyet Al-Mahalla — El Seka Elhadeed",
       "typ": "O 2.5",
-      "kurs": "2.74",
+      "kurs": "2.86",
       "procent": 96.7,
       "kwota": 337.0,
       "przyrost": 0.0,
@@ -196,7 +216,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 18, 18:30 Swiss Challenge League FC Wil — Stade Lausanne-Ouchy",
       "typ": "O 2.5",
-      "kurs": "1.63",
+      "kurs": "1.64",
       "procent": 96.6,
       "kwota": 381.0,
       "przyrost": 0.0,
@@ -234,16 +254,6 @@
     },
     {
       "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 19, 06:00 Japanese J League Kobe — Yokohama FM",
-      "typ": "O 2.5",
-      "kurs": "1.76",
-      "procent": 95.2,
-      "kwota": 106.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 18, 12:30 Egyptian 2nd Division Telecom Egypt SC — Delta United",
       "typ": "O 2.5",
       "kurs": "2.06",
@@ -256,50 +266,40 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 18, 12:30 Egyptian 2nd Division El Mansurah — Proxy Work Club",
       "typ": "O 2.5",
-      "kurs": "2.6",
+      "kurs": "2.72",
       "procent": 92.8,
       "kwota": 271.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 17, 16:00 Other Competitions Soccer Al Shamal — Al Ahli (UAE)",
-      "typ": "1 LIVE",
-      "kurs": "1.06",
-      "procent": 83.4,
-      "kwota": 5032.0,
-      "przyrost": 3276.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 17, 15:30 Other Competitions Soccer Al-Muharraq — Al Khalidiyah",
-      "typ": "1 LIVE",
-      "kurs": "1.01",
-      "procent": 79.3,
-      "kwota": 13817.0,
-      "przyrost": 13292.0,
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 18, 12:30 Egyptian 2nd Division FC Masar — Al Nasr Cairo",
+      "typ": "O 2.5",
+      "kurs": "2.64",
+      "procent": 89.6,
+      "kwota": 91.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
       "mecz": "Dec 17, 17:00 Saudi U21 Elite League Al Watan U21 — Al-Nassr Riyadh U21",
       "typ": "2 LIVE",
-      "kurs": "1.14",
-      "procent": 77.7,
-      "kwota": 178.0,
-      "przyrost": 0.0,
+      "kurs": "1.04",
+      "procent": 86.9,
+      "kwota": 373.0,
+      "przyrost": 195.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 17, 16:00 Saudi Professional League Al-Hilal — Abha",
       "typ": "U 2.5 LIVE",
-      "kurs": "1.32",
-      "procent": 55.8,
-      "kwota": 48673.0,
-      "przyrost": 16195.0,
+      "kurs": "1.01",
+      "procent": 62.8,
+      "kwota": 66412.0,
+      "przyrost": 17739.0,
       "alert": false
     }
   ]
