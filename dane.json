@@ -1,55 +1,15 @@
 {
-  "aktualizacja_utc": "2026-12-17 16:02",
-  "liczba_zdarzen": 38,
+  "aktualizacja_utc": "2026-12-17 16:50",
+  "liczba_zdarzen": 33,
   "zdarzenia": [
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 17, 16:00 Saudi Professional League Al-Hilal — Abha",
-      "typ": "1",
-      "kurs": "1.08",
-      "procent": 96.7,
-      "kwota": 82315.0,
-      "przyrost": 19183.0,
-      "alert": true
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 17, 16:00 Saudi Professional League Al-Hilal — Abha",
-      "typ": "O 1.5",
-      "kurs": "1.08",
-      "procent": 95.0,
-      "kwota": 4617.0,
-      "przyrost": 2243.0,
-      "alert": true
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 17, 14:45 Saudi Professional League Al Riyadh SC — Al-Ittihad",
-      "typ": "2 LIVE",
-      "kurs": "1.02",
-      "procent": 94.4,
-      "kwota": 118533.0,
-      "przyrost": 18163.0,
-      "alert": true
-    },
     {
       "rynek": "1X2 (LIVE)",
       "mecz": "Dec 17, 15:10 Omani Sultan Cup Al Seeb — Oman FC",
       "typ": "1 LIVE",
-      "kurs": "1.04",
-      "procent": 87.2,
-      "kwota": 1746.0,
-      "przyrost": 1523.0,
-      "alert": true
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 17, 14:25 Kuwaiti Division 1 Al-Jazira (Kuwait) — Al Yarmouk",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.12",
-      "procent": 87.0,
-      "kwota": 4895.0,
-      "przyrost": 4166.0,
+      "kurs": "1.01",
+      "procent": 96.3,
+      "kwota": 7771.0,
+      "przyrost": 6025.0,
       "alert": true
     },
     {
@@ -136,7 +96,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 05:00 Japanese J League Mito — FC Tokyo",
       "typ": "O 1.5",
-      "kurs": "1.32",
+      "kurs": "1.33",
       "procent": 98.1,
       "kwota": 114.0,
       "przyrost": 0.0,
@@ -206,9 +166,29 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 04:00 Japanese J League Jef Utd Chiba — Cerezo Osaka",
       "typ": "O 1.5",
-      "kurs": "1.28",
+      "kurs": "1.29",
       "procent": 97.4,
       "kwota": 130.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 17, 15:00 Ethiopian Higher League Yirgachefe Buna — Dessie Ketema",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.09",
+      "procent": 97.3,
+      "kwota": 1011.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 17, 16:00 Saudi Professional League Al-Hilal — Abha",
+      "typ": "1 LIVE",
+      "kurs": "1.21",
+      "procent": 96.9,
+      "kwota": 222108.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -236,7 +216,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 18, 12:30 Egyptian 2nd Division Baladeyet Al-Mahalla — El Seka Elhadeed",
       "typ": "O 2.5",
-      "kurs": "2.74",
+      "kurs": "2.78",
       "procent": 96.7,
       "kwota": 337.0,
       "przyrost": 0.0,
@@ -259,6 +239,16 @@
       "kurs": "3.7",
       "procent": 96.3,
       "kwota": 150.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 17, 15:00 Ethiopian Higher League Yirgachefe Buna — Dessie Ketema",
+      "typ": "2 LIVE",
+      "kurs": "1.05",
+      "procent": 95.4,
+      "kwota": 1599.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -293,93 +283,53 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (Pre)",
+      "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 17, 16:00 Other Competitions Soccer Al Shamal — Al Ahli (UAE)",
-      "typ": "O 2.5",
-      "kurs": "1.9",
-      "procent": 92.6,
-      "kwota": 281.0,
-      "przyrost": 58.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 17, 14:25 Kuwaiti Division 1 Al Shamiya — Khaitan",
-      "typ": "2 LIVE",
-      "kurs": "1.02",
-      "procent": 92.5,
-      "kwota": 3741.0,
-      "przyrost": 835.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 17, 16:00 Saudi Professional League Al-Hilal — Abha",
-      "typ": "1 HT",
-      "kurs": "1.32",
-      "procent": 86.5,
-      "kwota": 1576.0,
-      "przyrost": 333.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 17, 14:25 Kuwaiti Division 1 Al Shamiya — Khaitan",
       "typ": "O 2.5 LIVE",
-      "kurs": "1.69",
-      "procent": 79.4,
-      "kwota": 915.0,
-      "przyrost": 411.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 17, 14:45 Saudi Professional League Al Riyadh SC — Al-Ittihad",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.14",
-      "procent": 76.1,
-      "kwota": 7328.0,
-      "przyrost": 2245.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 17, 14:30 Cameroonese Elite One Gazelle de Garoua — Aigle Royal de la Menoua",
-      "typ": "1 LIVE",
-      "kurs": "2.84",
-      "procent": 74.2,
-      "kwota": 5812.0,
-      "przyrost": 558.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 17, 15:30 Other Competitions Soccer Al-Muharraq — Al Khalidiyah",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.56",
-      "procent": 69.2,
-      "kwota": 447.0,
+      "kurs": "1.26",
+      "procent": 86.9,
+      "kwota": 628.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 17, 15:10 Omani Sultan Cup Al Seeb — Oman FC",
-      "typ": "U 2.5 LIVE",
-      "kurs": "3.9",
-      "procent": 65.7,
-      "kwota": 139.0,
-      "przyrost": 0.0,
+      "typ": "O 2.5 LIVE",
+      "kurs": "2.4",
+      "procent": 73.3,
+      "kwota": 4262.0,
+      "przyrost": 4189.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 17, 14:25 Kuwaiti Division 1 Al-Jazira (Kuwait) — Al Yarmouk",
+      "mecz": "Dec 17, 16:00 Other Competitions Soccer Al Shamal — Al Ahli (UAE)",
       "typ": "1 LIVE",
-      "kurs": "1.31",
-      "procent": 62.1,
-      "kwota": 3800.0,
-      "przyrost": 3235.0,
+      "kurs": "1.09",
+      "procent": 70.8,
+      "kwota": 1756.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 17, 15:30 Other Competitions Soccer Al-Muharraq — Al Khalidiyah",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.12",
+      "procent": 68.0,
+      "kwota": 1435.0,
+      "przyrost": 988.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 17, 16:00 Saudi Professional League Al-Hilal — Abha",
+      "typ": "O 2.5 LIVE",
+      "kurs": "2.54",
+      "procent": 50.3,
+      "kwota": 32848.0,
+      "przyrost": 0.0,
       "alert": false
     }
   ]
