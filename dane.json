@@ -1,17 +1,7 @@
 {
-  "aktualizacja_utc": "2026-12-17 18:41",
-  "liczba_zdarzen": 27,
+  "aktualizacja_utc": "2026-12-17 19:25",
+  "liczba_zdarzen": 26,
   "zdarzenia": [
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 17, 17:00 Saudi U21 Elite League Al Watan U21 — Al-Nassr Riyadh U21",
-      "typ": "2 LIVE",
-      "kurs": "1.04",
-      "procent": 96.8,
-      "kwota": 2075.0,
-      "przyrost": 1702.0,
-      "alert": true
-    },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 19, 06:00 Japanese J League Kashima — Tokyo-V",
@@ -39,7 +29,7 @@
       "kurs": "1.25",
       "procent": 98.2,
       "kwota": 159.0,
-      "przyrost": 8.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -49,16 +39,6 @@
       "kurs": "1.26",
       "procent": 98.1,
       "kwota": 205.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 19, 07:00 Japanese J League G-Osaka — FC Machida",
-      "typ": "O 1.5",
-      "kurs": "1.32",
-      "procent": 98.1,
-      "kwota": 164.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -79,6 +59,16 @@
       "kurs": "5.8",
       "procent": 98.1,
       "kwota": 132.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 19, 05:30 Japanese J League Fukuoka — Shimizu",
+      "typ": "O 1.5",
+      "kurs": "1.56",
+      "procent": 98.1,
+      "kwota": 119.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -173,22 +163,22 @@
       "alert": false
     },
     {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 19, 05:00 Japanese J League Nagoya — Hiroshima",
+      "typ": "X",
+      "kurs": "4.0",
+      "procent": 96.8,
+      "kwota": 243.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 18, 12:30 Egyptian 2nd Division Baladeyet Al-Mahalla — El Seka Elhadeed",
       "typ": "O 2.5",
       "kurs": "2.86",
       "procent": 96.7,
       "kwota": 337.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 19, 05:00 Japanese J League Nagoya — Hiroshima",
-      "typ": "X",
-      "kurs": "4.0",
-      "procent": 96.7,
-      "kwota": 243.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -236,7 +226,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 19, 06:00 Japanese J League Kobe — Yokohama FM",
       "typ": "O 2.5",
-      "kurs": "1.77",
+      "kurs": "1.78",
       "procent": 95.2,
       "kwota": 106.0,
       "przyrost": 0.0,
