@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-17 19:57",
-  "liczba_zdarzen": 27,
+  "aktualizacja_utc": "2026-12-17 20:29",
+  "liczba_zdarzen": 29,
   "zdarzenia": [
     {
       "rynek": "O/U 3.5 (Pre)",
@@ -167,7 +167,7 @@
       "mecz": "Dec 18, 12:30 Egyptian 2nd Division Tersana SC — Ismaily",
       "typ": "U 1.5",
       "kurs": "2.24",
-      "procent": 96.9,
+      "procent": 96.8,
       "kwota": 605.0,
       "przyrost": 0.0,
       "alert": false
@@ -263,12 +263,32 @@
       "alert": false
     },
     {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 19, 05:30 Japanese J League Nagasaki — Urawa",
+      "typ": "X",
+      "kurs": "4.0",
+      "procent": 90.9,
+      "kwota": 304.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 18, 12:30 Egyptian 2nd Division FC Masar — Al Nasr Cairo",
       "typ": "O 2.5",
       "kurs": "2.64",
       "procent": 89.6,
       "kwota": 91.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 18, 16:00 Malian Premiere Division AS Kayes — Centre Sportif Bamako",
+      "typ": "O 1.5",
+      "kurs": "1.25",
+      "procent": 81.4,
+      "kwota": 256.0,
       "przyrost": 0.0,
       "alert": false
     }
