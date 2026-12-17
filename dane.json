@@ -1,17 +1,7 @@
 {
-  "aktualizacja_utc": "2026-12-16 23:43",
+  "aktualizacja_utc": "2026-12-17 00:13",
   "liczba_zdarzen": 17,
   "zdarzenia": [
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 17, 16:00 Saudi Professional League Al-Hilal — Abha",
-      "typ": "1",
-      "kurs": "1.06",
-      "procent": 95.7,
-      "kwota": 4676.0,
-      "przyrost": 2019.0,
-      "alert": true
-    },
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 17, 16:00 Saudi Professional League Al-Hilal — Abha",
@@ -26,7 +16,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 17, 12:00 Other Competitions Soccer Persib Bandung — Johor Darul Ta'zim",
       "typ": "O 3.5",
-      "kurs": "1.94",
+      "kurs": "1.95",
       "procent": 99.3,
       "kwota": 601.0,
       "przyrost": 0.0,
@@ -39,7 +29,7 @@
       "kurs": "1.19",
       "procent": 99.1,
       "kwota": 173.0,
-      "przyrost": 1.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -50,6 +40,16 @@
       "procent": 96.3,
       "kwota": 347.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 17, 16:00 Saudi Professional League Al-Hilal — Abha",
+      "typ": "1",
+      "kurs": "1.06",
+      "procent": 95.7,
+      "kwota": 4696.0,
+      "przyrost": 20.0,
       "alert": false
     },
     {
@@ -89,7 +89,7 @@
       "kurs": "1.17",
       "procent": 93.2,
       "kwota": 160.0,
-      "przyrost": 1.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -97,9 +97,9 @@
       "mecz": "Dec 17, 12:00 Other Competitions Soccer Persib Bandung — Johor Darul Ta'zim",
       "typ": "1",
       "kurs": "1.44",
-      "procent": 91.6,
-      "kwota": 1282.0,
-      "przyrost": 7.0,
+      "procent": 91.9,
+      "kwota": 1335.0,
+      "przyrost": 53.0,
       "alert": false
     },
     {
@@ -109,6 +109,26 @@
       "kurs": "1.18",
       "procent": 91.2,
       "kwota": 173.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 17, 00:30 Colombian Primera A Atletico Bucaramanga — Santa Fe",
+      "typ": "X HT",
+      "kurs": "2.36",
+      "procent": 82.8,
+      "kwota": 280.0,
+      "przyrost": 100.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 17, 02:00 Honduras Liga Nacional CD Marathon — CD Olimpia",
+      "typ": "U 3.5",
+      "kurs": "1.27",
+      "procent": 81.9,
+      "kwota": 101.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -123,33 +143,13 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 16, 23:00 Bolivian Liga de Futbol Profesional Mineros Potosi — ADB Boliviano",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.12",
-      "procent": 80.4,
-      "kwota": 4646.0,
-      "przyrost": 2123.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 17, 00:30 Colombian Primera A Atletico Bucaramanga — Santa Fe",
       "typ": "O 1.5",
       "kurs": "1.29",
-      "procent": 78.6,
-      "kwota": 6017.0,
-      "przyrost": 147.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 17, 00:30 Colombian Primera A Atletico Bucaramanga — Santa Fe",
-      "typ": "X HT",
-      "kurs": "2.38",
-      "procent": 76.6,
-      "kwota": 180.0,
-      "przyrost": 7.0,
+      "procent": 79.1,
+      "kwota": 6207.0,
+      "przyrost": 190.0,
       "alert": false
     },
     {
@@ -157,19 +157,19 @@
       "mecz": "Dec 17, 00:30 Colombian Primera A Atletico Bucaramanga — Santa Fe",
       "typ": "U 3.5",
       "kurs": "1.44",
-      "procent": 72.7,
-      "kwota": 1498.0,
-      "przyrost": 26.0,
+      "procent": 72.4,
+      "kwota": 1499.0,
+      "przyrost": 1.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
       "mecz": "Dec 16, 23:00 Bolivian Liga de Futbol Profesional Mineros Potosi — ADB Boliviano",
       "typ": "2 LIVE",
-      "kurs": "2.2",
-      "procent": 62.4,
-      "kwota": 8069.0,
-      "przyrost": 3710.0,
+      "kurs": "1.26",
+      "procent": 69.8,
+      "kwota": 14618.0,
+      "przyrost": 6549.0,
       "alert": false
     }
   ]
