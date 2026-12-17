@@ -1,35 +1,15 @@
 {
-  "aktualizacja_utc": "2026-12-17 13:50",
-  "liczba_zdarzen": 38,
+  "aktualizacja_utc": "2026-12-17 14:38",
+  "liczba_zdarzen": 41,
   "zdarzenia": [
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 17, 16:00 Saudi Professional League Al-Hilal — Abha",
       "typ": "1",
-      "kurs": "1.08",
+      "kurs": "1.07",
       "procent": 94.3,
-      "kwota": 18753.0,
-      "przyrost": 5419.0,
-      "alert": true
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 17, 12:50 Omani Sultan Cup Al Nahdha — Sohar",
-      "typ": "1 LIVE",
-      "kurs": "1.52",
-      "procent": 94.0,
-      "kwota": 2821.0,
-      "przyrost": 1758.0,
-      "alert": true
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 17, 12:30 Egyptian 2nd Division Kahraba Ismailia — Dayrout",
-      "typ": "1 LIVE",
-      "kurs": "1.01",
-      "procent": 93.2,
-      "kwota": 2866.0,
-      "przyrost": 2124.0,
+      "kwota": 19894.0,
+      "przyrost": 1141.0,
       "alert": true
     },
     {
@@ -93,6 +73,16 @@
       "alert": false
     },
     {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 18, 12:30 Egyptian 2nd Division El Mansurah — Proxy Work Club",
+      "typ": "O 3.5",
+      "kurs": "6.0",
+      "procent": 98.1,
+      "kwota": 132.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 05:30 Japanese J League Fukuoka — Shimizu",
       "typ": "O 1.5",
@@ -123,13 +113,53 @@
       "alert": false
     },
     {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 18, 12:15 Vietnamese V-League Viettel FC — Hoang Anh Gia Lai",
+      "typ": "O 2.5",
+      "kurs": "1.89",
+      "procent": 97.6,
+      "kwota": 229.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 18, 12:30 Egyptian 2nd Division Baladeyet Al-Mahalla — El Seka Elhadeed",
+      "typ": "O 3.5",
+      "kurs": "6.0",
+      "procent": 97.6,
+      "kwota": 166.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 18, 12:30 Egyptian 2nd Division FC Masar — Al Nasr Cairo",
+      "typ": "O 3.5",
+      "kurs": "5.2",
+      "procent": 97.6,
+      "kwota": 151.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 05:00 Japanese J League Nagoya — Hiroshima",
       "typ": "O 1.5",
       "kurs": "1.21",
       "procent": 97.5,
       "kwota": 156.0,
-      "przyrost": 50.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 19, 05:00 Japanese J League Nagoya — Hiroshima",
+      "typ": "X",
+      "kurs": "4.0",
+      "procent": 97.4,
+      "kwota": 243.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -143,23 +173,93 @@
       "alert": false
     },
     {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 18, 12:30 Egyptian 2nd Division Telecom Egypt SC — Delta United",
+      "typ": "U 1.5",
+      "kurs": "3.35",
+      "procent": 96.9,
+      "kwota": 637.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 18, 12:30 Egyptian 2nd Division Tersana SC — Ismaily",
+      "typ": "U 1.5",
+      "kurs": "2.22",
+      "procent": 96.9,
+      "kwota": 605.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 18, 12:30 Egyptian 2nd Division Baladeyet Al-Mahalla — El Seka Elhadeed",
+      "typ": "O 2.5",
+      "kurs": "2.74",
+      "procent": 96.7,
+      "kwota": 337.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 18, 18:30 Swiss Challenge League FC Wil — Stade Lausanne-Ouchy",
       "typ": "O 2.5",
       "kurs": "1.65",
       "procent": 96.6,
       "kwota": 381.0,
-      "przyrost": 34.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 18, 12:30 Egyptian 2nd Division Telecom Egypt SC — Delta United",
+      "typ": "O 3.5",
+      "kurs": "3.7",
+      "procent": 96.3,
+      "kwota": 150.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 19, 06:00 Japanese J League Kobe — Yokohama FM",
       "typ": "O 2.5",
-      "kurs": "1.75",
+      "kurs": "1.76",
       "procent": 95.2,
       "kwota": 106.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 17, 14:25 Kuwaiti Division 1 Al Shamiya — Khaitan",
+      "typ": "2 LIVE",
+      "kurs": "1.46",
+      "procent": 95.0,
+      "kwota": 1318.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 17, 16:00 Other Competitions Soccer Al Shamal — Al Ahli (UAE)",
+      "typ": "2",
+      "kurs": "3.1",
+      "procent": 94.2,
+      "kwota": 345.0,
+      "przyrost": 68.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 17, 12:50 Omani Sultan Cup Al Nahdha — Sohar",
+      "typ": "1 LIVE",
+      "kurs": "1.52",
+      "procent": 93.9,
+      "kwota": 2835.0,
+      "przyrost": 14.0,
       "alert": false
     },
     {
@@ -168,17 +268,37 @@
       "typ": "O 1.5",
       "kurs": "1.08",
       "procent": 93.9,
-      "kwota": 1533.0,
-      "przyrost": 1.0,
+      "kwota": 1535.0,
+      "przyrost": 2.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 17, 16:00 Other Competitions Soccer Al Shamal — Al Ahli (UAE)",
-      "typ": "2",
-      "kurs": "3.05",
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 17, 14:30 Cameroonese Elite One Gazelle de Garoua — Aigle Royal de la Menoua",
+      "typ": "1 LIVE",
+      "kurs": "1.46",
+      "procent": 93.7,
+      "kwota": 4127.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 18, 12:30 Egyptian 2nd Division Telecom Egypt SC — Delta United",
+      "typ": "O 2.5",
+      "kurs": "2.06",
       "procent": 93.5,
-      "kwota": 277.0,
+      "kwota": 246.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 18, 12:30 Egyptian 2nd Division El Mansurah — Proxy Work Club",
+      "typ": "O 2.5",
+      "kurs": "2.76",
+      "procent": 92.8,
+      "kwota": 271.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -186,7 +306,7 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 19, 05:30 Japanese J League Nagasaki — Urawa",
       "typ": "X",
-      "kurs": "3.95",
+      "kurs": "4.0",
       "procent": 91.8,
       "kwota": 302.0,
       "przyrost": 0.0,
@@ -196,40 +316,20 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 17, 16:00 Other Competitions Soccer Al Shamal — Al Ahli (UAE)",
       "typ": "O 2.5",
-      "kurs": "1.89",
-      "procent": 90.3,
-      "kwota": 99.0,
-      "przyrost": 0.0,
+      "kurs": "1.88",
+      "procent": 91.8,
+      "kwota": 134.0,
+      "przyrost": 35.0,
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
+      "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 17, 14:25 Kuwaiti Division 1 Al-Jazira (Kuwait) — Al Yarmouk",
-      "typ": "U 1.5",
-      "kurs": "3.85",
-      "procent": 85.8,
-      "kwota": 86.0,
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.76",
+      "procent": 88.0,
+      "kwota": 214.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 17, 14:25 Kuwaiti Division 1 Al-Jazira (Kuwait) — Al Yarmouk",
-      "typ": "U 3.5",
-      "kurs": "1.36",
-      "procent": 85.7,
-      "kwota": 168.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 17, 12:00 Other Competitions Soccer Persib Bandung — Johor Darul Ta'zim",
-      "typ": "1 LIVE",
-      "kurs": "2.02",
-      "procent": 84.6,
-      "kwota": 32900.0,
-      "przyrost": 7330.0,
       "alert": false
     },
     {
@@ -237,28 +337,8 @@
       "mecz": "Dec 17, 16:00 Saudi Professional League Al-Hilal — Abha",
       "typ": "1 HT",
       "kurs": "1.37",
-      "procent": 83.6,
+      "procent": 82.3,
       "kwota": 1063.0,
-      "przyrost": 77.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 17, 14:30 Cameroonese Elite One Gazelle de Garoua — Aigle Royal de la Menoua",
-      "typ": "O 1.5",
-      "kurs": "1.28",
-      "procent": 83.2,
-      "kwota": 91.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 17, 12:30 Ethiopian Higher League Menge Belashangul — Yeka FC",
-      "typ": "X LIVE",
-      "kurs": "4.2",
-      "procent": 82.7,
-      "kwota": 968.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -274,111 +354,61 @@
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 17, 12:30 Egyptian 2nd Division Kahraba Ismailia — Dayrout",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.2",
-      "procent": 80.3,
-      "kwota": 739.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 17, 14:45 Saudi Professional League Al Riyadh SC — Al-Ittihad",
-      "typ": "O 1.5",
-      "kurs": "1.17",
-      "procent": 69.4,
-      "kwota": 1032.0,
-      "przyrost": 97.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 17, 11:00 Vietnamese V-League Hong Linh Ha Tinh — Ninh Binh",
+      "mecz": "Dec 17, 12:00 Other Competitions Soccer Persib Bandung — Johor Darul Ta'zim",
       "typ": "U 2.5 LIVE",
-      "kurs": "1.22",
-      "procent": 62.0,
-      "kwota": 1950.0,
-      "przyrost": 1.0,
+      "kurs": "2.44",
+      "procent": 80.1,
+      "kwota": 7378.0,
+      "przyrost": 5676.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 17, 12:30 Egyptian 2nd Division Pharco FC — Tanta",
-      "typ": "1 LIVE",
-      "kurs": "2.38",
-      "procent": 61.8,
-      "kwota": 1276.0,
-      "przyrost": 642.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 17, 12:30 Egyptian 2nd Division Maleyeit Kafr El Zayiat — El Entag El Harby",
-      "typ": "O 2.5 LIVE",
-      "kurs": "3.45",
-      "procent": 61.6,
-      "kwota": 472.0,
-      "przyrost": 254.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 17, 12:30 Egyptian 2nd Division El Daklyeh — La Viena FC",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.01",
-      "procent": 60.7,
-      "kwota": 866.0,
-      "przyrost": 430.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 17, 12:30 Egyptian 2nd Division Pharco FC — Tanta",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.09",
-      "procent": 59.6,
-      "kwota": 1458.0,
-      "przyrost": 802.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 17, 12:00 Other Competitions Soccer Persib Bandung — Johor Darul Ta'zim",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.25",
-      "procent": 58.8,
-      "kwota": 1702.0,
-      "przyrost": 1283.0,
+      "mecz": "Dec 17, 14:25 Kuwaiti Division 1 Al-Jazira (Kuwait) — Al Yarmouk",
+      "typ": "2 LIVE",
+      "kurs": "2.82",
+      "procent": 77.2,
+      "kwota": 733.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
       "mecz": "Dec 17, 12:30 Egyptian 2nd Division Maleyeit Kafr El Zayiat — El Entag El Harby",
       "typ": "2 LIVE",
-      "kurs": "1.24",
-      "procent": 56.8,
-      "kwota": 2010.0,
-      "przyrost": 1858.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 17, 12:15 Vietnamese V-League Cong An Ha Noi — Hai Phong",
-      "typ": "1 LIVE",
-      "kurs": "1.01",
-      "procent": 54.4,
-      "kwota": 3350.0,
-      "przyrost": 2701.0,
+      "kurs": "4.7",
+      "procent": 65.7,
+      "kwota": 3038.0,
+      "przyrost": 1028.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 17, 12:30 Ethiopian Higher League Menge Belashangul — Yeka FC",
+      "mecz": "Dec 17, 12:30 Egyptian 2nd Division Maleyeit Kafr El Zayiat — El Entag El Harby",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.01",
+      "procent": 63.5,
+      "kwota": 3770.0,
+      "przyrost": 3476.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 17, 12:00 Other Competitions Soccer Persib Bandung — Johor Darul Ta'zim",
+      "typ": "1 LIVE",
+      "kurs": "990.0",
+      "procent": 61.3,
+      "kwota": 44461.0,
+      "przyrost": 11561.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 17, 14:30 Cameroonese Elite One Gazelle de Garoua — Aigle Royal de la Menoua",
       "typ": "O 2.5 LIVE",
-      "kurs": "2.58",
-      "procent": 50.8,
-      "kwota": 62.0,
+      "kurs": "1.07",
+      "procent": 52.2,
+      "kwota": 84.0,
       "przyrost": 0.0,
       "alert": false
     }
