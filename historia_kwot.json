@@ -2,7 +2,7 @@
   "1X2 (Pre) :: Dec 19, 05:00 Japanese J League Nagoya — Hiroshima :: 1": 7.0,
   "1X2 (Pre) :: Dec 19, 05:00 Japanese J League Nagoya — Hiroshima :: X": 243.0,
   "1X2 (Pre) :: Dec 19, 05:00 Japanese J League Nagoya — Hiroshima :: 2": 2.0,
-  "1X2 (Pre) :: Dec 19, 05:30 Japanese J League Nagasaki — Urawa :: X": 304.0,
+  "1X2 (Pre) :: Dec 19, 05:30 Japanese J League Nagasaki — Urawa :: X": 308.0,
   "1X2 (Pre) :: Dec 19, 05:30 Japanese J League Nagasaki — Urawa :: 2": 30.0,
   "O/U 1.5 (Pre) :: Dec 19, 05:30 Japanese J League Nagasaki — Urawa :: U 1.5": 3.0,
   "O/U 1.5 (Pre) :: Dec 19, 05:30 Japanese J League Nagasaki — Urawa :: O 1.5": 159.0,
@@ -52,8 +52,15 @@
   "O/U 3.5 (Pre) :: Dec 19, 06:00 Japanese J League Kobe — Yokohama FM :: O 3.5": 2.0,
   "O/U 3.5 (Pre) :: Dec 18, 12:30 Egyptian 2nd Division El Mansurah — Proxy Work Club :: U 3.5": 3.0,
   "O/U 3.5 (Pre) :: Dec 18, 12:30 Egyptian 2nd Division El Mansurah — Proxy Work Club :: O 3.5": 132.0,
+  "O/U 3.5 (Pre) :: Dec 18, 12:30 Egyptian 2nd Division FC Masar — Al Nasr Cairo :: U 3.5": 4.0,
+  "O/U 3.5 (Pre) :: Dec 18, 12:30 Egyptian 2nd Division FC Masar — Al Nasr Cairo :: O 3.5": 151.0,
   "O/U 3.5 (Pre) :: Dec 18, 12:30 Egyptian 2nd Division Baladeyet Al-Mahalla — El Seka Elhadeed :: U 3.5": 4.0,
   "O/U 3.5 (Pre) :: Dec 18, 12:30 Egyptian 2nd Division Baladeyet Al-Mahalla — El Seka Elhadeed :: O 3.5": 166.0,
   "O/U 3.5 (Pre) :: Dec 18, 12:30 Egyptian 2nd Division Telecom Egypt SC — Delta United :: U 3.5": 6.0,
-  "O/U 3.5 (Pre) :: Dec 18, 12:30 Egyptian 2nd Division Telecom Egypt SC — Delta United :: O 3.5": 150.0
+  "O/U 3.5 (Pre) :: Dec 18, 12:30 Egyptian 2nd Division Telecom Egypt SC — Delta United :: O 3.5": 150.0,
+  "1X2 (LIVE) :: Dec 17, 21:00 Guatemalan Liga Nacional Xelaju — CSD Municipal :: 1 LIVE": 413.0,
+  "1X2 (LIVE) :: Dec 17, 21:00 Guatemalan Liga Nacional Xelaju — CSD Municipal :: X LIVE": 191.0,
+  "1X2 (LIVE) :: Dec 17, 21:00 Guatemalan Liga Nacional Xelaju — CSD Municipal :: 2 LIVE": 211.0,
+  "O/U 2.5 (LIVE) :: Dec 17, 21:00 Guatemalan Liga Nacional Xelaju — CSD Municipal :: U 2.5 LIVE": 135.0,
+  "O/U 2.5 (LIVE) :: Dec 17, 21:00 Guatemalan Liga Nacional Xelaju — CSD Municipal :: O 2.5 LIVE": 255.0
 }

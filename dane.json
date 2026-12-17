@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-17 21:08",
-  "liczba_zdarzen": 28,
+  "aktualizacja_utc": "2026-12-17 21:45",
+  "liczba_zdarzen": 31,
   "zdarzenia": [
     {
       "rynek": "O/U 3.5 (Pre)",
@@ -123,6 +123,16 @@
       "alert": false
     },
     {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 18, 12:30 Egyptian 2nd Division FC Masar — Al Nasr Cairo",
+      "typ": "O 3.5",
+      "kurs": "5.3",
+      "procent": 97.6,
+      "kwota": 151.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 05:00 Japanese J League Nagoya — Hiroshima",
       "typ": "O 1.5",
@@ -226,7 +236,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 19, 06:00 Japanese J League Kobe — Yokohama FM",
       "typ": "O 2.5",
-      "kurs": "1.78",
+      "kurs": "1.79",
       "procent": 95.2,
       "kwota": 106.0,
       "przyrost": 0.0,
@@ -257,9 +267,9 @@
       "mecz": "Dec 19, 05:30 Japanese J League Nagasaki — Urawa",
       "typ": "X",
       "kurs": "4.0",
-      "procent": 90.9,
-      "kwota": 304.0,
-      "przyrost": 0.0,
+      "procent": 91.0,
+      "kwota": 308.0,
+      "przyrost": 4.0,
       "alert": false
     },
     {
@@ -279,6 +289,26 @@
       "kurs": "1.25",
       "procent": 81.4,
       "kwota": 256.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 17, 21:00 Guatemalan Liga Nacional Xelaju — CSD Municipal",
+      "typ": "O 2.5 LIVE",
+      "kurs": "2.28",
+      "procent": 65.5,
+      "kwota": 255.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 17, 21:00 Guatemalan Liga Nacional Xelaju — CSD Municipal",
+      "typ": "1 LIVE",
+      "kurs": "7.6",
+      "procent": 50.7,
+      "kwota": 413.0,
       "przyrost": 0.0,
       "alert": false
     }
