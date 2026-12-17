@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-17 19:25",
-  "liczba_zdarzen": 26,
+  "aktualizacja_utc": "2026-12-17 19:57",
+  "liczba_zdarzen": 27,
   "zdarzenia": [
     {
       "rynek": "O/U 3.5 (Pre)",
@@ -39,6 +39,16 @@
       "kurs": "1.26",
       "procent": 98.1,
       "kwota": 205.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 19, 07:00 Japanese J League G-Osaka — FC Machida",
+      "typ": "O 1.5",
+      "kurs": "1.32",
+      "procent": 98.1,
+      "kwota": 164.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -226,7 +236,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 19, 06:00 Japanese J League Kobe — Yokohama FM",
       "typ": "O 2.5",
-      "kurs": "1.78",
+      "kurs": "1.79",
       "procent": 95.2,
       "kwota": 106.0,
       "przyrost": 0.0,
