@@ -1,12 +1,12 @@
 {
-  "aktualizacja_utc": "2026-12-17 01:12",
-  "liczba_zdarzen": 16,
+  "aktualizacja_utc": "2026-12-17 01:58",
+  "liczba_zdarzen": 15,
   "zdarzenia": [
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 17, 12:00 Other Competitions Soccer Persib Bandung — Johor Darul Ta'zim",
       "typ": "O 3.5",
-      "kurs": "1.97",
+      "kurs": "1.98",
       "procent": 99.3,
       "kwota": 601.0,
       "przyrost": 0.0,
@@ -37,9 +37,9 @@
       "mecz": "Dec 17, 10:00 Azerbaijan 1st Division Zaqatala — Karvan Evlakh",
       "typ": "2",
       "kurs": "1.37",
-      "procent": 96.9,
-      "kwota": 411.0,
-      "przyrost": 0.0,
+      "procent": 96.4,
+      "kwota": 543.0,
+      "przyrost": 132.0,
       "alert": false
     },
     {
@@ -59,7 +59,7 @@
       "kurs": "1.35",
       "procent": 95.9,
       "kwota": 162.0,
-      "przyrost": 62.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -67,39 +67,29 @@
       "mecz": "Dec 17, 16:00 Saudi Professional League Al-Hilal — Abha",
       "typ": "1",
       "kurs": "1.06",
-      "procent": 95.7,
+      "procent": 95.6,
       "kwota": 4742.0,
-      "przyrost": 46.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 17, 02:00 Costa Rican Primera Division LD Alajuelense — CS Cartagines",
       "typ": "O 1.5",
-      "kurs": "1.28",
-      "procent": 95.4,
-      "kwota": 117.0,
-      "przyrost": 0.0,
+      "kurs": "1.32",
+      "procent": 95.5,
+      "kwota": 118.0,
+      "przyrost": 1.0,
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 19, 06:00 Japanese J League Kobe — Yokohama FM",
-      "typ": "O 2.5",
-      "kurs": "1.72",
-      "procent": 95.2,
-      "kwota": 106.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 17, 02:00 Costa Rican Primera Division LD Alajuelense — CS Cartagines",
-      "typ": "U 3.5",
-      "kurs": "1.21",
-      "procent": 92.3,
-      "kwota": 160.0,
-      "przyrost": 0.0,
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 17, 02:00 Honduras Liga Nacional CD Marathon — CD Olimpia",
+      "typ": "O 1.5",
+      "kurs": "1.43",
+      "procent": 91.9,
+      "kwota": 922.0,
+      "przyrost": 821.0,
       "alert": false
     },
     {
@@ -107,9 +97,9 @@
       "mecz": "Dec 17, 12:00 Other Competitions Soccer Persib Bandung — Johor Darul Ta'zim",
       "typ": "1",
       "kurs": "1.45",
-      "procent": 91.9,
-      "kwota": 1341.0,
-      "przyrost": 6.0,
+      "procent": 91.8,
+      "kwota": 1351.0,
+      "przyrost": 10.0,
       "alert": false
     },
     {
@@ -123,6 +113,16 @@
       "alert": false
     },
     {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 17, 02:00 Costa Rican Primera Division LD Alajuelense — CS Cartagines",
+      "typ": "U 3.5",
+      "kurs": "1.27",
+      "procent": 90.4,
+      "kwota": 166.0,
+      "przyrost": 6.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 18, 16:00 Malian Premiere Division AS Kayes — Centre Sportif Bamako",
       "typ": "O 1.5",
@@ -133,33 +133,23 @@
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 17, 02:00 Honduras Liga Nacional CD Marathon — CD Olimpia",
-      "typ": "O 1.5",
-      "kurs": "1.43",
-      "procent": 77.5,
-      "kwota": 101.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 17, 02:00 Honduras Liga Nacional CD Marathon — CD Olimpia",
       "typ": "U 3.5",
       "kurs": "1.27",
-      "procent": 72.5,
-      "kwota": 101.0,
-      "przyrost": 0.0,
+      "procent": 74.2,
+      "kwota": 397.0,
+      "przyrost": 296.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 17, 00:30 Colombian Primera A Atletico Bucaramanga — Santa Fe",
       "typ": "U 2.5 LIVE",
-      "kurs": "1.27",
-      "procent": 57.7,
-      "kwota": 29941.0,
-      "przyrost": 0.0,
+      "kurs": "2.36",
+      "procent": 60.8,
+      "kwota": 52721.0,
+      "przyrost": 22780.0,
       "alert": false
     }
   ]
