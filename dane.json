@@ -1,22 +1,12 @@
 {
-  "aktualizacja_utc": "2026-12-17 00:13",
-  "liczba_zdarzen": 17,
+  "aktualizacja_utc": "2026-12-17 01:12",
+  "liczba_zdarzen": 16,
   "zdarzenia": [
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 17, 16:00 Saudi Professional League Al-Hilal — Abha",
-      "typ": "O 1.5",
-      "kurs": "1.09",
-      "procent": 99.9,
-      "kwota": 1375.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 17, 12:00 Other Competitions Soccer Persib Bandung — Johor Darul Ta'zim",
       "typ": "O 3.5",
-      "kurs": "1.95",
+      "kurs": "1.97",
       "procent": 99.3,
       "kwota": 601.0,
       "przyrost": 0.0,
@@ -33,6 +23,26 @@
       "alert": false
     },
     {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 17, 16:00 Saudi Professional League Al-Hilal — Abha",
+      "typ": "O 1.5",
+      "kurs": "1.08",
+      "procent": 96.9,
+      "kwota": 1375.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 17, 10:00 Azerbaijan 1st Division Zaqatala — Karvan Evlakh",
+      "typ": "2",
+      "kurs": "1.37",
+      "procent": 96.9,
+      "kwota": 411.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 18, 18:30 Swiss Challenge League FC Wil — Stade Lausanne-Ouchy",
       "typ": "O 2.5",
@@ -43,13 +53,23 @@
       "alert": false
     },
     {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 17, 16:00 Saudi Professional League Al-Hilal — Abha",
+      "typ": "1 HT",
+      "kurs": "1.35",
+      "procent": 95.9,
+      "kwota": 162.0,
+      "przyrost": 62.0,
+      "alert": false
+    },
+    {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 17, 16:00 Saudi Professional League Al-Hilal — Abha",
       "typ": "1",
       "kurs": "1.06",
       "procent": 95.7,
-      "kwota": 4696.0,
-      "przyrost": 20.0,
+      "kwota": 4742.0,
+      "przyrost": 46.0,
       "alert": false
     },
     {
@@ -73,21 +93,11 @@
       "alert": false
     },
     {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 17, 16:00 Saudi Professional League Al-Hilal — Abha",
-      "typ": "1 HT",
-      "kurs": "1.35",
-      "procent": 93.6,
-      "kwota": 100.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 17, 02:00 Costa Rican Primera Division LD Alajuelense — CS Cartagines",
       "typ": "U 3.5",
-      "kurs": "1.17",
-      "procent": 93.2,
+      "kurs": "1.21",
+      "procent": 92.3,
       "kwota": 160.0,
       "przyrost": 0.0,
       "alert": false
@@ -96,10 +106,10 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 17, 12:00 Other Competitions Soccer Persib Bandung — Johor Darul Ta'zim",
       "typ": "1",
-      "kurs": "1.44",
+      "kurs": "1.45",
       "procent": 91.9,
-      "kwota": 1335.0,
-      "przyrost": 53.0,
+      "kwota": 1341.0,
+      "przyrost": 6.0,
       "alert": false
     },
     {
@@ -109,26 +119,6 @@
       "kurs": "1.18",
       "procent": 91.2,
       "kwota": 173.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 17, 00:30 Colombian Primera A Atletico Bucaramanga — Santa Fe",
-      "typ": "X HT",
-      "kurs": "2.36",
-      "procent": 82.8,
-      "kwota": 280.0,
-      "przyrost": 100.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 17, 02:00 Honduras Liga Nacional CD Marathon — CD Olimpia",
-      "typ": "U 3.5",
-      "kurs": "1.27",
-      "procent": 81.9,
-      "kwota": 101.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -144,32 +134,32 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 17, 00:30 Colombian Primera A Atletico Bucaramanga — Santa Fe",
+      "mecz": "Dec 17, 02:00 Honduras Liga Nacional CD Marathon — CD Olimpia",
       "typ": "O 1.5",
-      "kurs": "1.29",
-      "procent": 79.1,
-      "kwota": 6207.0,
-      "przyrost": 190.0,
+      "kurs": "1.43",
+      "procent": 77.5,
+      "kwota": 101.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 17, 00:30 Colombian Primera A Atletico Bucaramanga — Santa Fe",
+      "mecz": "Dec 17, 02:00 Honduras Liga Nacional CD Marathon — CD Olimpia",
       "typ": "U 3.5",
-      "kurs": "1.44",
-      "procent": 72.4,
-      "kwota": 1499.0,
-      "przyrost": 1.0,
+      "kurs": "1.27",
+      "procent": 72.5,
+      "kwota": 101.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 16, 23:00 Bolivian Liga de Futbol Profesional Mineros Potosi — ADB Boliviano",
-      "typ": "2 LIVE",
-      "kurs": "1.26",
-      "procent": 69.8,
-      "kwota": 14618.0,
-      "przyrost": 6549.0,
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 17, 00:30 Colombian Primera A Atletico Bucaramanga — Santa Fe",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.27",
+      "procent": 57.7,
+      "kwota": 29941.0,
+      "przyrost": 0.0,
       "alert": false
     }
   ]
