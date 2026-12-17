@@ -1,14 +1,24 @@
 {
-  "aktualizacja_utc": "2026-12-17 07:31",
-  "liczba_zdarzen": 28,
+  "aktualizacja_utc": "2026-12-17 08:29",
+  "liczba_zdarzen": 35,
   "zdarzenia": [
     {
       "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 17, 14:45 Saudi Professional League Al Riyadh SC — Al-Ittihad",
+      "mecz": "Dec 17, 08:30 Indonesian Liga 3 PSN Ngada — Persekabpas Pasuruan",
       "typ": "O 1.5",
-      "kurs": "1.18",
-      "procent": 99.1,
-      "kwota": 173.0,
+      "kurs": "1.14",
+      "procent": 99.5,
+      "kwota": 322.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 17, 08:00 Thai Cup FC Yala — Udon United FC",
+      "typ": "O 1.5",
+      "kurs": "1.29",
+      "procent": 99.2,
+      "kwota": 318.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -76,7 +86,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 05:30 Japanese J League Fukuoka — Shimizu",
       "typ": "O 1.5",
-      "kurs": "1.53",
+      "kurs": "1.52",
       "procent": 98.1,
       "kwota": 119.0,
       "przyrost": 0.0,
@@ -97,9 +107,9 @@
       "mecz": "Dec 17, 12:00 Other Competitions Soccer Persib Bandung — Johor Darul Ta'zim",
       "typ": "O 3.5",
       "kurs": "2.4",
-      "procent": 97.9,
-      "kwota": 602.0,
-      "przyrost": 0.0,
+      "procent": 98.0,
+      "kwota": 633.0,
+      "przyrost": 31.0,
       "alert": false
     },
     {
@@ -108,8 +118,8 @@
       "typ": "O 1.5",
       "kurs": "1.38",
       "procent": 97.8,
-      "kwota": 128.0,
-      "przyrost": 0.0,
+      "kwota": 129.0,
+      "przyrost": 1.0,
       "alert": false
     },
     {
@@ -119,16 +129,6 @@
       "kurs": "1.27",
       "procent": 97.4,
       "kwota": 130.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 17, 12:30 Egyptian 2nd Division Kahraba Ismailia — Dayrout",
-      "typ": "1",
-      "kurs": "1.2",
-      "procent": 96.5,
-      "kwota": 120.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -146,7 +146,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 05:00 Japanese J League Nagoya — Hiroshima",
       "typ": "O 1.5",
-      "kurs": "1.21",
+      "kurs": "1.23",
       "procent": 96.3,
       "kwota": 106.0,
       "przyrost": 0.0,
@@ -163,6 +163,26 @@
       "alert": false
     },
     {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 17, 12:50 Omani Sultan Cup Al Nahdha — Sohar",
+      "typ": "1",
+      "kurs": "1.51",
+      "procent": 95.8,
+      "kwota": 208.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 17, 14:45 Saudi Professional League Al Riyadh SC — Al-Ittihad",
+      "typ": "O 1.5",
+      "kurs": "1.19",
+      "procent": 95.5,
+      "kwota": 224.0,
+      "przyrost": 51.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 19, 06:00 Japanese J League Kobe — Yokohama FM",
       "typ": "O 2.5",
@@ -173,22 +193,42 @@
       "alert": false
     },
     {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 17, 12:30 Egyptian 2nd Division Pharco FC — Tanta",
+      "typ": "O 3.5",
+      "kurs": "6.8",
+      "procent": 94.9,
+      "kwota": 194.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 17, 16:00 Saudi Professional League Al-Hilal — Abha",
       "typ": "1",
       "kurs": "1.07",
-      "procent": 94.7,
-      "kwota": 5650.0,
-      "przyrost": 49.0,
+      "procent": 94.2,
+      "kwota": 6231.0,
+      "przyrost": 581.0,
       "alert": false
     },
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 17, 12:15 Vietnamese V-League Cong An Ha Noi — Hai Phong",
       "typ": "O 1.5",
-      "kurs": "1.19",
+      "kurs": "1.18",
       "procent": 91.2,
       "kwota": 173.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 17, 08:30 Indonesian Liga 3 PSN Ngada — Persekabpas Pasuruan",
+      "typ": "O 2.5",
+      "kurs": "1.44",
+      "procent": 90.4,
+      "kwota": 138.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -203,63 +243,33 @@
       "alert": false
     },
     {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 17, 10:00 Azerbaijan 1st Division Moik Baku — Khankhedi",
+      "typ": "U 3.5",
+      "kurs": "1.6",
+      "procent": 86.4,
+      "kwota": 452.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 17, 12:30 Egyptian 2nd Division Kahraba Ismailia — Dayrout",
       "typ": "O 1.5",
       "kurs": "1.28",
-      "procent": 84.8,
-      "kwota": 104.0,
+      "procent": 85.3,
+      "kwota": 109.0,
+      "przyrost": 5.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 18, 16:00 Malian Premiere Division AS Kayes — Centre Sportif Bamako",
+      "typ": "O 1.5",
+      "kurs": "1.25",
+      "procent": 81.4,
+      "kwota": 256.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 17, 06:00 Ethiopian Higher League Addis Ketema — Sululta Ketema",
-      "typ": "1 LIVE",
-      "kurs": "1.04",
-      "procent": 75.9,
-      "kwota": 2142.0,
-      "przyrost": 1915.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 17, 16:00 Saudi Professional League Al-Hilal — Abha",
-      "typ": "U 3.5",
-      "kurs": "2.2",
-      "procent": 70.4,
-      "kwota": 77.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 17, 06:00 Vietnamese U19 PVF CAND U19 — Hong Linh Ha Tinh U19",
-      "typ": "2 LIVE",
-      "kurs": "1.16",
-      "procent": 69.5,
-      "kwota": 687.0,
-      "przyrost": 575.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 17, 11:30 Other Competitions Soccer Shan United — Port FC",
-      "typ": "U 3.5",
-      "kurs": "2.3",
-      "procent": 69.0,
-      "kwota": 259.0,
-      "przyrost": 49.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 17, 14:45 Saudi Professional League Al Riyadh SC — Al-Ittihad",
-      "typ": "U 3.5",
-      "kurs": "1.67",
-      "procent": 68.1,
-      "kwota": 114.0,
-      "przyrost": 19.0,
       "alert": false
     },
     {
@@ -267,19 +277,79 @@
       "mecz": "Dec 17, 12:00 Other Competitions Soccer Svay Rieng FC — Lion City Sailors FC",
       "typ": "O 3.5",
       "kurs": "2.7",
-      "procent": 57.1,
-      "kwota": 70.0,
+      "procent": 73.8,
+      "kwota": 156.0,
+      "przyrost": 86.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 17, 11:30 Other Competitions Soccer Shan United — Port FC",
+      "typ": "U 3.5",
+      "kurs": "2.22",
+      "procent": 71.5,
+      "kwota": 342.0,
+      "przyrost": 83.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 17, 08:30 Indonesian Liga 3 PSN Ngada — Persekabpas Pasuruan",
+      "typ": "O 3.5",
+      "kurs": "2.06",
+      "procent": 70.8,
+      "kwota": 144.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 17, 14:45 Saudi Professional League Al Riyadh SC — Al-Ittihad",
+      "typ": "U 3.5",
+      "kurs": "1.66",
+      "procent": 66.6,
+      "kwota": 114.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 17, 08:00 Thai Cup Kasem Bundit University — Police Tero",
+      "typ": "1 LIVE",
+      "kurs": "2.72",
+      "procent": 64.8,
+      "kwota": 1826.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 17, 10:00 Azerbaijan 1st Division Zaqatala — Karvan Evlakh",
+      "typ": "U 3.5",
+      "kurs": "1.59",
+      "procent": 61.6,
+      "kwota": 180.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 17, 06:00 Vietnamese U19 PVF CAND U19 — Hong Linh Ha Tinh U19",
-      "typ": "O 2.5 LIVE",
-      "kurs": "4.5",
-      "procent": 55.6,
-      "kwota": 287.0,
+      "mecz": "Dec 17, 08:00 Thai Cup Kasem Bundit University — Police Tero",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.34",
+      "procent": 58.5,
+      "kwota": 706.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 17, 16:00 Saudi Professional League Al-Hilal — Abha",
+      "typ": "U 3.5",
+      "kurs": "2.26",
+      "procent": 58.2,
+      "kwota": 164.0,
+      "przyrost": 87.0,
       "alert": false
     }
   ]
