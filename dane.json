@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-17 04:53",
-  "liczba_zdarzen": 17,
+  "aktualizacja_utc": "2026-12-17 05:33",
+  "liczba_zdarzen": 16,
   "zdarzenia": [
     {
       "rynek": "O/U 1.5 (Pre)",
@@ -13,22 +13,22 @@
       "alert": false
     },
     {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 17, 12:00 Other Competitions Soccer Persib Bandung — Johor Darul Ta'zim",
-      "typ": "O 3.5",
-      "kurs": "2.16",
-      "procent": 98.0,
-      "kwota": 601.0,
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 19, 05:00 Japanese J League Mito — FC Tokyo",
+      "typ": "O 1.5",
+      "kurs": "1.32",
+      "procent": 98.1,
+      "kwota": 114.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 19, 04:00 Japanese J League Kyoto — Okayama",
-      "typ": "O 1.5",
-      "kurs": "1.38",
-      "procent": 97.8,
-      "kwota": 128.0,
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 17, 12:00 Other Competitions Soccer Persib Bandung — Johor Darul Ta'zim",
+      "typ": "O 3.5",
+      "kurs": "2.18",
+      "procent": 98.0,
+      "kwota": 601.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -53,32 +53,32 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 17, 10:00 Azerbaijan 1st Division Zaqatala — Karvan Evlakh",
-      "typ": "2",
-      "kurs": "1.28",
-      "procent": 96.2,
-      "kwota": 598.0,
-      "przyrost": 14.0,
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 19, 05:00 Japanese J League Nagoya — Hiroshima",
+      "typ": "O 1.5",
+      "kurs": "1.21",
+      "procent": 96.3,
+      "kwota": 106.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 17, 16:00 Saudi Professional League Al-Hilal — Abha",
       "typ": "O 1.5",
-      "kurs": "1.1",
+      "kurs": "1.09",
       "procent": 95.8,
       "kwota": 1507.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 17, 02:00 Costa Rican Primera Division LD Alajuelense — CS Cartagines",
-      "typ": "O 1.5",
-      "kurs": "1.31",
-      "procent": 95.5,
-      "kwota": 118.0,
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 17, 10:00 Azerbaijan 1st Division Zaqatala — Karvan Evlakh",
+      "typ": "2",
+      "kurs": "1.29",
+      "procent": 95.2,
+      "kwota": 598.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -97,38 +97,18 @@
       "mecz": "Dec 17, 16:00 Saudi Professional League Al-Hilal — Abha",
       "typ": "1",
       "kurs": "1.07",
-      "procent": 94.9,
+      "procent": 94.5,
       "kwota": 5363.0,
-      "przyrost": 114.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 17, 12:00 Other Competitions Soccer Persib Bandung — Johor Darul Ta'zim",
-      "typ": "1",
-      "kurs": "1.65",
-      "procent": 91.7,
-      "kwota": 1392.0,
-      "przyrost": 7.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 17, 12:15 Vietnamese V-League Cong An Ha Noi — Hai Phong",
       "typ": "O 1.5",
-      "kurs": "1.18",
+      "kurs": "1.19",
       "procent": 91.2,
       "kwota": 173.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 17, 02:00 Costa Rican Primera Division LD Alajuelense — CS Cartagines",
-      "typ": "U 3.5",
-      "kurs": "1.25",
-      "procent": 90.4,
-      "kwota": 166.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -139,7 +119,17 @@
       "kurs": "1.35",
       "procent": 90.3,
       "kwota": 504.0,
-      "przyrost": 152.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 17, 14:45 Saudi Professional League Al Riyadh SC — Al-Ittihad",
+      "typ": "U 3.5",
+      "kurs": "1.66",
+      "procent": 82.5,
+      "kwota": 95.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -154,21 +144,21 @@
     },
     {
       "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 17, 11:30 Other Competitions Soccer Shan United — Port FC",
+      "mecz": "Dec 17, 16:00 Saudi Professional League Al-Hilal — Abha",
       "typ": "U 3.5",
-      "kurs": "2.34",
-      "procent": 71.2,
-      "kwota": 210.0,
+      "kurs": "2.18",
+      "procent": 70.4,
+      "kwota": 77.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 17, 16:00 Saudi Professional League Al-Hilal — Abha",
+      "mecz": "Dec 17, 11:30 Other Competitions Soccer Shan United — Port FC",
       "typ": "U 3.5",
-      "kurs": "2.2",
-      "procent": 70.4,
-      "kwota": 77.0,
+      "kurs": "2.28",
+      "procent": 68.5,
+      "kwota": 210.0,
       "przyrost": 0.0,
       "alert": false
     }
