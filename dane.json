@@ -1,7 +1,17 @@
 {
-  "aktualizacja_utc": "2026-12-17 21:45",
-  "liczba_zdarzen": 31,
+  "aktualizacja_utc": "2026-12-17 22:16",
+  "liczba_zdarzen": 32,
   "zdarzenia": [
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 17, 21:00 Guatemalan Liga Nacional Xelaju — CSD Municipal",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.58",
+      "procent": 89.5,
+      "kwota": 7705.0,
+      "przyrost": 7570.0,
+      "alert": true
+    },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 19, 06:00 Japanese J League Kashima — Tokyo-V",
@@ -154,21 +164,31 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 18, 12:30 Egyptian 2nd Division Telecom Egypt SC — Delta United",
+      "mecz": "Dec 18, 18:30 Malian Premiere Division FC Diarra — Derby Academie",
       "typ": "U 1.5",
-      "kurs": "3.35",
-      "procent": 96.9,
-      "kwota": 637.0,
+      "kurs": "1.25",
+      "procent": 97.2,
+      "kwota": 364.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 18, 12:30 Egyptian 2nd Division Tersana SC — Ismaily",
+      "mecz": "Dec 18, 13:00 Jordanian Cup Hayy Al-Amir Hassan — Al Ramtha",
       "typ": "U 1.5",
-      "kurs": "2.22",
-      "procent": 96.8,
-      "kwota": 605.0,
+      "kurs": "9.8",
+      "procent": 97.2,
+      "kwota": 197.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 18, 12:30 Egyptian 2nd Division Telecom Egypt SC — Delta United",
+      "typ": "U 1.5",
+      "kurs": "3.35",
+      "procent": 96.9,
+      "kwota": 637.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -179,6 +199,16 @@
       "kurs": "4.0",
       "procent": 96.8,
       "kwota": 243.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 18, 12:30 Egyptian 2nd Division Tersana SC — Ismaily",
+      "typ": "U 1.5",
+      "kurs": "2.22",
+      "procent": 96.7,
+      "kwota": 605.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -269,7 +299,7 @@
       "kurs": "4.0",
       "procent": 91.0,
       "kwota": 308.0,
-      "przyrost": 4.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -283,33 +313,13 @@
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 18, 16:00 Malian Premiere Division AS Kayes — Centre Sportif Bamako",
-      "typ": "O 1.5",
-      "kurs": "1.25",
-      "procent": 81.4,
-      "kwota": 256.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 17, 21:00 Guatemalan Liga Nacional Xelaju — CSD Municipal",
-      "typ": "O 2.5 LIVE",
-      "kurs": "2.28",
-      "procent": 65.5,
-      "kwota": 255.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "1X2 (LIVE)",
       "mecz": "Dec 17, 21:00 Guatemalan Liga Nacional Xelaju — CSD Municipal",
-      "typ": "1 LIVE",
-      "kurs": "7.6",
-      "procent": 50.7,
-      "kwota": 413.0,
-      "przyrost": 0.0,
+      "typ": "2 LIVE",
+      "kurs": "1.75",
+      "procent": 76.2,
+      "kwota": 6798.0,
+      "przyrost": 6587.0,
       "alert": false
     }
   ]
