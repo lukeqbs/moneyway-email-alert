@@ -1,17 +1,7 @@
 {
-  "aktualizacja_utc": "2026-12-17 23:23",
+  "aktualizacja_utc": "2026-12-17 23:53",
   "liczba_zdarzen": 29,
   "zdarzenia": [
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 19, 06:00 Japanese J League Kobe — Yokohama FM",
-      "typ": "O 2.5",
-      "kurs": "1.75",
-      "procent": 98.5,
-      "kwota": 366.0,
-      "przyrost": 260.0,
-      "alert": false
-    },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 19, 06:00 Japanese J League Kashima — Tokyo-V",
@@ -26,7 +16,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 19, 06:00 Japanese J League Kobe — Yokohama FM",
       "typ": "U 3.5",
-      "kurs": "1.47",
+      "kurs": "1.48",
       "procent": 98.3,
       "kwota": 137.0,
       "przyrost": 0.0,
@@ -73,16 +63,6 @@
       "alert": false
     },
     {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 18, 12:30 Egyptian 2nd Division El Mansurah — Proxy Work Club",
-      "typ": "O 3.5",
-      "kurs": "5.9",
-      "procent": 98.1,
-      "kwota": 132.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 05:30 Japanese J League Fukuoka — Shimizu",
       "typ": "O 1.5",
@@ -110,16 +90,6 @@
       "procent": 97.9,
       "kwota": 135.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 18, 01:00 Costa Rican Ladies Primera Division Sporting CR (W) — Alajuelense (W)",
-      "typ": "O 1.5",
-      "kurs": "1.2",
-      "procent": 97.7,
-      "kwota": 334.0,
-      "przyrost": 62.0,
       "alert": false
     },
     {
@@ -174,6 +144,16 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 18, 18:30 Malian Premiere Division FC Diarra — Derby Academie",
+      "typ": "U 1.5",
+      "kurs": "1.26",
+      "procent": 97.2,
+      "kwota": 364.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 18, 13:00 Jordanian Cup Hayy Al-Amir Hassan — Al Ramtha",
       "typ": "U 1.5",
       "kurs": "9.8",
@@ -223,6 +203,16 @@
       "alert": false
     },
     {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 18, 01:00 Costa Rican Ladies Primera Division Sporting CR (W) — Alajuelense (W)",
+      "typ": "O 1.5",
+      "kurs": "1.2",
+      "procent": 96.7,
+      "kwota": 359.0,
+      "przyrost": 25.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 18, 12:30 Egyptian 2nd Division Baladeyet Al-Mahalla — El Seka Elhadeed",
       "typ": "O 2.5",
@@ -243,6 +233,26 @@
       "alert": false
     },
     {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 18, 01:00 Salvadoran Liga Feminina Santa Tecla (W) — Alianza FC (W)",
+      "typ": "1",
+      "kurs": "2.04",
+      "procent": 96.4,
+      "kwota": 157.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 18, 12:30 Egyptian 2nd Division Telecom Egypt SC — Delta United",
+      "typ": "O 3.5",
+      "kurs": "3.75",
+      "procent": 96.3,
+      "kwota": 150.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 18, 15:00 Bahraini King's Cup Aali Club — Al Budaiya",
       "typ": "U 1.5",
@@ -253,23 +263,13 @@
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 18, 15:00 Bahraini King's Cup Sitra — Bahrain SC",
-      "typ": "U 1.5",
-      "kurs": "4.4",
-      "procent": 95.8,
-      "kwota": 272.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 18, 12:30 Egyptian 2nd Division Telecom Egypt SC — Delta United",
       "typ": "O 2.5",
-      "kurs": "2.06",
+      "kurs": "2.1",
       "procent": 93.5,
-      "kwota": 246.0,
-      "przyrost": 0.0,
+      "kwota": 247.0,
+      "przyrost": 1.0,
       "alert": false
     },
     {
