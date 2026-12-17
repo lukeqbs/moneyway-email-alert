@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-17 20:29",
-  "liczba_zdarzen": 29,
+  "aktualizacja_utc": "2026-12-17 21:08",
+  "liczba_zdarzen": 28,
   "zdarzenia": [
     {
       "rynek": "O/U 3.5 (Pre)",
@@ -123,16 +123,6 @@
       "alert": false
     },
     {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 18, 12:30 Egyptian 2nd Division FC Masar — Al Nasr Cairo",
-      "typ": "O 3.5",
-      "kurs": "5.3",
-      "procent": 97.6,
-      "kwota": 151.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 05:00 Japanese J League Nagoya — Hiroshima",
       "typ": "O 1.5",
@@ -166,7 +156,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 18, 12:30 Egyptian 2nd Division Tersana SC — Ismaily",
       "typ": "U 1.5",
-      "kurs": "2.24",
+      "kurs": "2.22",
       "procent": 96.8,
       "kwota": 605.0,
       "przyrost": 0.0,
@@ -236,7 +226,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 19, 06:00 Japanese J League Kobe — Yokohama FM",
       "typ": "O 2.5",
-      "kurs": "1.79",
+      "kurs": "1.78",
       "procent": 95.2,
       "kwota": 106.0,
       "przyrost": 0.0,
