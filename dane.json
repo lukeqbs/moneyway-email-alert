@@ -1,7 +1,27 @@
 {
-  "aktualizacja_utc": "2026-12-18 21:30",
-  "liczba_zdarzen": 13,
+  "aktualizacja_utc": "2026-12-18 22:03",
+  "liczba_zdarzen": 17,
   "zdarzenia": [
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 19, 16:00 South African Premier Division Amazulu — Kruger United FC",
+      "typ": "1",
+      "kurs": "1.83",
+      "procent": 100.0,
+      "kwota": 137.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 19, 04:00 Japanese J League Kyoto — Okayama",
+      "typ": "U 3.5",
+      "kurs": "1.25",
+      "procent": 99.4,
+      "kwota": 138.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 05:30 Japanese J League Nagasaki — Urawa",
@@ -24,6 +44,16 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 19, 05:30 Japanese J League Fukuoka — Shimizu",
+      "typ": "O 1.5",
+      "kurs": "1.56",
+      "procent": 98.3,
+      "kwota": 129.0,
+      "przyrost": 10.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 12:30 Thai League 2 Mahasarakham Sam Bai Tao FC — Esan Pattaya",
       "typ": "O 1.5",
       "kurs": "1.28",
@@ -39,16 +69,6 @@
       "kurs": "1.26",
       "procent": 98.2,
       "kwota": 215.0,
-      "przyrost": 10.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 19, 05:30 Japanese J League Fukuoka — Shimizu",
-      "typ": "O 1.5",
-      "kurs": "1.54",
-      "procent": 98.1,
-      "kwota": 119.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -73,6 +93,16 @@
       "alert": false
     },
     {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 19, 13:30 South African Premier Division Sekhukhune United — Golden Arrows",
+      "typ": "X",
+      "kurs": "2.92",
+      "procent": 97.2,
+      "kwota": 199.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 19, 17:00 Swiss Super League Lausanne — St Gallen",
       "typ": "O 2.5",
@@ -89,17 +119,17 @@
       "kurs": "1.71",
       "procent": 96.6,
       "kwota": 907.0,
-      "przyrost": 17.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 19, 07:00 Japanese J League G-Osaka — FC Machida",
       "typ": "O 2.5",
-      "kurs": "1.96",
+      "kurs": "1.97",
       "procent": 94.7,
       "kwota": 599.0,
-      "przyrost": 35.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -123,13 +153,23 @@
       "alert": false
     },
     {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 18, 20:00 Moroccan Botola Pro 1 FUS Rabat — DHJ El Jadida",
+      "typ": "1 LIVE",
+      "kurs": "2.08",
+      "procent": 84.2,
+      "kwota": 11604.0,
+      "przyrost": 9613.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 18, 20:00 Moroccan Botola Pro 1 FUS Rabat — DHJ El Jadida",
       "typ": "U 2.5 LIVE",
-      "kurs": "2.1",
-      "procent": 86.1,
-      "kwota": 2227.0,
-      "przyrost": 503.0,
+      "kurs": "1.06",
+      "procent": 82.9,
+      "kwota": 9257.0,
+      "przyrost": 7030.0,
       "alert": false
     }
   ]
