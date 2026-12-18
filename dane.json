@@ -1,7 +1,27 @@
 {
-  "aktualizacja_utc": "2026-12-18 05:23",
+  "aktualizacja_utc": "2026-12-18 06:04",
   "liczba_zdarzen": 32,
   "zdarzenia": [
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 18, 04:30 Indian Mumbai Elite League GMSC — Mumbai Port Trust",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.13",
+      "procent": 98.8,
+      "kwota": 16562.0,
+      "przyrost": 6555.0,
+      "alert": true
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 18, 04:30 Indian Mumbai Elite League GMSC — Mumbai Port Trust",
+      "typ": "1 LIVE",
+      "kurs": "1.07",
+      "procent": 93.2,
+      "kwota": 3323.0,
+      "przyrost": 1764.0,
+      "alert": true
+    },
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 18, 14:45 Saudi Professional League Al-Taawoun Buraidah — Al Faisaly ( KSA )",
@@ -9,16 +29,6 @@
       "kurs": "1.31",
       "procent": 99.9,
       "kwota": 110.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 18, 04:30 Indian Mumbai Elite League GMSC — Mumbai Port Trust",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.18",
-      "procent": 99.3,
-      "kwota": 10007.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -69,6 +79,16 @@
       "kurs": "1.25",
       "procent": 98.1,
       "kwota": 205.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 19, 07:00 Japanese J League G-Osaka — FC Machida",
+      "typ": "O 1.5",
+      "kurs": "1.32",
+      "procent": 98.1,
+      "kwota": 164.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -156,7 +176,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 05:00 Japanese J League Nagoya — Hiroshima",
       "typ": "O 1.5",
-      "kurs": "1.22",
+      "kurs": "1.21",
       "procent": 97.5,
       "kwota": 156.0,
       "przyrost": 0.0,
@@ -203,16 +223,6 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 18, 04:30 Indian Mumbai Elite League GMSC — Mumbai Port Trust",
-      "typ": "1 LIVE",
-      "kurs": "1.06",
-      "procent": 96.8,
-      "kwota": 1559.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 19, 17:00 Swiss Super League Lausanne — St Gallen",
       "typ": "O 2.5",
@@ -236,7 +246,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 18, 12:30 Egyptian 2nd Division Tersana SC — Ismaily",
       "typ": "U 1.5",
-      "kurs": "2.32",
+      "kurs": "2.34",
       "procent": 96.7,
       "kwota": 605.0,
       "przyrost": 0.0,
@@ -259,16 +269,6 @@
       "kurs": "1.67",
       "procent": 96.6,
       "kwota": 381.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 18, 12:30 Egyptian 2nd Division Telecom Egypt SC — Delta United",
-      "typ": "O 3.5",
-      "kurs": "4.0",
-      "procent": 96.3,
-      "kwota": 150.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -296,7 +296,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 18, 12:30 Egyptian 2nd Division Telecom Egypt SC — Delta United",
       "typ": "O 2.5",
-      "kurs": "2.14",
+      "kurs": "2.12",
       "procent": 93.5,
       "kwota": 247.0,
       "przyrost": 0.0,
@@ -306,10 +306,10 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 18, 12:30 Egyptian 2nd Division El Mansurah — Proxy Work Club",
       "typ": "O 2.5",
-      "kurs": "2.86",
-      "procent": 92.8,
-      "kwota": 273.0,
-      "przyrost": 0.0,
+      "kurs": "2.84",
+      "procent": 90.7,
+      "kwota": 275.0,
+      "przyrost": 2.0,
       "alert": false
     },
     {
