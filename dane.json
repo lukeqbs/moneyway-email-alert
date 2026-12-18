@@ -1,25 +1,25 @@
 {
-  "aktualizacja_utc": "2026-12-18 20:16",
-  "liczba_zdarzen": 20,
+  "aktualizacja_utc": "2026-12-18 21:00",
+  "liczba_zdarzen": 18,
   "zdarzenia": [
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 18, 18:30 Malian Premiere Division FC Diarra — Derby Academie",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.02",
-      "procent": 99.5,
-      "kwota": 1596.0,
-      "przyrost": 1498.0,
-      "alert": true
-    },
     {
       "rynek": "1X2 (LIVE)",
       "mecz": "Dec 18, 19:00 CAF Confederation Cup Belouizdad — AS Maniema Union",
       "typ": "1 LIVE",
-      "kurs": "1.08",
-      "procent": 86.1,
-      "kwota": 16722.0,
-      "przyrost": 1299.0,
+      "kurs": "1.56",
+      "procent": 87.8,
+      "kwota": 21479.0,
+      "przyrost": 4757.0,
+      "alert": true
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 18, 20:00 Moroccan Botola Pro 1 FUS Rabat — DHJ El Jadida",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.09",
+      "procent": 86.2,
+      "kwota": 1724.0,
+      "przyrost": 1139.0,
       "alert": true
     },
     {
@@ -28,7 +28,17 @@
       "typ": "1",
       "kurs": "1.83",
       "procent": 100.0,
-      "kwota": 136.0,
+      "kwota": 137.0,
+      "przyrost": 1.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 19, 07:00 Japanese J League G-Osaka — FC Machida",
+      "typ": "O 2.5",
+      "kurs": "1.96",
+      "procent": 99.8,
+      "kwota": 564.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -38,8 +48,8 @@
       "typ": "U 3.5",
       "kurs": "1.25",
       "procent": 99.4,
-      "kwota": 129.0,
-      "przyrost": 0.0,
+      "kwota": 138.0,
+      "przyrost": 9.0,
       "alert": false
     },
     {
@@ -103,16 +113,6 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 19, 04:00 Japanese J League Kyoto — Okayama",
-      "typ": "U 2.5",
-      "kurs": "1.71",
-      "procent": 97.6,
-      "kwota": 731.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 05:00 Japanese J League Nagoya — Hiroshima",
       "typ": "O 1.5",
@@ -133,13 +133,13 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 18, 20:00 Moroccan Botola Pro 1 FUS Rabat — DHJ El Jadida",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.42",
-      "procent": 94.9,
-      "kwota": 585.0,
-      "przyrost": 0.0,
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 19, 04:00 Japanese J League Kyoto — Okayama",
+      "typ": "U 2.5",
+      "kurs": "1.71",
+      "procent": 96.5,
+      "kwota": 890.0,
+      "przyrost": 159.0,
       "alert": false
     },
     {
@@ -163,43 +163,23 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 18, 18:30 Swiss Challenge League FC Wil — Stade Lausanne-Ouchy",
-      "typ": "O 2.5 LIVE",
-      "kurs": "3.75",
-      "procent": 73.4,
-      "kwota": 23874.0,
-      "przyrost": 11823.0,
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 19, 05:30 Japanese J League Nagasaki — Urawa",
+      "typ": "O 2.5",
+      "kurs": "1.7",
+      "procent": 88.6,
+      "kwota": 363.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 18, 19:00 CAF Confederation Cup Belouizdad — AS Maniema Union",
       "typ": "U 2.5 LIVE",
-      "kurs": "1.56",
-      "procent": 69.7,
-      "kwota": 2507.0,
-      "przyrost": 362.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 18, 18:30 Swiss Challenge League FC Wil — Stade Lausanne-Ouchy",
-      "typ": "2 LIVE",
-      "kurs": "6.8",
-      "procent": 66.5,
-      "kwota": 14873.0,
-      "przyrost": 2626.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 18, 18:30 Malian Premiere Division FC Diarra — Derby Academie",
-      "typ": "X LIVE",
-      "kurs": "8.6",
-      "procent": 54.8,
-      "kwota": 166.0,
-      "przyrost": 60.0,
+      "kurs": "1.23",
+      "procent": 68.8,
+      "kwota": 3239.0,
+      "przyrost": 732.0,
       "alert": false
     }
   ]
