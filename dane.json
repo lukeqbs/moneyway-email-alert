@@ -1,17 +1,7 @@
 {
-  "aktualizacja_utc": "2026-12-18 16:26",
-  "liczba_zdarzen": 29,
+  "aktualizacja_utc": "2026-12-18 17:00",
+  "liczba_zdarzen": 27,
   "zdarzenia": [
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 18, 14:45 Saudi Professional League Al-Taawoun Buraidah — Al Faisaly ( KSA )",
-      "typ": "1 LIVE",
-      "kurs": "1.13",
-      "procent": 89.8,
-      "kwota": 89004.0,
-      "przyrost": 68129.0,
-      "alert": true
-    },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 19, 16:00 South African Premier Division Amazulu — Kruger United FC",
@@ -19,6 +9,16 @@
       "kurs": "1.83",
       "procent": 100.0,
       "kwota": 136.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 18, 18:30 Malian Premiere Division FC Diarra — Derby Academie",
+      "typ": "U 3.5",
+      "kurs": "1.16",
+      "procent": 99.5,
+      "kwota": 102.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -46,19 +46,9 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 12:30 Thai League 2 Mahasarakham Sam Bai Tao FC — Esan Pattaya",
       "typ": "O 1.5",
-      "kurs": "1.29",
+      "kurs": "1.28",
       "procent": 98.2,
       "kwota": 272.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 19, 07:00 Japanese J League G-Osaka — FC Machida",
-      "typ": "O 1.5",
-      "kurs": "1.32",
-      "procent": 98.2,
-      "kwota": 176.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -153,23 +143,13 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 18, 15:00 Other Competitions Soccer Nsuopun Fidelity FC — Elmina Sharks FC",
-      "typ": "1 LIVE",
-      "kurs": "2.0",
-      "procent": 96.3,
-      "kwota": 2788.0,
-      "przyrost": 657.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 18, 18:30 Swiss Challenge League FC Wil — Stade Lausanne-Ouchy",
       "typ": "O 2.5",
-      "kurs": "1.7",
+      "kurs": "1.69",
       "procent": 96.0,
       "kwota": 404.0,
-      "przyrost": 2.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -184,112 +164,112 @@
     },
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 18, 14:25 Kuwaiti Division 1 Ithad Al Shortah — Burgan SC",
-      "typ": "2 LIVE",
-      "kurs": "1.62",
-      "procent": 90.9,
-      "kwota": 1174.0,
-      "przyrost": 718.0,
+      "mecz": "Dec 18, 16:00 UAE Division 2 Arabian Falcons — Legentus FC",
+      "typ": "1 LIVE",
+      "kurs": "1.01",
+      "procent": 84.2,
+      "kwota": 137.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 18, 16:00 Jordanian Cup Al Salt — Al Faisaly SC",
+      "mecz": "Dec 18, 15:00 Other Competitions Soccer True Democracy FC — Inter Allies FC",
       "typ": "U 2.5 LIVE",
-      "kurs": "1.41",
-      "procent": 80.9,
-      "kwota": 765.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 18, 16:00 Other Competitions Soccer Al Ain — Al-Sadd",
-      "typ": "1 LIVE",
-      "kurs": "1.91",
-      "procent": 77.3,
-      "kwota": 5431.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 18, 15:00 Bahraini King's Cup Aali Club — Al Budaiya",
-      "typ": "1 LIVE",
-      "kurs": "1.05",
-      "procent": 74.9,
-      "kwota": 1273.0,
-      "przyrost": 975.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 18, 15:00 Bahraini King's Cup Sitra — Bahrain SC",
-      "typ": "2 LIVE",
-      "kurs": "1.68",
-      "procent": 74.1,
-      "kwota": 9571.0,
-      "przyrost": 9175.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 18, 16:00 Other Competitions Soccer Al Ain — Al-Sadd",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.99",
-      "procent": 70.1,
-      "kwota": 1476.0,
-      "przyrost": 0.0,
+      "kurs": "1.02",
+      "procent": 83.0,
+      "kwota": 869.0,
+      "przyrost": 647.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 18, 15:00 Other Competitions Soccer 7th Wave FC — Koforidua Semper Fi FC",
       "typ": "U 2.5 LIVE",
+      "kurs": "2.02",
+      "procent": 76.9,
+      "kwota": 1187.0,
+      "przyrost": 422.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 18, 15:00 Bahraini King's Cup Sitra — Bahrain SC",
+      "typ": "2 LIVE",
+      "kurs": "1.01",
+      "procent": 76.8,
+      "kwota": 22928.0,
+      "przyrost": 13357.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 18, 16:00 Other Competitions Soccer Al Ain — Al-Sadd",
+      "typ": "1 LIVE",
+      "kurs": "2.18",
+      "procent": 73.7,
+      "kwota": 9023.0,
+      "przyrost": 3592.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 18, 15:00 Other Competitions Soccer Nsuopun Fidelity FC — Elmina Sharks FC",
+      "typ": "1 LIVE",
+      "kurs": "11.5",
+      "procent": 72.8,
+      "kwota": 4260.0,
+      "przyrost": 1472.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 18, 16:00 Other Competitions Soccer Al Ain — Al-Sadd",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.23",
+      "procent": 71.3,
+      "kwota": 3186.0,
+      "przyrost": 1710.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 18, 15:00 Other Competitions Soccer True Democracy FC — Inter Allies FC",
+      "typ": "1 LIVE",
       "kurs": "1.12",
-      "procent": 70.1,
-      "kwota": 765.0,
-      "przyrost": 376.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 18, 14:45 Saudi Professional League Al-Taawoun Buraidah — Al Faisaly ( KSA )",
-      "typ": "U 2.5 LIVE",
-      "kurs": "2.38",
-      "procent": 60.3,
-      "kwota": 18928.0,
-      "przyrost": 8928.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 18, 15:00 Other Competitions Soccer True Democracy FC — Inter Allies FC",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.38",
-      "procent": 57.6,
-      "kwota": 222.0,
-      "przyrost": 131.0,
+      "procent": 67.6,
+      "kwota": 260.0,
+      "przyrost": 180.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 18, 15:00 Other Competitions Soccer True Democracy FC — Inter Allies FC",
-      "typ": "1 LIVE",
-      "kurs": "1.34",
-      "procent": 53.6,
-      "kwota": 80.0,
-      "przyrost": 0.0,
+      "mecz": "Dec 18, 16:00 Jordanian Cup Al Salt — Al Faisaly SC",
+      "typ": "2 LIVE",
+      "kurs": "2.36",
+      "procent": 64.9,
+      "kwota": 1679.0,
+      "przyrost": 1338.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 18, 14:50 Saudi U21 Elite League Al-Faisaly Harmah U21 — Al Feiha U21",
-      "typ": "1 LIVE",
-      "kurs": "4.3",
-      "procent": 50.6,
-      "kwota": 1575.0,
-      "przyrost": 592.0,
+      "mecz": "Dec 18, 15:00 Other Competitions Soccer 7th Wave FC — Koforidua Semper Fi FC",
+      "typ": "X LIVE",
+      "kurs": "1.2",
+      "procent": 58.2,
+      "kwota": 1242.0,
+      "przyrost": 1034.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 18, 16:00 Jordanian Cup Al Salt — Al Faisaly SC",
+      "typ": "U 2.5 LIVE",
+      "kurs": "3.1",
+      "procent": 55.3,
+      "kwota": 813.0,
+      "przyrost": 48.0,
       "alert": false
     }
   ]
