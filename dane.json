@@ -1,15 +1,15 @@
 {
-  "aktualizacja_utc": "2026-12-18 08:10",
-  "liczba_zdarzen": 32,
+  "aktualizacja_utc": "2026-12-18 08:57",
+  "liczba_zdarzen": 35,
   "zdarzenia": [
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 18, 14:45 Saudi Professional League Al-Taawoun Buraidah — Al Faisaly ( KSA )",
       "typ": "O 1.5",
-      "kurs": "1.31",
+      "kurs": "1.32",
       "procent": 99.9,
-      "kwota": 112.0,
-      "przyrost": 0.0,
+      "kwota": 154.0,
+      "przyrost": 42.0,
       "alert": false
     },
     {
@@ -18,8 +18,8 @@
       "typ": "2",
       "kurs": "3.7",
       "procent": 99.7,
-      "kwota": 280.0,
-      "przyrost": 0.0,
+      "kwota": 299.0,
+      "przyrost": 19.0,
       "alert": false
     },
     {
@@ -86,7 +86,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 18, 12:30 Egyptian 2nd Division El Mansurah — Proxy Work Club",
       "typ": "O 3.5",
-      "kurs": "6.0",
+      "kurs": "5.5",
       "procent": 98.1,
       "kwota": 132.0,
       "przyrost": 0.0,
@@ -126,7 +126,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 18, 12:15 Vietnamese V-League Viettel FC — Hoang Anh Gia Lai",
       "typ": "O 2.5",
-      "kurs": "1.98",
+      "kurs": "2.0",
       "procent": 97.7,
       "kwota": 249.0,
       "przyrost": 0.0,
@@ -136,7 +136,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 18, 12:30 Egyptian 2nd Division Baladeyet Al-Mahalla — El Seka Elhadeed",
       "typ": "O 3.5",
-      "kurs": "6.6",
+      "kurs": "6.8",
       "procent": 97.6,
       "kwota": 166.0,
       "przyrost": 0.0,
@@ -176,20 +176,20 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 18, 18:30 Malian Premiere Division FC Diarra — Derby Academie",
       "typ": "U 1.5",
-      "kurs": "1.33",
+      "kurs": "1.34",
       "procent": 97.2,
       "kwota": 364.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 18, 12:30 Egyptian 2nd Division Telecom Egypt SC — Delta United",
-      "typ": "U 1.5",
-      "kurs": "3.45",
-      "procent": 97.0,
-      "kwota": 643.0,
-      "przyrost": 0.0,
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 18, 12:30 Egyptian 2nd Division Baladeyet Al-Mahalla — El Seka Elhadeed",
+      "typ": "O 2.5",
+      "kurs": "3.05",
+      "procent": 96.8,
+      "kwota": 344.0,
+      "przyrost": 4.0,
       "alert": false
     },
     {
@@ -206,20 +206,10 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 18, 12:30 Egyptian 2nd Division Tersana SC — Ismaily",
       "typ": "U 1.5",
-      "kurs": "2.36",
+      "kurs": "2.34",
       "procent": 96.7,
       "kwota": 605.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 18, 12:30 Egyptian 2nd Division Baladeyet Al-Mahalla — El Seka Elhadeed",
-      "typ": "O 2.5",
-      "kurs": "3.0",
-      "procent": 96.7,
-      "kwota": 340.0,
-      "przyrost": 1.0,
       "alert": false
     },
     {
@@ -236,20 +226,10 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 18, 18:30 Swiss Challenge League FC Wil — Stade Lausanne-Ouchy",
       "typ": "O 2.5",
-      "kurs": "1.68",
+      "kurs": "1.7",
       "procent": 96.1,
       "kwota": 387.0,
-      "przyrost": 6.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 18, 08:30 Vietnamese V-League 2 Lam Dong — Thai Nguyen",
-      "typ": "O 2.5",
-      "kurs": "1.97",
-      "procent": 96.0,
-      "kwota": 321.0,
-      "przyrost": 1.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -273,12 +253,42 @@
       "alert": false
     },
     {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 18, 12:30 Egyptian 2nd Division Telecom Egypt SC — Delta United",
+      "typ": "U 1.5",
+      "kurs": "3.4",
+      "procent": 94.9,
+      "kwota": 648.0,
+      "przyrost": 5.0,
+      "alert": false
+    },
+    {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 18, 12:30 UAE U21 Al-Wasl U21 — Al-Sharjah U21",
       "typ": "1",
-      "kurs": "1.88",
-      "procent": 94.2,
+      "kurs": "1.9",
+      "procent": 94.0,
       "kwota": 1800.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 18, 13:00 Saudi Professional League Al-Khaleej Saihat — Al Draih",
+      "typ": "O 2.5",
+      "kurs": "1.64",
+      "procent": 93.7,
+      "kwota": 4598.0,
+      "przyrost": 3.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 18, 11:00 Vietnamese V-League 2 Binh Dinh — Xuan Thien Phu Tho",
+      "typ": "O 2.5",
+      "kurs": "1.88",
+      "procent": 93.5,
+      "kwota": 417.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -287,28 +297,8 @@
       "mecz": "Dec 19, 05:00 Japanese J League Nagoya — Hiroshima",
       "typ": "X",
       "kurs": "4.0",
-      "procent": 94.1,
+      "procent": 93.2,
       "kwota": 243.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 18, 13:00 Saudi Professional League Al-Khaleej Saihat — Al Draih",
-      "typ": "O 2.5",
-      "kurs": "1.61",
-      "procent": 93.7,
-      "kwota": 4595.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 18, 12:30 Egyptian 2nd Division Telecom Egypt SC — Delta United",
-      "typ": "O 2.5",
-      "kurs": "2.14",
-      "procent": 92.2,
-      "kwota": 252.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -316,9 +306,49 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 18, 12:30 Egyptian 2nd Division El Mansurah — Proxy Work Club",
       "typ": "O 2.5",
-      "kurs": "2.82",
-      "procent": 90.7,
-      "kwota": 275.0,
+      "kurs": "2.66",
+      "procent": 90.8,
+      "kwota": 279.0,
+      "przyrost": 4.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 18, 08:30 Indonesian Championship RANS Nusantara FC — Persis Solo",
+      "typ": "1 LIVE",
+      "kurs": "1.29",
+      "procent": 89.9,
+      "kwota": 1715.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 18, 08:30 Vietnamese V-League 2 Lam Dong — Thai Nguyen",
+      "typ": "2 LIVE",
+      "kurs": "1.76",
+      "procent": 89.3,
+      "kwota": 627.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 18, 08:30 Vietnamese V-League 2 Lam Dong — Thai Nguyen",
+      "typ": "O 2.5 LIVE",
+      "kurs": "3.3",
+      "procent": 83.5,
+      "kwota": 467.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 18, 08:30 Indonesian Championship RANS Nusantara FC — Persis Solo",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.3",
+      "procent": 79.9,
+      "kwota": 346.0,
       "przyrost": 0.0,
       "alert": false
     }
