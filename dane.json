@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-18 17:33",
-  "liczba_zdarzen": 19,
+  "aktualizacja_utc": "2026-12-18 18:11",
+  "liczba_zdarzen": 17,
   "zdarzenia": [
     {
       "rynek": "1X2 (Pre)",
@@ -14,19 +14,29 @@
     },
     {
       "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 18, 18:30 Malian Premiere Division FC Diarra — Derby Academie",
+      "mecz": "Dec 19, 04:00 Japanese J League Kyoto — Okayama",
       "typ": "U 3.5",
-      "kurs": "1.16",
-      "procent": 99.5,
-      "kwota": 102.0,
+      "kurs": "1.25",
+      "procent": 99.4,
+      "kwota": 129.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 19, 05:30 Japanese J League Nagasaki — Urawa",
+      "typ": "O 1.5",
+      "kurs": "1.23",
+      "procent": 98.5,
+      "kwota": 190.0,
+      "przyrost": 31.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 19, 06:00 Japanese J League Kashima — Tokyo-V",
       "typ": "U 3.5",
-      "kurs": "1.33",
+      "kurs": "1.34",
       "procent": 98.5,
       "kwota": 131.0,
       "przyrost": 0.0,
@@ -54,19 +64,9 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 19, 05:30 Japanese J League Nagasaki — Urawa",
-      "typ": "O 1.5",
-      "kurs": "1.26",
-      "procent": 98.2,
-      "kwota": 159.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 06:00 Japanese J League Kobe — Yokohama FM",
       "typ": "O 1.5",
-      "kurs": "1.25",
+      "kurs": "1.26",
       "procent": 98.1,
       "kwota": 205.0,
       "przyrost": 0.0,
@@ -93,12 +93,12 @@
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
+      "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 19, 04:00 Japanese J League Kyoto — Okayama",
-      "typ": "O 1.5",
-      "kurs": "1.39",
-      "procent": 97.9,
-      "kwota": 135.0,
+      "typ": "U 2.5",
+      "kurs": "1.71",
+      "procent": 97.5,
+      "kwota": 723.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -113,13 +113,13 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 19, 06:00 Japanese J League Kobe — Yokohama FM",
-      "typ": "O 2.5",
-      "kurs": "1.79",
-      "procent": 96.9,
-      "kwota": 367.0,
-      "przyrost": 0.0,
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 18, 18:30 Malian Premiere Division FC Diarra — Derby Academie",
+      "typ": "U 3.5",
+      "kurs": "1.16",
+      "procent": 97.0,
+      "kwota": 112.0,
+      "przyrost": 10.0,
       "alert": false
     },
     {
@@ -129,6 +129,16 @@
       "kurs": "1.61",
       "procent": 96.8,
       "kwota": 323.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 19, 06:00 Japanese J League Kobe — Yokohama FM",
+      "typ": "O 2.5",
+      "kurs": "1.77",
+      "procent": 93.9,
+      "kwota": 367.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -144,52 +154,22 @@
     },
     {
       "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 18, 18:30 Swiss Challenge League FC Wil — Stade Lausanne-Ouchy",
+      "mecz": "Dec 19, 05:30 Japanese J League Nagasaki — Urawa",
       "typ": "O 2.5",
-      "kurs": "1.69",
-      "procent": 90.6,
-      "kwota": 521.0,
-      "przyrost": 117.0,
+      "kurs": "1.68",
+      "procent": 88.7,
+      "kwota": 363.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 18, 16:00 Other Competitions Soccer Al Ain — Al-Sadd",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.63",
-      "procent": 76.4,
-      "kwota": 6319.0,
-      "przyrost": 3133.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 18, 16:00 Other Competitions Soccer Al Ain — Al-Sadd",
-      "typ": "1 LIVE",
-      "kurs": "2.82",
-      "procent": 69.8,
-      "kwota": 10959.0,
-      "przyrost": 1936.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 18, 16:00 Jordanian Cup Al Salt — Al Faisaly SC",
-      "typ": "O 2.5 LIVE",
-      "kurs": "2.1",
-      "procent": 68.7,
-      "kwota": 1958.0,
-      "przyrost": 1302.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 18, 16:00 Jordanian Cup Al Salt — Al Faisaly SC",
-      "typ": "2 LIVE",
-      "kurs": "3.4",
-      "procent": 55.5,
-      "kwota": 2007.0,
-      "przyrost": 328.0,
+      "typ": "U 2.5 LIVE",
+      "kurs": "2.24",
+      "procent": 67.4,
+      "kwota": 15540.0,
+      "przyrost": 13583.0,
       "alert": false
     }
   ]
