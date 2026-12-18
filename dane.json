@@ -1,15 +1,25 @@
 {
-  "aktualizacja_utc": "2026-12-18 19:34",
-  "liczba_zdarzen": 18,
+  "aktualizacja_utc": "2026-12-18 20:16",
+  "liczba_zdarzen": 20,
   "zdarzenia": [
     {
       "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 18, 18:30 Swiss Challenge League FC Wil — Stade Lausanne-Ouchy",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.24",
-      "procent": 87.3,
-      "kwota": 12051.0,
-      "przyrost": 10511.0,
+      "mecz": "Dec 18, 18:30 Malian Premiere Division FC Diarra — Derby Academie",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.02",
+      "procent": 99.5,
+      "kwota": 1596.0,
+      "przyrost": 1498.0,
+      "alert": true
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 18, 19:00 CAF Confederation Cup Belouizdad — AS Maniema Union",
+      "typ": "1 LIVE",
+      "kurs": "1.08",
+      "procent": 86.1,
+      "kwota": 16722.0,
+      "przyrost": 1299.0,
       "alert": true
     },
     {
@@ -83,6 +93,16 @@
       "alert": false
     },
     {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 19, 05:00 Japanese J League Mito — FC Tokyo",
+      "typ": "O 1.5",
+      "kurs": "1.32",
+      "procent": 98.1,
+      "kwota": 114.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 19, 04:00 Japanese J League Kyoto — Okayama",
       "typ": "U 2.5",
@@ -113,10 +133,20 @@
       "alert": false
     },
     {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 18, 20:00 Moroccan Botola Pro 1 FUS Rabat — DHJ El Jadida",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.42",
+      "procent": 94.9,
+      "kwota": 585.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 19, 06:00 Japanese J League Kobe — Yokohama FM",
       "typ": "O 2.5",
-      "kurs": "1.77",
+      "kurs": "1.78",
       "procent": 93.9,
       "kwota": 367.0,
       "przyrost": 0.0,
@@ -134,52 +164,42 @@
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 18, 18:30 Malian Premiere Division FC Diarra — Derby Academie",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.06",
-      "procent": 92.5,
-      "kwota": 98.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 18, 19:00 CAF Confederation Cup Belouizdad — AS Maniema Union",
-      "typ": "1 LIVE",
-      "kurs": "1.43",
-      "procent": 88.5,
-      "kwota": 15423.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
       "mecz": "Dec 18, 18:30 Swiss Challenge League FC Wil — Stade Lausanne-Ouchy",
-      "typ": "2 LIVE",
-      "kurs": "2.82",
-      "procent": 77.3,
-      "kwota": 12247.0,
-      "przyrost": 2664.0,
+      "typ": "O 2.5 LIVE",
+      "kurs": "3.75",
+      "procent": 73.4,
+      "kwota": 23874.0,
+      "przyrost": 11823.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 18, 19:00 CAF Confederation Cup Belouizdad — AS Maniema Union",
       "typ": "U 2.5 LIVE",
-      "kurs": "1.42",
-      "procent": 71.0,
-      "kwota": 2145.0,
-      "przyrost": 0.0,
+      "kurs": "1.56",
+      "procent": 69.7,
+      "kwota": 2507.0,
+      "przyrost": 362.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 18, 18:30 Swiss Challenge League FC Wil — Stade Lausanne-Ouchy",
+      "typ": "2 LIVE",
+      "kurs": "6.8",
+      "procent": 66.5,
+      "kwota": 14873.0,
+      "przyrost": 2626.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
       "mecz": "Dec 18, 18:30 Malian Premiere Division FC Diarra — Derby Academie",
       "typ": "X LIVE",
-      "kurs": "1.28",
-      "procent": 52.9,
-      "kwota": 106.0,
-      "przyrost": 70.0,
+      "kurs": "8.6",
+      "procent": 54.8,
+      "kwota": 166.0,
+      "przyrost": 60.0,
       "alert": false
     }
   ]
