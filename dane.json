@@ -1,16 +1,26 @@
 {
-  "aktualizacja_utc": "2026-12-18 01:39",
+  "aktualizacja_utc": "2026-12-18 02:22",
   "liczba_zdarzen": 32,
   "zdarzenia": [
     {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 18, 01:00 Costa Rican Ladies Primera Division Sporting CR (W) — Alajuelense (W)",
+      "typ": "1 LIVE",
+      "kurs": "1.5",
+      "procent": 92.1,
+      "kwota": 7501.0,
+      "przyrost": 7228.0,
+      "alert": true
+    },
+    {
       "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 18, 01:00 Salvadoran Liga Feminina Santa Tecla (W) — Alianza FC (W)",
+      "mecz": "Dec 18, 01:00 Costa Rican Ladies Primera Division Sporting CR (W) — Alajuelense (W)",
       "typ": "U 2.5 LIVE",
-      "kurs": "1.15",
-      "procent": 99.2,
-      "kwota": 220.0,
-      "przyrost": 0.0,
-      "alert": false
+      "kurs": "1.51",
+      "procent": 89.5,
+      "kwota": 4892.0,
+      "przyrost": 4452.0,
+      "alert": true
     },
     {
       "rynek": "O/U 2.5 (Pre)",
@@ -113,6 +123,16 @@
       "alert": false
     },
     {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 18, 01:00 Salvadoran Liga Feminina Santa Tecla (W) — Alianza FC (W)",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.14",
+      "procent": 97.9,
+      "kwota": 305.0,
+      "przyrost": 85.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 04:00 Japanese J League Kyoto — Okayama",
       "typ": "O 1.5",
@@ -126,17 +146,17 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 18, 12:15 Vietnamese V-League Viettel FC — Hoang Anh Gia Lai",
       "typ": "O 2.5",
-      "kurs": "1.9",
-      "procent": 97.6,
-      "kwota": 229.0,
-      "przyrost": 0.0,
+      "kurs": "1.91",
+      "procent": 97.7,
+      "kwota": 249.0,
+      "przyrost": 20.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 18, 12:30 Egyptian 2nd Division Baladeyet Al-Mahalla — El Seka Elhadeed",
       "typ": "O 3.5",
-      "kurs": "6.2",
+      "kurs": "6.4",
       "procent": 97.6,
       "kwota": 166.0,
       "przyrost": 0.0,
@@ -186,7 +206,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 18, 13:00 Jordanian Cup Hayy Al-Amir Hassan — Al Ramtha",
       "typ": "U 1.5",
-      "kurs": "7.0",
+      "kurs": "6.0",
       "procent": 97.2,
       "kwota": 197.0,
       "przyrost": 0.0,
@@ -203,16 +223,6 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 19, 17:00 Swiss Super League Lausanne — St Gallen",
-      "typ": "O 2.5",
-      "kurs": "1.64",
-      "procent": 96.8,
-      "kwota": 323.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 19, 05:00 Japanese J League Nagoya — Hiroshima",
       "typ": "X",
@@ -223,13 +233,23 @@
       "alert": false
     },
     {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 18, 12:30 Egyptian 2nd Division Tersana SC — Ismaily",
+      "typ": "U 1.5",
+      "kurs": "2.24",
+      "procent": 96.7,
+      "kwota": 605.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 18, 12:30 Egyptian 2nd Division Baladeyet Al-Mahalla — El Seka Elhadeed",
       "typ": "O 2.5",
-      "kurs": "2.92",
+      "kurs": "3.0",
       "procent": 96.7,
       "kwota": 339.0,
-      "przyrost": 2.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -296,30 +316,10 @@
       "rynek": "1X2 (LIVE)",
       "mecz": "Dec 18, 01:00 Salvadoran Liga Feminina Santa Tecla (W) — Alianza FC (W)",
       "typ": "1 LIVE",
-      "kurs": "2.36",
-      "procent": 73.2,
-      "kwota": 181.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 18, 01:00 Costa Rican Ladies Primera Division Sporting CR (W) — Alajuelense (W)",
-      "typ": "U 2.5 LIVE",
-      "kurs": "2.4",
-      "procent": 55.6,
-      "kwota": 440.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 18, 01:00 Costa Rican Ladies Primera Division Sporting CR (W) — Alajuelense (W)",
-      "typ": "2 LIVE",
-      "kurs": "4.4",
-      "procent": 52.5,
-      "kwota": 357.0,
-      "przyrost": 0.0,
+      "kurs": "3.7",
+      "procent": 66.8,
+      "kwota": 186.0,
+      "przyrost": 5.0,
       "alert": false
     }
   ]
