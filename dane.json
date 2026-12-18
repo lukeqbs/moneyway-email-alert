@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-18 04:35",
-  "liczba_zdarzen": 31,
+  "aktualizacja_utc": "2026-12-18 05:23",
+  "liczba_zdarzen": 32,
   "zdarzenia": [
     {
       "rynek": "O/U 1.5 (Pre)",
@@ -9,6 +9,16 @@
       "kurs": "1.31",
       "procent": 99.9,
       "kwota": 110.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 18, 04:30 Indian Mumbai Elite League GMSC — Mumbai Port Trust",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.18",
+      "procent": 99.3,
+      "kwota": 10007.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -56,19 +66,9 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 06:00 Japanese J League Kobe — Yokohama FM",
       "typ": "O 1.5",
-      "kurs": "1.26",
+      "kurs": "1.25",
       "procent": 98.1,
       "kwota": 205.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 19, 07:00 Japanese J League G-Osaka — FC Machida",
-      "typ": "O 1.5",
-      "kurs": "1.32",
-      "procent": 98.1,
-      "kwota": 164.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -80,16 +80,6 @@
       "procent": 98.1,
       "kwota": 160.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 18, 04:30 Indian Mumbai Elite League GMSC — Mumbai Port Trust",
-      "typ": "O 3.5",
-      "kurs": "1.33",
-      "procent": 98.1,
-      "kwota": 158.0,
-      "przyrost": 22.0,
       "alert": false
     },
     {
@@ -123,6 +113,16 @@
       "alert": false
     },
     {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 19, 04:00 Japanese J League Kyoto — Okayama",
+      "typ": "O 1.5",
+      "kurs": "1.39",
+      "procent": 97.9,
+      "kwota": 135.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 18, 12:15 Vietnamese V-League Viettel FC — Hoang Anh Gia Lai",
       "typ": "O 2.5",
@@ -136,7 +136,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 18, 12:30 Egyptian 2nd Division Baladeyet Al-Mahalla — El Seka Elhadeed",
       "typ": "O 3.5",
-      "kurs": "6.6",
+      "kurs": "6.4",
       "procent": 97.6,
       "kwota": 166.0,
       "przyrost": 0.0,
@@ -156,7 +156,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 05:00 Japanese J League Nagoya — Hiroshima",
       "typ": "O 1.5",
-      "kurs": "1.21",
+      "kurs": "1.22",
       "procent": 97.5,
       "kwota": 156.0,
       "przyrost": 0.0,
@@ -176,7 +176,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 18, 18:30 Malian Premiere Division FC Diarra — Derby Academie",
       "typ": "U 1.5",
-      "kurs": "1.28",
+      "kurs": "1.29",
       "procent": 97.2,
       "kwota": 364.0,
       "przyrost": 0.0,
@@ -186,7 +186,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 18, 13:00 Jordanian Cup Hayy Al-Amir Hassan — Al Ramtha",
       "typ": "U 1.5",
-      "kurs": "6.2",
+      "kurs": "6.8",
       "procent": 97.2,
       "kwota": 197.0,
       "przyrost": 0.0,
@@ -199,6 +199,16 @@
       "kurs": "3.4",
       "procent": 96.9,
       "kwota": 637.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 18, 04:30 Indian Mumbai Elite League GMSC — Mumbai Port Trust",
+      "typ": "1 LIVE",
+      "kurs": "1.06",
+      "procent": 96.8,
+      "kwota": 1559.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -226,7 +236,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 18, 12:30 Egyptian 2nd Division Tersana SC — Ismaily",
       "typ": "U 1.5",
-      "kurs": "2.28",
+      "kurs": "2.32",
       "procent": 96.7,
       "kwota": 605.0,
       "przyrost": 0.0,
@@ -293,23 +303,23 @@
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 18, 04:30 Indian Mumbai Elite League GMSC — Mumbai Port Trust",
-      "typ": "O 1.5",
-      "kurs": "1.05",
-      "procent": 93.4,
-      "kwota": 387.0,
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 18, 12:30 Egyptian 2nd Division El Mansurah — Proxy Work Club",
+      "typ": "O 2.5",
+      "kurs": "2.86",
+      "procent": 92.8,
+      "kwota": 273.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 18, 12:30 Egyptian 2nd Division El Mansurah — Proxy Work Club",
+      "mecz": "Dec 18, 12:30 Egyptian 2nd Division FC Masar — Al Nasr Cairo",
       "typ": "O 2.5",
-      "kurs": "2.84",
-      "procent": 92.8,
-      "kwota": 273.0,
-      "przyrost": 1.0,
+      "kurs": "2.76",
+      "procent": 89.8,
+      "kwota": 93.0,
+      "przyrost": 0.0,
       "alert": false
     }
   ]
