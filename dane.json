@@ -1,14 +1,14 @@
 {
-  "aktualizacja_utc": "2026-12-18 23:11",
-  "liczba_zdarzen": 14,
+  "aktualizacja_utc": "2026-12-18 23:38",
+  "liczba_zdarzen": 13,
   "zdarzenia": [
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 19, 05:30 Japanese J League Nagasaki — Urawa",
-      "typ": "O 1.5",
-      "kurs": "1.23",
-      "procent": 98.5,
-      "kwota": 190.0,
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 19, 16:00 South African Premier Division Amazulu — Kruger United FC",
+      "typ": "1",
+      "kurs": "1.83",
+      "procent": 100.0,
+      "kwota": 137.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -24,22 +24,22 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 19, 05:00 Japanese J League Mito — FC Tokyo",
-      "typ": "O 1.5",
-      "kurs": "1.31",
-      "procent": 98.3,
-      "kwota": 130.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 05:30 Japanese J League Fukuoka — Shimizu",
       "typ": "O 1.5",
       "kurs": "1.56",
       "procent": 98.3,
       "kwota": 129.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 19, 05:30 Japanese J League Fukuoka — Shimizu",
+      "typ": "O 2.5",
+      "kurs": "2.66",
+      "procent": 98.2,
+      "kwota": 316.0,
+      "przyrost": 20.0,
       "alert": false
     },
     {
@@ -60,16 +60,6 @@
       "procent": 98.2,
       "kwota": 215.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 19, 05:30 Japanese J League Fukuoka — Shimizu",
-      "typ": "O 2.5",
-      "kurs": "2.66",
-      "procent": 98.1,
-      "kwota": 296.0,
-      "przyrost": 3.0,
       "alert": false
     },
     {
@@ -114,22 +104,12 @@
     },
     {
       "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 19, 06:00 Japanese J League Kobe — Yokohama FM",
-      "typ": "O 2.5",
-      "kurs": "1.78",
-      "procent": 94.3,
-      "kwota": 427.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 19, 05:00 Japanese J League Mito — FC Tokyo",
       "typ": "O 2.5",
-      "kurs": "1.93",
-      "procent": 93.8,
-      "kwota": 138.0,
-      "przyrost": 0.0,
+      "kurs": "1.96",
+      "procent": 91.8,
+      "kwota": 199.0,
+      "przyrost": 61.0,
       "alert": false
     },
     {
@@ -137,8 +117,18 @@
       "mecz": "Dec 19, 04:00 Japanese J League Kyoto — Okayama",
       "typ": "U 2.5",
       "kurs": "1.72",
-      "procent": 92.5,
+      "procent": 91.2,
       "kwota": 984.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 19, 06:00 Japanese J League Kobe — Yokohama FM",
+      "typ": "O 2.5",
+      "kurs": "1.78",
+      "procent": 90.2,
+      "kwota": 427.0,
       "przyrost": 0.0,
       "alert": false
     }
