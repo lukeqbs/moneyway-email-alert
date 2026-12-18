@@ -1,27 +1,7 @@
 {
-  "aktualizacja_utc": "2026-12-18 22:41",
-  "liczba_zdarzen": 17,
+  "aktualizacja_utc": "2026-12-18 23:11",
+  "liczba_zdarzen": 14,
   "zdarzenia": [
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 19, 16:00 South African Premier Division Amazulu — Kruger United FC",
-      "typ": "1",
-      "kurs": "1.83",
-      "procent": 100.0,
-      "kwota": 137.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 19, 04:00 Japanese J League Kyoto — Okayama",
-      "typ": "U 3.5",
-      "kurs": "1.26",
-      "procent": 99.4,
-      "kwota": 142.0,
-      "przyrost": 4.0,
-      "alert": false
-    },
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 05:30 Japanese J League Nagasaki — Urawa",
@@ -49,7 +29,7 @@
       "kurs": "1.31",
       "procent": 98.3,
       "kwota": 130.0,
-      "przyrost": 16.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -87,28 +67,18 @@
       "mecz": "Dec 19, 05:30 Japanese J League Fukuoka — Shimizu",
       "typ": "O 2.5",
       "kurs": "2.66",
-      "procent": 98.0,
-      "kwota": 293.0,
-      "przyrost": 0.0,
+      "procent": 98.1,
+      "kwota": 296.0,
+      "przyrost": 3.0,
       "alert": false
     },
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 04:00 Japanese Football League Vonds Ichihara — Honda FC",
       "typ": "U 1.5",
-      "kurs": "3.9",
+      "kurs": "3.85",
       "procent": 97.6,
       "kwota": 184.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 19, 05:00 Japanese J League Nagoya — Hiroshima",
-      "typ": "O 1.5",
-      "kurs": "1.21",
-      "procent": 97.5,
-      "kwota": 156.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -139,7 +109,7 @@
       "kurs": "1.96",
       "procent": 94.7,
       "kwota": 601.0,
-      "przyrost": 2.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -149,7 +119,7 @@
       "kurs": "1.78",
       "procent": 94.3,
       "kwota": 427.0,
-      "przyrost": 60.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -159,7 +129,7 @@
       "kurs": "1.93",
       "procent": 93.8,
       "kwota": 138.0,
-      "przyrost": 43.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -169,7 +139,7 @@
       "kurs": "1.72",
       "procent": 92.5,
       "kwota": 984.0,
-      "przyrost": 77.0,
+      "przyrost": 0.0,
       "alert": false
     }
   ]
