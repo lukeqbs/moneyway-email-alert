@@ -1,7 +1,17 @@
 {
-  "aktualizacja_utc": "2026-12-17 23:53",
+  "aktualizacja_utc": "2026-12-18 00:31",
   "liczba_zdarzen": 29,
   "zdarzenia": [
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 19, 06:00 Japanese J League Kobe — Yokohama FM",
+      "typ": "O 2.5",
+      "kurs": "1.75",
+      "procent": 98.5,
+      "kwota": 366.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 19, 06:00 Japanese J League Kashima — Tokyo-V",
@@ -63,6 +73,16 @@
       "alert": false
     },
     {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 18, 12:30 Egyptian 2nd Division El Mansurah — Proxy Work Club",
+      "typ": "O 3.5",
+      "kurs": "5.8",
+      "procent": 98.1,
+      "kwota": 132.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 05:30 Japanese J League Fukuoka — Shimizu",
       "typ": "O 1.5",
@@ -96,7 +116,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 18, 12:15 Vietnamese V-League Viettel FC — Hoang Anh Gia Lai",
       "typ": "O 2.5",
-      "kurs": "1.85",
+      "kurs": "1.86",
       "procent": 97.6,
       "kwota": 229.0,
       "przyrost": 0.0,
@@ -203,16 +223,6 @@
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 18, 01:00 Costa Rican Ladies Primera Division Sporting CR (W) — Alajuelense (W)",
-      "typ": "O 1.5",
-      "kurs": "1.2",
-      "procent": 96.7,
-      "kwota": 359.0,
-      "przyrost": 25.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 18, 12:30 Egyptian 2nd Division Baladeyet Al-Mahalla — El Seka Elhadeed",
       "typ": "O 2.5",
@@ -233,22 +243,12 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 18, 01:00 Salvadoran Liga Feminina Santa Tecla (W) — Alianza FC (W)",
-      "typ": "1",
-      "kurs": "2.04",
-      "procent": 96.4,
-      "kwota": 157.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 18, 12:30 Egyptian 2nd Division Telecom Egypt SC — Delta United",
-      "typ": "O 3.5",
-      "kurs": "3.75",
-      "procent": 96.3,
-      "kwota": 150.0,
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 18, 01:00 Costa Rican Ladies Primera Division Sporting CR (W) — Alajuelense (W)",
+      "typ": "O 1.5",
+      "kurs": "1.2",
+      "procent": 96.6,
+      "kwota": 359.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -263,13 +263,23 @@
       "alert": false
     },
     {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 18, 15:00 Bahraini King's Cup Sitra — Bahrain SC",
+      "typ": "U 1.5",
+      "kurs": "4.4",
+      "procent": 95.8,
+      "kwota": 272.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 18, 12:30 Egyptian 2nd Division Telecom Egypt SC — Delta United",
       "typ": "O 2.5",
       "kurs": "2.1",
       "procent": 93.5,
       "kwota": 247.0,
-      "przyrost": 1.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -279,16 +289,6 @@
       "kurs": "2.72",
       "procent": 92.8,
       "kwota": 271.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 19, 05:30 Japanese J League Nagasaki — Urawa",
-      "typ": "X",
-      "kurs": "4.0",
-      "procent": 91.0,
-      "kwota": 308.0,
       "przyrost": 0.0,
       "alert": false
     }
