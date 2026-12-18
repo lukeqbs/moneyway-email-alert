@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-18 18:11",
-  "liczba_zdarzen": 17,
+  "aktualizacja_utc": "2026-12-18 18:54",
+  "liczba_zdarzen": 16,
   "zdarzenia": [
     {
       "rynek": "1X2 (Pre)",
@@ -29,14 +29,14 @@
       "kurs": "1.23",
       "procent": 98.5,
       "kwota": 190.0,
-      "przyrost": 31.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 19, 06:00 Japanese J League Kashima — Tokyo-V",
       "typ": "U 3.5",
-      "kurs": "1.34",
+      "kurs": "1.33",
       "procent": 98.5,
       "kwota": 131.0,
       "przyrost": 0.0,
@@ -97,36 +97,16 @@
       "mecz": "Dec 19, 04:00 Japanese J League Kyoto — Okayama",
       "typ": "U 2.5",
       "kurs": "1.71",
-      "procent": 97.5,
-      "kwota": 723.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 19, 05:00 Japanese J League Nagoya — Hiroshima",
-      "typ": "O 1.5",
-      "kurs": "1.21",
-      "procent": 97.5,
-      "kwota": 156.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 18, 18:30 Malian Premiere Division FC Diarra — Derby Academie",
-      "typ": "U 3.5",
-      "kurs": "1.16",
-      "procent": 97.0,
-      "kwota": 112.0,
-      "przyrost": 10.0,
+      "procent": 97.6,
+      "kwota": 731.0,
+      "przyrost": 8.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 19, 17:00 Swiss Super League Lausanne — St Gallen",
       "typ": "O 2.5",
-      "kurs": "1.61",
+      "kurs": "1.56",
       "procent": 96.8,
       "kwota": 323.0,
       "przyrost": 0.0,
@@ -146,30 +126,40 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 19, 05:00 Japanese J League Mito — FC Tokyo",
       "typ": "O 2.5",
-      "kurs": "1.95",
+      "kurs": "1.96",
       "procent": 93.8,
       "kwota": 95.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 19, 05:30 Japanese J League Nagasaki — Urawa",
-      "typ": "O 2.5",
-      "kurs": "1.68",
-      "procent": 88.7,
-      "kwota": 363.0,
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 18, 18:30 Swiss Challenge League FC Wil — Stade Lausanne-Ouchy",
+      "typ": "2 LIVE",
+      "kurs": "2.76",
+      "procent": 82.1,
+      "kwota": 9583.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 18, 16:00 Other Competitions Soccer Al Ain — Al-Sadd",
-      "typ": "U 2.5 LIVE",
-      "kurs": "2.24",
-      "procent": 67.4,
-      "kwota": 15540.0,
-      "przyrost": 13583.0,
+      "mecz": "Dec 18, 18:30 Swiss Challenge League FC Wil — Stade Lausanne-Ouchy",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.09",
+      "procent": 56.5,
+      "kwota": 1540.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 18, 18:30 Malian Premiere Division FC Diarra — Derby Academie",
+      "typ": "1 LIVE",
+      "kurs": "2.38",
+      "procent": 56.5,
+      "kwota": 61.0,
+      "przyrost": 0.0,
       "alert": false
     }
   ]
