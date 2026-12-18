@@ -1,57 +1,7 @@
 {
-  "aktualizacja_utc": "2026-12-18 21:00",
-  "liczba_zdarzen": 18,
+  "aktualizacja_utc": "2026-12-18 21:30",
+  "liczba_zdarzen": 13,
   "zdarzenia": [
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 18, 19:00 CAF Confederation Cup Belouizdad — AS Maniema Union",
-      "typ": "1 LIVE",
-      "kurs": "1.56",
-      "procent": 87.8,
-      "kwota": 21479.0,
-      "przyrost": 4757.0,
-      "alert": true
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 18, 20:00 Moroccan Botola Pro 1 FUS Rabat — DHJ El Jadida",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.09",
-      "procent": 86.2,
-      "kwota": 1724.0,
-      "przyrost": 1139.0,
-      "alert": true
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 19, 16:00 South African Premier Division Amazulu — Kruger United FC",
-      "typ": "1",
-      "kurs": "1.83",
-      "procent": 100.0,
-      "kwota": 137.0,
-      "przyrost": 1.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 19, 07:00 Japanese J League G-Osaka — FC Machida",
-      "typ": "O 2.5",
-      "kurs": "1.96",
-      "procent": 99.8,
-      "kwota": 564.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 19, 04:00 Japanese J League Kyoto — Okayama",
-      "typ": "U 3.5",
-      "kurs": "1.25",
-      "procent": 99.4,
-      "kwota": 138.0,
-      "przyrost": 9.0,
-      "alert": false
-    },
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 05:30 Japanese J League Nagasaki — Urawa",
@@ -87,16 +37,16 @@
       "mecz": "Dec 19, 06:00 Japanese J League Kobe — Yokohama FM",
       "typ": "O 1.5",
       "kurs": "1.26",
-      "procent": 98.1,
-      "kwota": 205.0,
-      "przyrost": 0.0,
+      "procent": 98.2,
+      "kwota": 215.0,
+      "przyrost": 10.0,
       "alert": false
     },
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 05:30 Japanese J League Fukuoka — Shimizu",
       "typ": "O 1.5",
-      "kurs": "1.56",
+      "kurs": "1.54",
       "procent": 98.1,
       "kwota": 119.0,
       "przyrost": 0.0,
@@ -137,9 +87,19 @@
       "mecz": "Dec 19, 04:00 Japanese J League Kyoto — Okayama",
       "typ": "U 2.5",
       "kurs": "1.71",
-      "procent": 96.5,
-      "kwota": 890.0,
-      "przyrost": 159.0,
+      "procent": 96.6,
+      "kwota": 907.0,
+      "przyrost": 17.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 19, 07:00 Japanese J League G-Osaka — FC Machida",
+      "typ": "O 2.5",
+      "kurs": "1.96",
+      "procent": 94.7,
+      "kwota": 599.0,
+      "przyrost": 35.0,
       "alert": false
     },
     {
@@ -156,30 +116,20 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 19, 05:00 Japanese J League Mito — FC Tokyo",
       "typ": "O 2.5",
-      "kurs": "1.95",
+      "kurs": "1.94",
       "procent": 93.8,
       "kwota": 95.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 19, 05:30 Japanese J League Nagasaki — Urawa",
-      "typ": "O 2.5",
-      "kurs": "1.7",
-      "procent": 88.6,
-      "kwota": 363.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 18, 19:00 CAF Confederation Cup Belouizdad — AS Maniema Union",
+      "mecz": "Dec 18, 20:00 Moroccan Botola Pro 1 FUS Rabat — DHJ El Jadida",
       "typ": "U 2.5 LIVE",
-      "kurs": "1.23",
-      "procent": 68.8,
-      "kwota": 3239.0,
-      "przyrost": 732.0,
+      "kurs": "2.1",
+      "procent": 86.1,
+      "kwota": 2227.0,
+      "przyrost": 503.0,
       "alert": false
     }
   ]
