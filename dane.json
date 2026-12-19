@@ -1,24 +1,24 @@
 {
-  "aktualizacja_utc": "2026-12-19 01:01",
-  "liczba_zdarzen": 14,
+  "aktualizacja_utc": "2026-12-19 01:58",
+  "liczba_zdarzen": 13,
   "zdarzenia": [
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 19, 16:00 South African Premier Division Amazulu — Kruger United FC",
-      "typ": "1",
-      "kurs": "1.83",
-      "procent": 100.0,
-      "kwota": 137.0,
-      "przyrost": 0.0,
-      "alert": false
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 19, 00:00 Other Competitions Soccer Defence Force FC — Club Sando",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.87",
+      "procent": 87.6,
+      "kwota": 5283.0,
+      "przyrost": 4657.0,
+      "alert": true
     },
     {
       "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 19, 06:00 Japanese J League Kashima — Tokyo-V",
+      "mecz": "Dec 19, 07:00 Japanese J League G-Osaka — FC Machida",
       "typ": "U 3.5",
-      "kurs": "1.33",
-      "procent": 98.5,
-      "kwota": 131.0,
+      "kurs": "1.36",
+      "procent": 99.4,
+      "kwota": 129.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -34,31 +34,31 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 19, 05:30 Japanese J League Fukuoka — Shimizu",
-      "typ": "O 1.5",
-      "kurs": "1.56",
-      "procent": 98.0,
-      "kwota": 212.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 04:00 Japanese Football League Vonds Ichihara — Honda FC",
       "typ": "U 1.5",
       "kurs": "3.8",
       "procent": 97.6,
       "kwota": 188.0,
-      "przyrost": 4.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 19, 13:30 South African Premier Division Sekhukhune United — Golden Arrows",
       "typ": "X",
-      "kurs": "2.92",
+      "kurs": "2.96",
       "procent": 97.2,
       "kwota": 199.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 20, 01:00 Nicaraguan Primera Division Managua FC — Real Esteli FC",
+      "typ": "U 1.5",
+      "kurs": "2.96",
+      "procent": 97.2,
+      "kwota": 184.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -86,7 +86,7 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 19, 07:00 Japanese J League G-Osaka — FC Machida",
       "typ": "O 2.5",
-      "kurs": "2.02",
+      "kurs": "2.04",
       "procent": 93.1,
       "kwota": 620.0,
       "przyrost": 0.0,
@@ -96,10 +96,10 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 19, 05:00 Japanese J League Mito — FC Tokyo",
       "typ": "O 2.5",
-      "kurs": "1.96",
+      "kurs": "1.97",
       "procent": 91.9,
       "kwota": 203.0,
-      "przyrost": 1.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -107,9 +107,19 @@
       "mecz": "Dec 19, 06:00 Japanese J League Kobe — Yokohama FM",
       "typ": "O 2.5",
       "kurs": "1.78",
-      "procent": 90.2,
-      "kwota": 429.0,
-      "przyrost": 2.0,
+      "procent": 90.5,
+      "kwota": 442.0,
+      "przyrost": 13.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 19, 00:00 Other Competitions Soccer Defence Force FC — Club Sando",
+      "typ": "X LIVE",
+      "kurs": "1.25",
+      "procent": 75.8,
+      "kwota": 6102.0,
+      "przyrost": 5808.0,
       "alert": false
     },
     {
@@ -117,28 +127,8 @@
       "mecz": "Dec 19, 05:00 Japanese J League Mito — FC Tokyo",
       "typ": "X HT",
       "kurs": "2.5",
-      "procent": 76.5,
+      "procent": 67.0,
       "kwota": 98.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 19, 00:00 Other Competitions Soccer Defence Force FC — Club Sando",
-      "typ": "1 LIVE",
-      "kurs": "2.56",
-      "procent": 62.5,
-      "kwota": 841.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 19, 00:00 Other Competitions Soccer Defence Force FC — Club Sando",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.16",
-      "procent": 59.1,
-      "kwota": 626.0,
       "przyrost": 0.0,
       "alert": false
     }
