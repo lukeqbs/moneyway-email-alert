@@ -1,15 +1,35 @@
 {
-  "aktualizacja_utc": "2026-12-19 08:11",
-  "liczba_zdarzen": 13,
+  "aktualizacja_utc": "2026-12-19 08:47",
+  "liczba_zdarzen": 11,
   "zdarzenia": [
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 19, 07:00 Japanese J League G-Osaka — FC Machida",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.63",
+      "procent": 87.8,
+      "kwota": 56090.0,
+      "przyrost": 20739.0,
+      "alert": true
+    },
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 12:30 Thai League 2 Mahasarakham Sam Bai Tao FC — Esan Pattaya",
       "typ": "O 1.5",
-      "kurs": "1.33",
+      "kurs": "1.32",
       "procent": 98.2,
       "kwota": 272.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 19, 11:30 Thai League 1 Chiangrai Utd — Rasi Salai United FC",
+      "typ": "1",
+      "kurs": "1.25",
+      "procent": 97.6,
+      "kwota": 609.0,
+      "przyrost": 124.0,
       "alert": false
     },
     {
@@ -44,32 +64,22 @@
     },
     {
       "rynek": "1X2 (Pre)",
-      "mecz": "Dec 19, 11:30 Thai League 1 Chiangrai Utd — Rasi Salai United FC",
-      "typ": "1",
-      "kurs": "1.28",
-      "procent": 97.0,
-      "kwota": 485.0,
-      "przyrost": 170.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 19, 16:00 CAF Confederation Cup Durban City — Al Ahli Tripoli",
-      "typ": "2",
-      "kurs": "1.44",
-      "procent": 91.5,
-      "kwota": 112.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
       "mecz": "Dec 19, 23:00 Colombian Cup Once Caldas — America de Cali S.A",
       "typ": "1",
-      "kurs": "1.75",
-      "procent": 91.0,
-      "kwota": 1591.0,
-      "przyrost": 0.0,
+      "kurs": "1.8",
+      "procent": 93.3,
+      "kwota": 2334.0,
+      "przyrost": 743.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 19, 12:00 Thai League 1 Sisaket United — Sukhothai",
+      "typ": "1",
+      "kurs": "1.96",
+      "procent": 91.2,
+      "kwota": 355.0,
+      "przyrost": 68.0,
       "alert": false
     },
     {
@@ -77,59 +87,29 @@
       "mecz": "Dec 19, 16:00 South African Premier Division Amazulu — Kruger United FC",
       "typ": "1",
       "kurs": "1.87",
-      "procent": 90.4,
-      "kwota": 235.0,
-      "przyrost": 0.0,
+      "procent": 90.6,
+      "kwota": 240.0,
+      "przyrost": 5.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 19, 12:00 Thai League 1 Sisaket United — Sukhothai",
-      "typ": "1",
-      "kurs": "1.98",
-      "procent": 89.3,
-      "kwota": 287.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 19, 07:00 Japanese J League G-Osaka — FC Machida",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.17",
-      "procent": 83.7,
-      "kwota": 35351.0,
-      "przyrost": 24199.0,
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 19, 07:00 Japanese J League Kawasaki — Kashiwa",
+      "typ": "1 LIVE",
+      "kurs": "2.94",
+      "procent": 62.0,
+      "kwota": 65496.0,
+      "przyrost": 49696.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
       "mecz": "Dec 19, 07:00 Japanese J League G-Osaka — FC Machida",
       "typ": "2 LIVE",
-      "kurs": "2.66",
-      "procent": 65.5,
-      "kwota": 31447.0,
-      "przyrost": 4297.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 19, 07:00 Japanese J League Kawasaki — Kashiwa",
-      "typ": "2 LIVE",
-      "kurs": "6.2",
-      "procent": 60.5,
-      "kwota": 32327.0,
-      "przyrost": 11743.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 19, 07:00 Japanese J League Kawasaki — Kashiwa",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.82",
-      "procent": 59.9,
-      "kwota": 42411.0,
-      "przyrost": 5987.0,
+      "kurs": "6.8",
+      "procent": 51.6,
+      "kwota": 40552.0,
+      "przyrost": 9105.0,
       "alert": false
     }
   ]
