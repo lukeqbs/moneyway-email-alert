@@ -1,15 +1,15 @@
 {
-  "aktualizacja_utc": "2026-12-19 14:56",
-  "liczba_zdarzen": 24,
+  "aktualizacja_utc": "2026-12-19 15:24",
+  "liczba_zdarzen": 21,
   "zdarzenia": [
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 19, 13:00 Qatari Stars Cup Al Bidda — Al Sailiya",
-      "typ": "1 LIVE",
-      "kurs": "1.16",
-      "procent": 90.6,
-      "kwota": 4557.0,
-      "przyrost": 2397.0,
+      "mecz": "Dec 19, 13:30 South African Premier Division Sekhukhune United — Golden Arrows",
+      "typ": "2 LIVE",
+      "kurs": "1.19",
+      "procent": 91.6,
+      "kwota": 17606.0,
+      "przyrost": 17300.0,
       "alert": true
     },
     {
@@ -36,7 +36,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 20, 11:00 Thai League 1 Buriram Utd — Lamphun Warrior",
       "typ": "U 1.5",
-      "kurs": "5.3",
+      "kurs": "5.6",
       "procent": 97.2,
       "kwota": 217.0,
       "przyrost": 0.0,
@@ -46,7 +46,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 20, 01:00 Nicaraguan Primera Division Managua FC — Real Esteli FC",
       "typ": "U 1.5",
-      "kurs": "3.25",
+      "kurs": "3.35",
       "procent": 97.2,
       "kwota": 184.0,
       "przyrost": 0.0,
@@ -73,6 +73,46 @@
       "alert": false
     },
     {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 20, 12:00 Thai League 2 Muangthong Utd — Kasetsart FC",
+      "typ": "U 1.5",
+      "kurs": "4.7",
+      "procent": 97.2,
+      "kwota": 134.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 19, 17:00 Jordanian Cup Al Hussein — Al Buqaa",
+      "typ": "U 1.5",
+      "kurs": "6.4",
+      "procent": 97.1,
+      "kwota": 381.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 20, 05:00 Japanese Football League Azul Claro Numazu — Iwate Grulla Morioka",
+      "typ": "U 1.5",
+      "kurs": "4.7",
+      "procent": 97.1,
+      "kwota": 294.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 19, 22:30 Aruban Division di Honor SV Sporting Aruba — SV La Fama",
+      "typ": "U 1.5",
+      "kurs": "1.4",
+      "procent": 97.1,
+      "kwota": 241.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 20, 12:00 Thai League 1 Ratchaburi — Pattani FC",
       "typ": "2 HT",
@@ -80,16 +120,6 @@
       "procent": 96.5,
       "kwota": 387.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 19, 23:00 Colombian Cup Once Caldas — America de Cali S.A",
-      "typ": "1",
-      "kurs": "1.78",
-      "procent": 92.9,
-      "kwota": 2674.0,
-      "przyrost": 9.0,
       "alert": false
     },
     {
@@ -103,23 +133,13 @@
       "alert": false
     },
     {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 19, 16:00 CAF Confederation Cup Durban City — Al Ahli Tripoli",
-      "typ": "2 HT",
-      "kurs": "1.85",
-      "procent": 88.0,
-      "kwota": 175.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 19, 13:00 Qatari Stars Cup Al-Duhail SC — Al Markhiya",
-      "typ": "O 2.5 LIVE",
-      "kurs": "3.65",
-      "procent": 86.8,
-      "kwota": 2192.0,
-      "przyrost": 277.0,
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 19, 23:00 Colombian Cup Once Caldas — America de Cali S.A",
+      "typ": "1",
+      "kurs": "1.81",
+      "procent": 90.2,
+      "kwota": 2908.0,
+      "przyrost": 234.0,
       "alert": false
     },
     {
@@ -127,119 +147,69 @@
       "mecz": "Dec 19, 15:30 Qatari Stars Cup Al-Wakra — Al Khor",
       "typ": "1 HT",
       "kurs": "2.36",
+      "procent": 86.8,
+      "kwota": 2297.0,
+      "przyrost": 301.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 19, 16:00 CAF Confederation Cup Durban City — Al Ahli Tripoli",
+      "typ": "2 HT",
+      "kurs": "1.88",
       "procent": 86.1,
-      "kwota": 1996.0,
-      "przyrost": 533.0,
+      "kwota": 257.0,
+      "przyrost": 82.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 19, 16:00 CAF Confederation Cup Durban City — Al Ahli Tripoli",
       "typ": "U 3.5",
-      "kurs": "1.34",
+      "kurs": "1.31",
       "procent": 84.8,
       "kwota": 318.0,
-      "przyrost": 26.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 19, 13:00 Jordanian Cup Al Wehdat — Etihad Al Ramtha",
-      "typ": "1 LIVE",
-      "kurs": "1.01",
-      "procent": 84.1,
-      "kwota": 2702.0,
-      "przyrost": 886.0,
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 19, 17:00 Swiss Super League Lausanne — St Gallen",
+      "typ": "O 2.5",
+      "kurs": "1.53",
+      "procent": 83.9,
+      "kwota": 731.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 19, 23:00 Colombian Cup Once Caldas — America de Cali S.A",
       "typ": "1 HT",
-      "kurs": "2.6",
+      "kurs": "2.62",
       "procent": 82.9,
       "kwota": 180.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 19, 13:30 South African Premier Division Marumo Gallants FC — Kaizer Chiefs",
-      "typ": "2 LIVE",
-      "kurs": "1.95",
-      "procent": 71.8,
-      "kwota": 3122.0,
-      "przyrost": 2619.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 19, 13:30 South African Premier Division Sekhukhune United — Golden Arrows",
-      "typ": "X LIVE",
-      "kurs": "3.7",
-      "procent": 69.7,
-      "kwota": 891.0,
-      "przyrost": 14.0,
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 19, 16:00 CAF Confederation Cup Primeiro De Agosto — ASKO Kara",
+      "typ": "U 2.5",
+      "kurs": "1.69",
+      "procent": 77.8,
+      "kwota": 121.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 19, 13:30 South African Premier Division Marumo Gallants FC — Kaizer Chiefs",
       "typ": "U 2.5 LIVE",
-      "kurs": "1.05",
-      "procent": 68.8,
-      "kwota": 930.0,
-      "przyrost": 582.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 19, 13:00 CAF Confederation Cup Red Arrows — Singida Black Stars SC",
-      "typ": "O 2.5 LIVE",
-      "kurs": "5.3",
-      "procent": 64.8,
-      "kwota": 1874.0,
-      "przyrost": 1436.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 19, 13:00 Qatari Stars Cup Al-Duhail SC — Al Markhiya",
-      "typ": "2 LIVE",
-      "kurs": "5.9",
-      "procent": 64.1,
-      "kwota": 13765.0,
-      "przyrost": 1715.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 19, 13:30 South African Premier Division Sekhukhune United — Golden Arrows",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.28",
-      "procent": 58.1,
-      "kwota": 834.0,
-      "przyrost": 173.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 19, 13:00 CAF Confederation Cup Red Arrows — Singida Black Stars SC",
-      "typ": "1 LIVE",
-      "kurs": "6.0",
-      "procent": 55.7,
-      "kwota": 5078.0,
-      "przyrost": 793.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 19, 13:00 Qatari Stars Cup Al Bidda — Al Sailiya",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.05",
-      "procent": 55.0,
-      "kwota": 2055.0,
-      "przyrost": 1150.0,
+      "kurs": "1.48",
+      "procent": 70.1,
+      "kwota": 1348.0,
+      "przyrost": 418.0,
       "alert": false
     }
   ]
