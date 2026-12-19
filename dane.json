@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-19 16:25",
-  "liczba_zdarzen": 22,
+  "aktualizacja_utc": "2026-12-19 17:00",
+  "liczba_zdarzen": 23,
   "zdarzenia": [
     {
       "rynek": "O/U 1.5 (Pre)",
@@ -9,16 +9,6 @@
       "kurs": "1.1",
       "procent": 98.1,
       "kwota": 279.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 20, 04:00 Japanese Football League FC Tiamo Hirakata — ReinMeer Aomori",
-      "typ": "U 1.5",
-      "kurs": "5.7",
-      "procent": 97.2,
-      "kwota": 327.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -86,10 +76,10 @@
       "rynek": "1X2 (LIVE)",
       "mecz": "Dec 19, 16:00 CAF Confederation Cup Primeiro De Agosto — ASKO Kara",
       "typ": "1 LIVE",
-      "kurs": "1.47",
-      "procent": 95.7,
-      "kwota": 1428.0,
-      "przyrost": 0.0,
+      "kurs": "1.7",
+      "procent": 92.1,
+      "kwota": 1660.0,
+      "przyrost": 232.0,
       "alert": false
     },
     {
@@ -114,7 +104,7 @@
     },
     {
       "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 19, 16:00 South African Premier Division Amazulu — Kruger United FC",
+      "mecz": "Dec 19, 16:30 South African Premier Division Amazulu — Kruger United FC",
       "typ": "X HT",
       "kurs": "1.03",
       "procent": 86.9,
@@ -123,13 +113,13 @@
       "alert": false
     },
     {
-      "rynek": "O/U 3.5 (Pre)",
+      "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 19, 19:00 CAF Confederation Cup Durban City — Al Ahli Tripoli",
-      "typ": "U 3.5",
-      "kurs": "1.32",
+      "typ": "2 HT",
+      "kurs": "1.71",
       "procent": 86.8,
-      "kwota": 396.0,
-      "przyrost": 28.0,
+      "kwota": 1251.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -138,18 +128,18 @@
       "typ": "2",
       "kurs": "1.29",
       "procent": 85.7,
-      "kwota": 1728.0,
-      "przyrost": 59.0,
+      "kwota": 1729.0,
+      "przyrost": 1.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
       "mecz": "Dec 19, 15:30 Qatari Stars Cup Al-Wakra — Al Khor",
       "typ": "1 LIVE",
-      "kurs": "1.37",
-      "procent": 84.3,
-      "kwota": 3621.0,
-      "przyrost": 0.0,
+      "kurs": "1.36",
+      "procent": 84.8,
+      "kwota": 4773.0,
+      "przyrost": 1152.0,
       "alert": false
     },
     {
@@ -167,28 +157,28 @@
       "mecz": "Dec 19, 17:00 Swiss Super League Lausanne — St Gallen",
       "typ": "O 2.5",
       "kurs": "1.48",
-      "procent": 80.5,
-      "kwota": 966.0,
-      "przyrost": 73.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 19, 16:00 South African Premier Division Amazulu — Kruger United FC",
-      "typ": "U 3.5",
-      "kurs": "1.25",
-      "procent": 76.6,
-      "kwota": 137.0,
-      "przyrost": 71.0,
+      "procent": 81.2,
+      "kwota": 1370.0,
+      "przyrost": 404.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 19, 16:00 Saudi Super Cup Al-Quadisiya (KSA) — Al Ahli",
+      "mecz": "Dec 19, 16:00 Moroccan Botola Pro 1 IRT Tanger — Union de Touarga",
       "typ": "O 2.5 LIVE",
-      "kurs": "1.86",
-      "procent": 66.1,
-      "kwota": 764.0,
+      "kurs": "10.0",
+      "procent": 80.3,
+      "kwota": 547.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 19, 16:30 South African Premier Division Amazulu — Kruger United FC",
+      "typ": "U 3.5",
+      "kurs": "1.08",
+      "procent": 76.6,
+      "kwota": 137.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -196,30 +186,50 @@
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 19, 17:00 Jordanian Cup Al Hussein — Al Buqaa",
       "typ": "O 2.5 LIVE",
-      "kurs": "1.22",
-      "procent": 66.0,
-      "kwota": 83.0,
+      "kurs": "1.72",
+      "procent": 68.0,
+      "kwota": 91.0,
+      "przyrost": 8.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 19, 16:00 Saudi Super Cup Al-Quadisiya (KSA) — Al Ahli",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.79",
+      "procent": 64.9,
+      "kwota": 1426.0,
+      "przyrost": 662.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 19, 15:30 Qatari Stars Cup Al-Wakra — Al Khor",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.51",
+      "procent": 64.0,
+      "kwota": 469.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 19, 16:00 CAF Confederation Cup Primeiro De Agosto — ASKO Kara",
-      "typ": "O 2.5 LIVE",
-      "kurs": "2.9",
-      "procent": 64.7,
-      "kwota": 911.0,
-      "przyrost": 0.0,
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.15",
+      "procent": 59.5,
+      "kwota": 1346.0,
+      "przyrost": 848.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 19, 17:00 Swiss Super League Lausanne — St Gallen",
       "typ": "O 3.5",
-      "kurs": "2.22",
-      "procent": 58.9,
-      "kwota": 505.0,
-      "przyrost": 0.0,
+      "kurs": "2.18",
+      "procent": 57.2,
+      "kwota": 824.0,
+      "przyrost": 319.0,
       "alert": false
     }
   ]
