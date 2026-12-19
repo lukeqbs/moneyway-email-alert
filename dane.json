@@ -1,24 +1,24 @@
 {
-  "aktualizacja_utc": "2026-12-19 08:47",
-  "liczba_zdarzen": 11,
+  "aktualizacja_utc": "2026-12-19 09:26",
+  "liczba_zdarzen": 9,
   "zdarzenia": [
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 19, 07:00 Japanese J League G-Osaka — FC Machida",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.63",
-      "procent": 87.8,
-      "kwota": 56090.0,
-      "przyrost": 20739.0,
-      "alert": true
-    },
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 12:30 Thai League 2 Mahasarakham Sam Bai Tao FC — Esan Pattaya",
       "typ": "O 1.5",
-      "kurs": "1.32",
+      "kurs": "1.3",
       "procent": 98.2,
       "kwota": 272.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 19, 13:00 Jordanian Cup Al Wehdat — Etihad Al Ramtha",
+      "typ": "O 3.5",
+      "kurs": "2.9",
+      "procent": 98.1,
+      "kwota": 100.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -26,30 +26,20 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 19, 11:30 Thai League 1 Chiangrai Utd — Rasi Salai United FC",
       "typ": "1",
-      "kurs": "1.25",
+      "kurs": "1.24",
       "procent": 97.6,
       "kwota": 609.0,
-      "przyrost": 124.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 20, 04:00 Japanese Football League FC Tiamo Hirakata — ReinMeer Aomori",
       "typ": "U 1.5",
-      "kurs": "5.9",
+      "kurs": "5.7",
       "procent": 97.2,
-      "kwota": 325.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 19, 16:00 Saudi Super Cup Al-Quadisiya (KSA) — Al Ahli",
-      "typ": "U 1.5",
-      "kurs": "7.0",
-      "procent": 97.2,
-      "kwota": 323.0,
-      "przyrost": 0.0,
+      "kwota": 327.0,
+      "przyrost": 2.0,
       "alert": false
     },
     {
@@ -66,10 +56,10 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 19, 23:00 Colombian Cup Once Caldas — America de Cali S.A",
       "typ": "1",
-      "kurs": "1.8",
-      "procent": 93.3,
-      "kwota": 2334.0,
-      "przyrost": 743.0,
+      "kurs": "1.79",
+      "procent": 93.9,
+      "kwota": 2578.0,
+      "przyrost": 244.0,
       "alert": false
     },
     {
@@ -77,39 +67,29 @@
       "mecz": "Dec 19, 12:00 Thai League 1 Sisaket United — Sukhothai",
       "typ": "1",
       "kurs": "1.96",
-      "procent": 91.2,
-      "kwota": 355.0,
-      "przyrost": 68.0,
+      "procent": 92.7,
+      "kwota": 433.0,
+      "przyrost": 78.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 19, 16:00 South African Premier Division Amazulu — Kruger United FC",
       "typ": "1",
-      "kurs": "1.87",
+      "kurs": "1.88",
       "procent": 90.6,
       "kwota": 240.0,
-      "przyrost": 5.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 19, 07:00 Japanese J League Kawasaki — Kashiwa",
-      "typ": "1 LIVE",
-      "kurs": "2.94",
-      "procent": 62.0,
-      "kwota": 65496.0,
-      "przyrost": 49696.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 19, 07:00 Japanese J League G-Osaka — FC Machida",
-      "typ": "2 LIVE",
-      "kurs": "6.8",
-      "procent": 51.6,
-      "kwota": 40552.0,
-      "przyrost": 9105.0,
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 19, 23:00 Colombian Cup Once Caldas — America de Cali S.A",
+      "typ": "1 HT",
+      "kurs": "2.58",
+      "procent": 82.9,
+      "kwota": 180.0,
+      "przyrost": 0.0,
       "alert": false
     }
   ]
