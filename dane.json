@@ -1,16 +1,26 @@
 {
-  "aktualizacja_utc": "2026-12-19 19:41",
-  "liczba_zdarzen": 20,
+  "aktualizacja_utc": "2026-12-19 20:09",
+  "liczba_zdarzen": 21,
   "zdarzenia": [
     {
       "rynek": "1X2 (LIVE)",
       "mecz": "Dec 19, 19:00 CAF Confederation Cup FAR Rabat — Azam FC",
       "typ": "1 LIVE",
-      "kurs": "1.69",
-      "procent": 91.3,
-      "kwota": 4425.0,
-      "przyrost": 4273.0,
+      "kurs": "1.78",
+      "procent": 92.3,
+      "kwota": 7792.0,
+      "przyrost": 3367.0,
       "alert": true
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 20, 01:30 Salvadoran Primera Division CD Fas — Internacional Santa Tecla",
+      "typ": "X",
+      "kurs": "3.2",
+      "procent": 98.1,
+      "kwota": 503.0,
+      "przyrost": 0.0,
+      "alert": false
     },
     {
       "rynek": "O/U 1.5 (Pre)",
@@ -76,7 +86,7 @@
       "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 20, 12:00 Thai League 1 Ratchaburi — Pattani FC",
       "typ": "2 HT",
-      "kurs": "7.6",
+      "kurs": "7.8",
       "procent": 96.5,
       "kwota": 387.0,
       "przyrost": 0.0,
@@ -88,15 +98,15 @@
       "typ": "1",
       "kurs": "1.35",
       "procent": 95.6,
-      "kwota": 363.0,
-      "przyrost": 0.0,
+      "kwota": 366.0,
+      "przyrost": 3.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 20, 04:00 Japanese Football League Minebea Mitsumi FC — Briobecca Urayasu SC",
       "typ": "O 3.5",
-      "kurs": "3.3",
+      "kurs": "3.35",
       "procent": 95.6,
       "kwota": 230.0,
       "przyrost": 0.0,
@@ -116,10 +126,10 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 19, 23:00 Colombian Cup Once Caldas — America de Cali S.A",
       "typ": "1",
-      "kurs": "1.84",
-      "procent": 89.1,
-      "kwota": 3015.0,
-      "przyrost": 4.0,
+      "kurs": "1.85",
+      "procent": 88.1,
+      "kwota": 3027.0,
+      "przyrost": 12.0,
       "alert": false
     },
     {
@@ -137,9 +147,9 @@
       "mecz": "Dec 19, 19:00 CAF Confederation Cup Durban City — Al Ahli Tripoli",
       "typ": "2 LIVE",
       "kurs": "1.01",
-      "procent": 83.6,
-      "kwota": 3049.0,
-      "przyrost": 466.0,
+      "procent": 84.7,
+      "kwota": 3366.0,
+      "przyrost": 317.0,
       "alert": false
     },
     {
@@ -153,33 +163,13 @@
       "alert": false
     },
     {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 20, 10:00 South African Premier Division Amazulu — Kruger United FC",
-      "typ": "U 3.5",
-      "kurs": "1.06",
-      "procent": 76.6,
-      "kwota": 137.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 20, 10:00 South African Premier Division Amazulu — Kruger United FC",
       "typ": "1",
       "kurs": "1.87",
-      "procent": 76.0,
-      "kwota": 600.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 19, 19:00 CAF Confederation Cup FAR Rabat — Azam FC",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.27",
-      "procent": 71.7,
-      "kwota": 409.0,
-      "przyrost": 326.0,
+      "procent": 75.6,
+      "kwota": 604.0,
+      "przyrost": 4.0,
       "alert": false
     },
     {
@@ -187,19 +177,39 @@
       "mecz": "Dec 19, 23:00 Colombian Cup Once Caldas — America de Cali S.A",
       "typ": "U 2.5",
       "kurs": "1.7",
-      "procent": 68.7,
+      "procent": 65.6,
       "kwota": 183.0,
-      "przyrost": 1.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 19, 20:30 Argentinian Primera Nacional Deportivo Madryn — Colon",
+      "typ": "U 2.5",
+      "kurs": "1.4",
+      "procent": 63.9,
+      "kwota": 134.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 19, 19:00 CAF Confederation Cup FAR Rabat — Azam FC",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.17",
+      "procent": 63.3,
+      "kwota": 431.0,
+      "przyrost": 22.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 19, 19:00 CAF Confederation Cup Durban City — Al Ahli Tripoli",
       "typ": "U 2.5 LIVE",
-      "kurs": "1.94",
-      "procent": 58.0,
-      "kwota": 280.0,
-      "przyrost": 19.0,
+      "kurs": "5.1",
+      "procent": 56.9,
+      "kwota": 356.0,
+      "przyrost": 76.0,
       "alert": false
     }
   ]
