@@ -1,16 +1,16 @@
 {
-  "aktualizacja_utc": "2026-12-19 01:58",
-  "liczba_zdarzen": 13,
+  "aktualizacja_utc": "2026-12-19 02:35",
+  "liczba_zdarzen": 12,
   "zdarzenia": [
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 19, 00:00 Other Competitions Soccer Defence Force FC — Club Sando",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.87",
-      "procent": 87.6,
-      "kwota": 5283.0,
-      "przyrost": 4657.0,
-      "alert": true
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 19, 16:00 South African Premier Division Amazulu — Kruger United FC",
+      "typ": "1",
+      "kurs": "1.83",
+      "procent": 100.0,
+      "kwota": 137.0,
+      "przyrost": 0.0,
+      "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
@@ -33,20 +33,10 @@
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 19, 04:00 Japanese Football League Vonds Ichihara — Honda FC",
-      "typ": "U 1.5",
-      "kurs": "3.8",
-      "procent": 97.6,
-      "kwota": 188.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 19, 13:30 South African Premier Division Sekhukhune United — Golden Arrows",
       "typ": "X",
-      "kurs": "2.96",
+      "kurs": "2.94",
       "procent": 97.2,
       "kwota": 199.0,
       "przyrost": 0.0,
@@ -56,7 +46,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 20, 01:00 Nicaraguan Primera Division Managua FC — Real Esteli FC",
       "typ": "U 1.5",
-      "kurs": "2.96",
+      "kurs": "3.25",
       "procent": 97.2,
       "kwota": 184.0,
       "przyrost": 0.0,
@@ -106,29 +96,29 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 19, 06:00 Japanese J League Kobe — Yokohama FM",
       "typ": "O 2.5",
-      "kurs": "1.78",
-      "procent": 90.5,
-      "kwota": 442.0,
-      "przyrost": 13.0,
+      "kurs": "1.77",
+      "procent": 90.7,
+      "kwota": 452.0,
+      "przyrost": 10.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 19, 00:00 Other Competitions Soccer Defence Force FC — Club Sando",
-      "typ": "X LIVE",
-      "kurs": "1.25",
-      "procent": 75.8,
-      "kwota": 6102.0,
-      "przyrost": 5808.0,
+      "mecz": "Dec 19, 02:00 Taiwanese Ladies Valkyrie FC (W) — Taipei Bravo (W)",
+      "typ": "1 LIVE",
+      "kurs": "2.12",
+      "procent": 80.0,
+      "kwota": 1500.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 19, 05:00 Japanese J League Mito — FC Tokyo",
-      "typ": "X HT",
-      "kurs": "2.5",
-      "procent": 67.0,
-      "kwota": 98.0,
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 19, 02:00 Taiwanese Ladies Valkyrie FC (W) — Taipei Bravo (W)",
+      "typ": "O 2.5 LIVE",
+      "kurs": "3.9",
+      "procent": 58.2,
+      "kwota": 214.0,
       "przyrost": 0.0,
       "alert": false
     }
