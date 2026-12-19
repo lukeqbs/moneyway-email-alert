@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-19 00:09",
-  "liczba_zdarzen": 10,
+  "aktualizacja_utc": "2026-12-19 01:01",
+  "liczba_zdarzen": 14,
   "zdarzenia": [
     {
       "rynek": "1X2 (Pre)",
@@ -10,16 +10,6 @@
       "procent": 100.0,
       "kwota": 137.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 19, 05:30 Japanese J League Fukuoka — Shimizu",
-      "typ": "O 1.5",
-      "kurs": "1.56",
-      "procent": 98.9,
-      "kwota": 212.0,
-      "przyrost": 83.0,
       "alert": false
     },
     {
@@ -36,7 +26,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 12:30 Thai League 2 Mahasarakham Sam Bai Tao FC — Esan Pattaya",
       "typ": "O 1.5",
-      "kurs": "1.28",
+      "kurs": "1.29",
       "procent": 98.2,
       "kwota": 272.0,
       "przyrost": 0.0,
@@ -44,11 +34,11 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 19, 06:00 Japanese J League Kobe — Yokohama FM",
+      "mecz": "Dec 19, 05:30 Japanese J League Fukuoka — Shimizu",
       "typ": "O 1.5",
-      "kurs": "1.26",
-      "procent": 98.2,
-      "kwota": 215.0,
+      "kurs": "1.56",
+      "procent": 98.0,
+      "kwota": 212.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -56,9 +46,19 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 19, 04:00 Japanese Football League Vonds Ichihara — Honda FC",
       "typ": "U 1.5",
-      "kurs": "3.9",
+      "kurs": "3.8",
       "procent": 97.6,
-      "kwota": 184.0,
+      "kwota": 188.0,
+      "przyrost": 4.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 19, 13:30 South African Premier Division Sekhukhune United — Golden Arrows",
+      "typ": "X",
+      "kurs": "2.92",
+      "procent": 97.2,
+      "kwota": 199.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -73,13 +73,23 @@
       "alert": false
     },
     {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 19, 06:00 Australian A-League Women Canberra United (W) — Newcastle Jets (W)",
+      "typ": "U 3.5",
+      "kurs": "1.59",
+      "procent": 95.2,
+      "kwota": 126.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 19, 07:00 Japanese J League G-Osaka — FC Machida",
       "typ": "O 2.5",
-      "kurs": "1.96",
-      "procent": 94.0,
+      "kurs": "2.02",
+      "procent": 93.1,
       "kwota": 620.0,
-      "przyrost": 19.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -88,8 +98,8 @@
       "typ": "O 2.5",
       "kurs": "1.96",
       "procent": 91.9,
-      "kwota": 202.0,
-      "przyrost": 3.0,
+      "kwota": 203.0,
+      "przyrost": 1.0,
       "alert": false
     },
     {
@@ -98,7 +108,37 @@
       "typ": "O 2.5",
       "kurs": "1.78",
       "procent": 90.2,
-      "kwota": 427.0,
+      "kwota": 429.0,
+      "przyrost": 2.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 19, 05:00 Japanese J League Mito — FC Tokyo",
+      "typ": "X HT",
+      "kurs": "2.5",
+      "procent": 76.5,
+      "kwota": 98.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 19, 00:00 Other Competitions Soccer Defence Force FC — Club Sando",
+      "typ": "1 LIVE",
+      "kurs": "2.56",
+      "procent": 62.5,
+      "kwota": 841.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 19, 00:00 Other Competitions Soccer Defence Force FC — Club Sando",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.16",
+      "procent": 59.1,
+      "kwota": 626.0,
       "przyrost": 0.0,
       "alert": false
     }
