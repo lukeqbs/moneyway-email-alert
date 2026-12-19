@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-19 22:08",
-  "liczba_zdarzen": 18,
+  "aktualizacja_utc": "2026-12-19 22:38",
+  "liczba_zdarzen": 21,
   "zdarzenia": [
     {
       "rynek": "O/U 1.5 (Pre)",
@@ -9,16 +9,6 @@
       "kurs": "1.1",
       "procent": 98.1,
       "kwota": 279.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 20, 01:30 Salvadoran Primera Division CD Fas — Internacional Santa Tecla",
-      "typ": "X",
-      "kurs": "3.15",
-      "procent": 97.6,
-      "kwota": 577.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -53,6 +43,16 @@
       "alert": false
     },
     {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 20, 12:00 Thai League 2 Muangthong Utd — Kasetsart FC",
+      "typ": "U 1.5",
+      "kurs": "4.9",
+      "procent": 97.2,
+      "kwota": 134.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 20, 02:00 Australian A-League Women Wellington Phoenix (W) — Brisbane Roar FC (W)",
       "typ": "1",
@@ -73,13 +73,23 @@
       "alert": false
     },
     {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 20, 01:30 Salvadoran Primera Division CD Fas — Internacional Santa Tecla",
+      "typ": "X",
+      "kurs": "3.1",
+      "procent": 95.0,
+      "kwota": 625.0,
+      "przyrost": 48.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 20, 04:00 Japanese Football League Minebea Mitsumi FC — Briobecca Urayasu SC",
       "typ": "O 3.5",
-      "kurs": "3.4",
-      "procent": 92.6,
-      "kwota": 230.0,
-      "przyrost": 0.0,
+      "kurs": "3.45",
+      "procent": 92.8,
+      "kwota": 237.0,
+      "przyrost": 7.0,
       "alert": false
     },
     {
@@ -96,10 +106,10 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 19, 23:00 Colombian Cup Once Caldas — America de Cali S.A",
       "typ": "1",
-      "kurs": "1.88",
-      "procent": 87.5,
-      "kwota": 3889.0,
-      "przyrost": 113.0,
+      "kurs": "1.9",
+      "procent": 86.9,
+      "kwota": 4023.0,
+      "przyrost": 134.0,
       "alert": false
     },
     {
@@ -113,12 +123,22 @@
       "alert": false
     },
     {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 19, 23:00 Colombian Cup Once Caldas — America de Cali S.A",
-      "typ": "1 HT",
-      "kurs": "2.64",
-      "procent": 76.6,
-      "kwota": 180.0,
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 19, 20:30 Argentinian Primera Nacional Deportivo Madryn — Colon",
+      "typ": "1 LIVE",
+      "kurs": "1.04",
+      "procent": 82.3,
+      "kwota": 31277.0,
+      "przyrost": 22527.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 19, 22:30 Argentinian Matches River Plate — Belgrano",
+      "typ": "1 LIVE",
+      "kurs": "1.55",
+      "procent": 80.9,
+      "kwota": 7797.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -133,12 +153,32 @@
       "alert": false
     },
     {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 19, 23:00 Colombian Cup Once Caldas — America de Cali S.A",
+      "typ": "U 3.5",
+      "kurs": "1.28",
+      "procent": 75.3,
+      "kwota": 544.0,
+      "przyrost": 412.0,
+      "alert": false
+    },
+    {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 20, 09:00 South African Premier Division Amazulu — Kruger United FC",
       "typ": "1",
       "kurs": "1.87",
-      "procent": 74.3,
+      "procent": 74.1,
       "kwota": 624.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 20, 04:00 Japanese Football League FC Tiamo Hirakata — ReinMeer Aomori",
+      "typ": "O 3.5",
+      "kurs": "2.54",
+      "procent": 70.2,
+      "kwota": 71.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -146,39 +186,29 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 19, 23:00 Colombian Cup Once Caldas — America de Cali S.A",
       "typ": "U 2.5",
-      "kurs": "1.69",
-      "procent": 69.9,
-      "kwota": 254.0,
-      "przyrost": 67.0,
+      "kurs": "1.74",
+      "procent": 64.2,
+      "kwota": 759.0,
+      "przyrost": 505.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 19, 20:30 Argentinian Primera Nacional Deportivo Madryn — Colon",
-      "typ": "1 LIVE",
-      "kurs": "1.01",
-      "procent": 62.8,
-      "kwota": 8750.0,
-      "przyrost": 5031.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 19, 23:00 Colombian Cup Once Caldas — America de Cali S.A",
-      "typ": "U 3.5",
-      "kurs": "1.26",
-      "procent": 60.7,
-      "kwota": 132.0,
-      "przyrost": 10.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
+      "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 19, 22:30 Argentinian Matches River Plate — Belgrano",
-      "typ": "U 3.5",
-      "kurs": "1.27",
-      "procent": 58.9,
-      "kwota": 188.0,
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.78",
+      "procent": 57.3,
+      "kwota": 1916.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 19, 23:00 Colombian Cup Once Caldas — America de Cali S.A",
+      "typ": "1 HT",
+      "kurs": "2.62",
+      "procent": 55.7,
+      "kwota": 180.0,
       "przyrost": 0.0,
       "alert": false
     }
