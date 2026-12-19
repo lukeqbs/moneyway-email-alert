@@ -1,22 +1,12 @@
 {
-  "aktualizacja_utc": "2026-12-19 20:09",
-  "liczba_zdarzen": 21,
+  "aktualizacja_utc": "2026-12-19 20:41",
+  "liczba_zdarzen": 23,
   "zdarzenia": [
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 19, 19:00 CAF Confederation Cup FAR Rabat — Azam FC",
-      "typ": "1 LIVE",
-      "kurs": "1.78",
-      "procent": 92.3,
-      "kwota": 7792.0,
-      "przyrost": 3367.0,
-      "alert": true
-    },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 20, 01:30 Salvadoran Primera Division CD Fas — Internacional Santa Tecla",
       "typ": "X",
-      "kurs": "3.2",
+      "kurs": "3.25",
       "procent": 98.1,
       "kwota": 503.0,
       "przyrost": 0.0,
@@ -30,6 +20,16 @@
       "procent": 98.1,
       "kwota": 279.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 20, 02:00 Australian A-League Women Wellington Phoenix (W) — Brisbane Roar FC (W)",
+      "typ": "1",
+      "kurs": "1.35",
+      "procent": 97.4,
+      "kwota": 621.0,
+      "przyrost": 255.0,
       "alert": false
     },
     {
@@ -93,16 +93,6 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 20, 02:00 Australian A-League Women Wellington Phoenix (W) — Brisbane Roar FC (W)",
-      "typ": "1",
-      "kurs": "1.35",
-      "procent": 95.6,
-      "kwota": 366.0,
-      "przyrost": 3.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 20, 04:00 Japanese Football League Minebea Mitsumi FC — Briobecca Urayasu SC",
       "typ": "O 3.5",
@@ -126,15 +116,15 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 19, 23:00 Colombian Cup Once Caldas — America de Cali S.A",
       "typ": "1",
-      "kurs": "1.85",
-      "procent": 88.1,
-      "kwota": 3027.0,
-      "przyrost": 12.0,
+      "kurs": "1.88",
+      "procent": 87.5,
+      "kwota": 3634.0,
+      "przyrost": 607.0,
       "alert": false
     },
     {
       "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 20, 10:00 South African Premier Division Amazulu — Kruger United FC",
+      "mecz": "Dec 20, 09:00 South African Premier Division Amazulu — Kruger United FC",
       "typ": "X HT",
       "kurs": "1.02",
       "procent": 86.9,
@@ -146,10 +136,30 @@
       "rynek": "1X2 (LIVE)",
       "mecz": "Dec 19, 19:00 CAF Confederation Cup Durban City — Al Ahli Tripoli",
       "typ": "2 LIVE",
+      "kurs": "1.25",
+      "procent": 86.2,
+      "kwota": 3855.0,
+      "przyrost": 489.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 19, 19:00 CAF Confederation Cup Durban City — Al Ahli Tripoli",
+      "typ": "U 2.5 LIVE",
+      "kurs": "2.4",
+      "procent": 80.7,
+      "kwota": 14672.0,
+      "przyrost": 14316.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 19, 19:00 CAF Confederation Cup FAR Rabat — Azam FC",
+      "typ": "U 2.5 LIVE",
       "kurs": "1.01",
-      "procent": 84.7,
-      "kwota": 3366.0,
-      "przyrost": 317.0,
+      "procent": 76.7,
+      "kwota": 1750.0,
+      "przyrost": 1319.0,
       "alert": false
     },
     {
@@ -163,53 +173,63 @@
       "alert": false
     },
     {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 20, 09:00 South African Premier Division Amazulu — Kruger United FC",
+      "typ": "U 3.5",
+      "kurs": "1.06",
+      "procent": 76.6,
+      "kwota": 137.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "1X2 (Pre)",
-      "mecz": "Dec 20, 10:00 South African Premier Division Amazulu — Kruger United FC",
+      "mecz": "Dec 20, 09:00 South African Premier Division Amazulu — Kruger United FC",
       "typ": "1",
       "kurs": "1.87",
       "procent": 75.6,
       "kwota": 604.0,
-      "przyrost": 4.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 19, 19:00 CAF Confederation Cup FAR Rabat — Azam FC",
+      "typ": "1 LIVE",
+      "kurs": "3.1",
+      "procent": 72.6,
+      "kwota": 12757.0,
+      "przyrost": 4965.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 19, 23:00 Colombian Cup Once Caldas — America de Cali S.A",
       "typ": "U 2.5",
-      "kurs": "1.7",
-      "procent": 65.6,
+      "kurs": "1.69",
+      "procent": 65.1,
       "kwota": 183.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 19, 20:30 Argentinian Primera Nacional Deportivo Madryn — Colon",
+      "mecz": "Dec 20, 09:00 South African Premier Division Amazulu — Kruger United FC",
       "typ": "U 2.5",
-      "kurs": "1.4",
-      "procent": 63.9,
-      "kwota": 134.0,
+      "kurs": "1.75",
+      "procent": 59.5,
+      "kwota": 174.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 19, 19:00 CAF Confederation Cup FAR Rabat — Azam FC",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.17",
-      "procent": 63.3,
-      "kwota": 431.0,
-      "przyrost": 22.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 19, 19:00 CAF Confederation Cup Durban City — Al Ahli Tripoli",
-      "typ": "U 2.5 LIVE",
-      "kurs": "5.1",
-      "procent": 56.9,
-      "kwota": 356.0,
-      "przyrost": 76.0,
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 19, 20:30 Argentinian Primera Nacional Deportivo Madryn — Colon",
+      "typ": "X LIVE",
+      "kurs": "3.5",
+      "procent": 50.4,
+      "kwota": 917.0,
+      "przyrost": 0.0,
       "alert": false
     }
   ]
