@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-19 03:18",
-  "liczba_zdarzen": 14,
+  "aktualizacja_utc": "2026-12-19 04:06",
+  "liczba_zdarzen": 21,
   "zdarzenia": [
     {
       "rynek": "1X2 (Pre)",
@@ -16,10 +16,10 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 19, 07:00 Japanese J League G-Osaka — FC Machida",
       "typ": "U 3.5",
-      "kurs": "1.36",
+      "kurs": "1.35",
       "procent": 99.5,
       "kwota": 133.0,
-      "przyrost": 4.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -54,11 +54,11 @@
     },
     {
       "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 19, 17:00 Swiss Super League Lausanne — St Gallen",
-      "typ": "O 2.5",
-      "kurs": "1.57",
-      "procent": 96.8,
-      "kwota": 323.0,
+      "mecz": "Dec 19, 06:00 Australian A-League Women Canberra United (W) — Newcastle Jets (W)",
+      "typ": "U 2.5",
+      "kurs": "2.56",
+      "procent": 96.4,
+      "kwota": 178.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -67,19 +67,9 @@
       "mecz": "Dec 19, 06:00 Australian A-League Women Canberra United (W) — Newcastle Jets (W)",
       "typ": "U 3.5",
       "kurs": "1.61",
-      "procent": 95.8,
-      "kwota": 143.0,
-      "przyrost": 17.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 19, 07:00 Japanese J League G-Osaka — FC Machida",
-      "typ": "O 2.5",
-      "kurs": "2.04",
-      "procent": 92.7,
-      "kwota": 620.0,
-      "przyrost": 0.0,
+      "procent": 95.1,
+      "kwota": 151.0,
+      "przyrost": 8.0,
       "alert": false
     },
     {
@@ -87,19 +77,9 @@
       "mecz": "Dec 19, 05:00 Japanese J League Mito — FC Tokyo",
       "typ": "O 2.5",
       "kurs": "1.97",
-      "procent": 92.0,
-      "kwota": 205.0,
-      "przyrost": 2.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 19, 13:30 South African Premier Division Sekhukhune United — Golden Arrows",
-      "typ": "X",
-      "kurs": "2.94",
-      "procent": 91.4,
-      "kwota": 199.0,
-      "przyrost": 0.0,
+      "procent": 92.2,
+      "kwota": 359.0,
+      "przyrost": 154.0,
       "alert": false
     },
     {
@@ -107,38 +87,128 @@
       "mecz": "Dec 19, 06:00 Australian A-League Women Canberra United (W) — Newcastle Jets (W)",
       "typ": "2",
       "kurs": "4.6",
-      "procent": 89.9,
-      "kwota": 387.0,
+      "procent": 91.9,
+      "kwota": 494.0,
+      "przyrost": 107.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 19, 13:30 South African Premier Division Sekhukhune United — Golden Arrows",
+      "typ": "X",
+      "kurs": "2.92",
+      "procent": 91.4,
+      "kwota": 199.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 19, 05:00 Japanese J League Nagoya — Hiroshima",
+      "typ": "2",
+      "kurs": "1.96",
+      "procent": 89.2,
+      "kwota": 5822.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 19, 02:00 Taiwanese Ladies Valkyrie FC (W) — Taipei Bravo (W)",
-      "typ": "1 LIVE",
-      "kurs": "2.54",
-      "procent": 76.4,
-      "kwota": 1660.0,
-      "przyrost": 160.0,
+      "mecz": "Dec 19, 04:00 Japanese J League Kyoto — Okayama",
+      "typ": "2 LIVE",
+      "kurs": "3.05",
+      "procent": 80.6,
+      "kwota": 20019.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 19, 02:00 Taiwanese Ladies Valkyrie FC (W) — Taipei Bravo (W)",
+      "mecz": "Dec 19, 04:00 Japanese J League Kyoto — Okayama",
       "typ": "U 2.5 LIVE",
-      "kurs": "1.08",
-      "procent": 64.9,
-      "kwota": 405.0,
-      "przyrost": 251.0,
+      "kurs": "1.69",
+      "procent": 75.3,
+      "kwota": 1036.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 19, 04:00 Japanese Football League Verspah Oita — Veertien Kuwana",
+      "typ": "1 LIVE",
+      "kurs": "3.4",
+      "procent": 74.6,
+      "kwota": 251.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 19, 04:00 Japanese Football League Vonds Ichihara — Honda FC",
+      "typ": "U 2.5 LIVE",
+      "kurs": "2.02",
+      "procent": 74.2,
+      "kwota": 359.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 19, 04:00 Japanese Football League Vonds Ichihara — Honda FC",
+      "typ": "2 LIVE",
+      "kurs": "2.52",
+      "procent": 63.8,
+      "kwota": 289.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 19, 04:00 Japanese Football League Verspah Oita — Veertien Kuwana",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.82",
+      "procent": 58.1,
+      "kwota": 67.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 19, 04:00 Japanese Football League Yokogawa Musashino — J-Lease",
+      "typ": "2 LIVE",
+      "kurs": "2.4",
+      "procent": 56.2,
+      "kwota": 77.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 19, 05:00 Japanese J League Mito — FC Tokyo",
       "typ": "X HT",
-      "kurs": "2.48",
+      "kurs": "2.46",
       "procent": 56.1,
       "kwota": 98.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 19, 04:00 Japanese J League Jef Utd Chiba — Cerezo Osaka",
+      "typ": "1 LIVE",
+      "kurs": "2.24",
+      "procent": 55.8,
+      "kwota": 3247.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 19, 04:00 Japanese J League Jef Utd Chiba — Cerezo Osaka",
+      "typ": "U 2.5 LIVE",
+      "kurs": "2.0",
+      "procent": 52.6,
+      "kwota": 1763.0,
       "przyrost": 0.0,
       "alert": false
     }
