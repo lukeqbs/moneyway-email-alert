@@ -1,16 +1,16 @@
 {
-  "aktualizacja_utc": "2026-12-19 17:52",
-  "liczba_zdarzen": 30,
+  "aktualizacja_utc": "2026-12-19 18:22",
+  "liczba_zdarzen": 19,
   "zdarzenia": [
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 19, 16:00 CAF Confederation Cup Primeiro De Agosto — ASKO Kara",
-      "typ": "1 LIVE",
-      "kurs": "1.03",
-      "procent": 88.8,
-      "kwota": 3356.0,
-      "przyrost": 1077.0,
-      "alert": true
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 20, 07:30 Hong Kong 1st Division League Kui Tan SC — South China",
+      "typ": "O 1.5",
+      "kurs": "1.1",
+      "procent": 98.1,
+      "kwota": 279.0,
+      "przyrost": 0.0,
+      "alert": false
     },
     {
       "rynek": "O/U 1.5 (Pre)",
@@ -19,16 +19,6 @@
       "kurs": "5.7",
       "procent": 97.2,
       "kwota": 327.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 20, 11:00 Thai League 1 Buriram Utd — Lamphun Warrior",
-      "typ": "U 1.5",
-      "kurs": "5.6",
-      "procent": 97.2,
-      "kwota": 217.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -73,16 +63,6 @@
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 19, 22:30 Aruban Division di Honor SV Sporting Aruba — SV La Fama",
-      "typ": "U 1.5",
-      "kurs": "4.9",
-      "procent": 97.1,
-      "kwota": 241.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 20, 12:00 Thai League 1 Ratchaburi — Pattani FC",
       "typ": "2 HT",
@@ -97,8 +77,18 @@
       "mecz": "Dec 20, 02:00 Australian A-League Women Wellington Phoenix (W) — Brisbane Roar FC (W)",
       "typ": "1",
       "kurs": "1.35",
-      "procent": 91.0,
-      "kwota": 169.0,
+      "procent": 95.6,
+      "kwota": 363.0,
+      "przyrost": 194.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 20, 04:00 Japanese Football League Minebea Mitsumi FC — Briobecca Urayasu SC",
+      "typ": "O 3.5",
+      "kurs": "3.3",
+      "procent": 95.6,
+      "kwota": 230.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -106,7 +96,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 20, 02:00 Australian A-League Women Wellington Phoenix (W) — Brisbane Roar FC (W)",
       "typ": "U 3.5",
-      "kurs": "1.75",
+      "kurs": "1.74",
       "procent": 90.8,
       "kwota": 585.0,
       "przyrost": 0.0,
@@ -116,25 +106,15 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 19, 23:00 Colombian Cup Once Caldas — America de Cali S.A",
       "typ": "1",
-      "kurs": "1.83",
+      "kurs": "1.84",
       "procent": 89.3,
       "kwota": 2944.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 19, 17:00 Jordanian Cup Al Hussein — Al Buqaa",
-      "typ": "1 LIVE",
-      "kurs": "1.01",
-      "procent": 87.0,
-      "kwota": 884.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 19, 16:30 South African Premier Division Amazulu — Kruger United FC",
+      "mecz": "Dec 20, 10:00 South African Premier Division Amazulu — Kruger United FC",
       "typ": "X HT",
       "kurs": "1.02",
       "procent": 86.9,
@@ -146,7 +126,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 19, 19:00 CAF Confederation Cup Durban City — Al Ahli Tripoli",
       "typ": "U 3.5",
-      "kurs": "1.32",
+      "kurs": "1.33",
       "procent": 86.8,
       "kwota": 396.0,
       "przyrost": 0.0,
@@ -157,9 +137,9 @@
       "mecz": "Dec 19, 19:00 CAF Confederation Cup Durban City — Al Ahli Tripoli",
       "typ": "2 HT",
       "kurs": "1.7",
-      "procent": 86.3,
-      "kwota": 1284.0,
-      "przyrost": 0.0,
+      "procent": 86.5,
+      "kwota": 1298.0,
+      "przyrost": 14.0,
       "alert": false
     },
     {
@@ -167,76 +147,26 @@
       "mecz": "Dec 19, 19:00 CAF Confederation Cup Durban City — Al Ahli Tripoli",
       "typ": "2",
       "kurs": "1.28",
-      "procent": 85.3,
+      "procent": 85.2,
       "kwota": 1729.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 19, 17:00 Jordanian Cup Al Hussein — Al Buqaa",
-      "typ": "O 2.5 LIVE",
-      "kurs": "3.35",
-      "procent": 84.8,
-      "kwota": 1769.0,
-      "przyrost": 561.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 19, 16:00 Moroccan Botola Pro 1 IRT Tanger — Union de Touarga",
-      "typ": "1 LIVE",
-      "kurs": "1.09",
-      "procent": 83.8,
-      "kwota": 4558.0,
-      "przyrost": 4241.0,
       "alert": false
     },
     {
       "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 19, 23:00 Colombian Cup Once Caldas — America de Cali S.A",
       "typ": "1 HT",
-      "kurs": "2.62",
-      "procent": 82.9,
+      "kurs": "2.64",
+      "procent": 76.6,
       "kwota": 180.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 19, 20:30 Argentinian Primera Nacional Deportivo Madryn — Colon",
-      "typ": "X",
-      "kurs": "2.7",
-      "procent": 82.1,
-      "kwota": 512.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 19, 17:00 Swiss Super League Lausanne — St Gallen",
-      "typ": "2 LIVE",
-      "kurs": "2.8",
-      "procent": 80.8,
-      "kwota": 33861.0,
-      "przyrost": 9999.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 19, 17:00 Swiss Super League Lausanne — St Gallen",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.14",
-      "procent": 76.8,
-      "kwota": 5695.0,
-      "przyrost": 2738.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 19, 16:30 South African Premier Division Amazulu — Kruger United FC",
+      "mecz": "Dec 20, 10:00 South African Premier Division Amazulu — Kruger United FC",
       "typ": "U 3.5",
-      "kurs": "1.25",
+      "kurs": "1.06",
       "procent": 76.6,
       "kwota": 137.0,
       "przyrost": 0.0,
@@ -244,62 +174,22 @@
     },
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 19, 17:30 Israeli Premier League Maccabi Netanya — Beitar Jerusalem",
-      "typ": "1 LIVE",
-      "kurs": "5.2",
-      "procent": 73.5,
-      "kwota": 1065.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 19, 16:00 Saudi Super Cup Al-Quadisiya (KSA) — Al Ahli",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.12",
-      "procent": 67.5,
-      "kwota": 8955.0,
-      "przyrost": 7627.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 19, 16:00 Saudi Super Cup Al-Quadisiya (KSA) — Al Ahli",
+      "mecz": "Dec 19, 17:00 Swiss Super League Lausanne — St Gallen",
       "typ": "2 LIVE",
-      "kurs": "2.94",
-      "procent": 65.5,
-      "kwota": 9774.0,
-      "przyrost": 4325.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 19, 16:00 CAF Confederation Cup Primeiro De Agosto — ASKO Kara",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.02",
-      "procent": 57.7,
-      "kwota": 1533.0,
-      "przyrost": 137.0,
+      "kurs": "9.2",
+      "procent": 71.0,
+      "kwota": 37413.0,
+      "przyrost": 3552.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 19, 17:30 Israeli Premier League Maccabi Netanya — Beitar Jerusalem",
       "typ": "U 2.5 LIVE",
-      "kurs": "4.1",
-      "procent": 57.6,
+      "kurs": "6.4",
+      "procent": 52.9,
       "kwota": 377.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 19, 16:00 Moroccan Botola Pro 1 IRT Tanger — Union de Touarga",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.26",
-      "procent": 52.6,
-      "kwota": 864.0,
-      "przyrost": 716.0,
       "alert": false
     }
   ]
