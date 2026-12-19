@@ -1,15 +1,15 @@
 {
-  "aktualizacja_utc": "2026-12-19 23:07",
-  "liczba_zdarzen": 22,
+  "aktualizacja_utc": "2026-12-19 23:37",
+  "liczba_zdarzen": 21,
   "zdarzenia": [
     {
       "rynek": "1X2 (LIVE)",
       "mecz": "Dec 19, 22:30 Argentinian Matches River Plate — Belgrano",
       "typ": "1 LIVE",
-      "kurs": "1.7",
-      "procent": 87.1,
-      "kwota": 25564.0,
-      "przyrost": 17767.0,
+      "kurs": "1.16",
+      "procent": 89.4,
+      "kwota": 36420.0,
+      "przyrost": 10856.0,
       "alert": true
     },
     {
@@ -26,7 +26,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 20, 01:00 Nicaraguan Primera Division Managua FC — Real Esteli FC",
       "typ": "U 1.5",
-      "kurs": "3.4",
+      "kurs": "3.35",
       "procent": 97.2,
       "kwota": 184.0,
       "przyrost": 0.0,
@@ -44,21 +44,11 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 20, 11:00 Thai League 2 Police Tero — Phrae United",
+      "mecz": "Dec 20, 05:00 Japanese Football League Azul Claro Numazu — Iwate Grulla Morioka",
       "typ": "U 1.5",
-      "kurs": "3.2",
-      "procent": 97.2,
-      "kwota": 165.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 20, 12:00 Thai League 2 Muangthong Utd — Kasetsart FC",
-      "typ": "U 1.5",
-      "kurs": "4.9",
-      "procent": 97.2,
-      "kwota": 134.0,
+      "kurs": "4.7",
+      "procent": 97.1,
+      "kwota": 294.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -69,7 +59,7 @@
       "kurs": "1.37",
       "procent": 96.8,
       "kwota": 1114.0,
-      "przyrost": 17.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -83,23 +73,23 @@
       "alert": false
     },
     {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 19, 22:30 Aruban Division di Honor SV Sporting Aruba — SV La Fama",
+      "typ": "1 LIVE",
+      "kurs": "1.01",
+      "procent": 96.0,
+      "kwota": 652.0,
+      "przyrost": 423.0,
+      "alert": false
+    },
+    {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 20, 01:30 Salvadoran Primera Division CD Fas — Internacional Santa Tecla",
       "typ": "X",
       "kurs": "3.1",
-      "procent": 95.0,
-      "kwota": 625.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 19, 22:30 Aruban Division di Honor SV Sporting Aruba — SV La Fama",
-      "typ": "1 LIVE",
-      "kurs": "1.66",
-      "procent": 93.8,
-      "kwota": 229.0,
-      "przyrost": 0.0,
+      "procent": 95.3,
+      "kwota": 660.0,
+      "przyrost": 35.0,
       "alert": false
     },
     {
@@ -107,7 +97,7 @@
       "mecz": "Dec 20, 16:00 CAF Confederation Cup Al Ahly Cairo — Raja Casablanca",
       "typ": "1",
       "kurs": "1.29",
-      "procent": 91.5,
+      "procent": 90.6,
       "kwota": 843.0,
       "przyrost": 0.0,
       "alert": false
@@ -119,7 +109,7 @@
       "kurs": "1.72",
       "procent": 89.1,
       "kwota": 760.0,
-      "przyrost": 175.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -137,39 +127,29 @@
       "mecz": "Dec 20, 04:00 Japanese Football League Minebea Mitsumi FC — Briobecca Urayasu SC",
       "typ": "O 3.5",
       "kurs": "3.4",
-      "procent": 85.6,
-      "kwota": 251.0,
-      "przyrost": 14.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 19, 23:00 Colombian Cup Once Caldas — America de Cali S.A",
-      "typ": "1 LIVE",
-      "kurs": "1.96",
-      "procent": 84.2,
-      "kwota": 6771.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 20, 00:00 Honduras Liga Nacional CD Olimpia — CD Marathon",
-      "typ": "X",
-      "kurs": "3.55",
-      "procent": 80.3,
-      "kwota": 542.0,
-      "przyrost": 0.0,
+      "procent": 86.0,
+      "kwota": 259.0,
+      "przyrost": 8.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 19, 23:00 Colombian Cup Once Caldas — America de Cali S.A",
       "typ": "U 2.5 LIVE",
-      "kurs": "1.69",
-      "procent": 77.4,
-      "kwota": 2630.0,
-      "przyrost": 0.0,
+      "kurs": "1.31",
+      "procent": 80.4,
+      "kwota": 9968.0,
+      "przyrost": 7338.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 19, 23:00 Colombian Cup Once Caldas — America de Cali S.A",
+      "typ": "1 LIVE",
+      "kurs": "2.44",
+      "procent": 78.5,
+      "kwota": 14916.0,
+      "przyrost": 8145.0,
       "alert": false
     },
     {
@@ -183,43 +163,53 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 19, 22:30 Argentinian Matches River Plate — Belgrano",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.36",
-      "procent": 70.0,
-      "kwota": 4862.0,
-      "przyrost": 2946.0,
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 20, 00:00 Honduras Liga Nacional CD Olimpia — CD Marathon",
+      "typ": "X",
+      "kurs": "3.65",
+      "procent": 76.2,
+      "kwota": 619.0,
+      "przyrost": 77.0,
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 20, 04:00 Japanese Football League FC Tiamo Hirakata — ReinMeer Aomori",
-      "typ": "U 2.5",
-      "kurs": "2.44",
-      "procent": 62.1,
-      "kwota": 82.0,
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 20, 09:00 South African Premier Division Amazulu — Kruger United FC",
+      "typ": "1",
+      "kurs": "1.87",
+      "procent": 74.1,
+      "kwota": 624.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 19, 22:30 Aruban Division di Honor SV Sporting Aruba — SV La Fama",
+      "mecz": "Dec 19, 22:30 Argentinian Matches River Plate — Belgrano",
       "typ": "U 2.5 LIVE",
-      "kurs": "2.04",
-      "procent": 55.5,
-      "kwota": 178.0,
+      "kurs": "1.75",
+      "procent": 69.6,
+      "kwota": 7178.0,
+      "przyrost": 2316.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 20, 00:00 Honduras Liga Nacional CD Olimpia — CD Marathon",
+      "typ": "O 3.5",
+      "kurs": "3.85",
+      "procent": 59.7,
+      "kwota": 80.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 20, 04:00 Japanese Football League FC Tiamo Hirakata — ReinMeer Aomori",
-      "typ": "O 3.5",
-      "kurs": "2.56",
-      "procent": 52.9,
-      "kwota": 79.0,
-      "przyrost": 8.0,
+      "typ": "U 3.5",
+      "kurs": "1.58",
+      "procent": 56.0,
+      "kwota": 100.0,
+      "przyrost": 30.0,
       "alert": false
     }
   ]
