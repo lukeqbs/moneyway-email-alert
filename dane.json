@@ -1,7 +1,17 @@
 {
-  "aktualizacja_utc": "2026-12-19 19:06",
+  "aktualizacja_utc": "2026-12-19 19:41",
   "liczba_zdarzen": 20,
   "zdarzenia": [
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 19, 19:00 CAF Confederation Cup FAR Rabat — Azam FC",
+      "typ": "1 LIVE",
+      "kurs": "1.69",
+      "procent": 91.3,
+      "kwota": 4425.0,
+      "przyrost": 4273.0,
+      "alert": true
+    },
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 20, 07:30 Hong Kong 1st Division League Kui Tan SC — South China",
@@ -19,16 +29,6 @@
       "kurs": "5.7",
       "procent": 97.2,
       "kwota": 327.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 20, 11:00 Thai League 1 Buriram Utd — Lamphun Warrior",
-      "typ": "U 1.5",
-      "kurs": "5.6",
-      "procent": 97.2,
-      "kwota": 217.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -59,6 +59,16 @@
       "kurs": "3.2",
       "procent": 97.2,
       "kwota": 165.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 20, 12:00 Thai League 2 Muangthong Utd — Kasetsart FC",
+      "typ": "U 1.5",
+      "kurs": "4.9",
+      "procent": 97.2,
+      "kwota": 134.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -96,7 +106,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 20, 02:00 Australian A-League Women Wellington Phoenix (W) — Brisbane Roar FC (W)",
       "typ": "U 3.5",
-      "kurs": "1.74",
+      "kurs": "1.73",
       "procent": 90.8,
       "kwota": 585.0,
       "przyrost": 0.0,
@@ -107,9 +117,9 @@
       "mecz": "Dec 19, 23:00 Colombian Cup Once Caldas — America de Cali S.A",
       "typ": "1",
       "kurs": "1.84",
-      "procent": 89.4,
-      "kwota": 3011.0,
-      "przyrost": 67.0,
+      "procent": 89.1,
+      "kwota": 3015.0,
+      "przyrost": 4.0,
       "alert": false
     },
     {
@@ -123,33 +133,13 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 19, 17:30 Israeli Premier League Maccabi Netanya — Beitar Jerusalem",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.66",
-      "procent": 84.1,
-      "kwota": 2090.0,
-      "przyrost": 1754.0,
-      "alert": false
-    },
-    {
       "rynek": "1X2 (LIVE)",
       "mecz": "Dec 19, 19:00 CAF Confederation Cup Durban City — Al Ahli Tripoli",
       "typ": "2 LIVE",
-      "kurs": "1.25",
-      "procent": 83.0,
-      "kwota": 2583.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 19, 19:00 CAF Confederation Cup FAR Rabat — Azam FC",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.83",
-      "procent": 80.7,
-      "kwota": 83.0,
-      "przyrost": 0.0,
+      "kurs": "1.01",
+      "procent": 83.6,
+      "kwota": 3049.0,
+      "przyrost": 466.0,
       "alert": false
     },
     {
@@ -173,33 +163,43 @@
       "alert": false
     },
     {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 20, 10:00 South African Premier Division Amazulu — Kruger United FC",
+      "typ": "1",
+      "kurs": "1.87",
+      "procent": 76.0,
+      "kwota": 600.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 19, 19:00 CAF Confederation Cup FAR Rabat — Azam FC",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.27",
+      "procent": 71.7,
+      "kwota": 409.0,
+      "przyrost": 326.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 19, 23:00 Colombian Cup Once Caldas — America de Cali S.A",
       "typ": "U 2.5",
       "kurs": "1.7",
-      "procent": 71.2,
-      "kwota": 182.0,
-      "przyrost": 0.0,
+      "procent": 68.7,
+      "kwota": 183.0,
+      "przyrost": 1.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 19, 19:00 CAF Confederation Cup Durban City — Al Ahli Tripoli",
       "typ": "U 2.5 LIVE",
-      "kurs": "1.77",
-      "procent": 57.9,
-      "kwota": 261.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 19, 19:00 CAF Confederation Cup FAR Rabat — Azam FC",
-      "typ": "X LIVE",
-      "kurs": "4.9",
-      "procent": 54.6,
-      "kwota": 204.0,
-      "przyrost": 0.0,
+      "kurs": "1.94",
+      "procent": 58.0,
+      "kwota": 280.0,
+      "przyrost": 19.0,
       "alert": false
     }
   ]
