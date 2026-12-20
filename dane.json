@@ -1,17 +1,7 @@
 {
-  "aktualizacja_utc": "2026-12-20 11:43",
-  "liczba_zdarzen": 23,
+  "aktualizacja_utc": "2026-12-20 12:11",
+  "liczba_zdarzen": 28,
   "zdarzenia": [
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 20, 12:00 Thai League 2 Muangthong Utd — Kasetsart FC",
-      "typ": "U 1.5",
-      "kurs": "6.8",
-      "procent": 97.6,
-      "kwota": 161.0,
-      "przyrost": 7.0,
-      "alert": false
-    },
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 21, 00:00 Guatemalan Liga Nacional CSD Municipal — Xelaju",
@@ -24,22 +14,12 @@
     },
     {
       "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 20, 12:00 Thai League 2 Uttaradit FC — DP Kanchanaburi",
-      "typ": "O 2.5",
-      "kurs": "1.67",
-      "procent": 97.1,
-      "kwota": 135.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 20, 12:45 UAE Division 1 Al Orooba — Gulf United",
       "typ": "O 2.5",
       "kurs": "1.64",
-      "procent": 96.2,
-      "kwota": 107.0,
-      "przyrost": 0.0,
+      "procent": 96.3,
+      "kwota": 108.0,
+      "przyrost": 1.0,
       "alert": false
     },
     {
@@ -47,19 +27,9 @@
       "mecz": "Dec 20, 12:45 UAE Division 1 Al Orooba — Gulf United",
       "typ": "2",
       "kurs": "7.4",
-      "procent": 94.5,
-      "kwota": 545.0,
-      "przyrost": 53.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 20, 12:00 Thai League 1 Ratchaburi — Pattani FC",
-      "typ": "1",
-      "kurs": "1.23",
-      "procent": 93.8,
-      "kwota": 4367.0,
-      "przyrost": 4.0,
+      "procent": 94.6,
+      "kwota": 581.0,
+      "przyrost": 36.0,
       "alert": false
     },
     {
@@ -67,9 +37,9 @@
       "mecz": "Dec 20, 16:00 CAF Confederation Cup Al Ahly Cairo — Raja Casablanca",
       "typ": "1",
       "kurs": "1.34",
-      "procent": 93.7,
-      "kwota": 1979.0,
-      "przyrost": 0.0,
+      "procent": 93.8,
+      "kwota": 2022.0,
+      "przyrost": 43.0,
       "alert": false
     },
     {
@@ -77,18 +47,38 @@
       "mecz": "Dec 20, 11:00 Thai League 2 Chanthaburi FC — Nakhon Ratchasima",
       "typ": "1 LIVE",
       "kurs": "2.76",
-      "procent": 93.6,
-      "kwota": 2045.0,
+      "procent": 93.4,
+      "kwota": 2070.0,
+      "przyrost": 25.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 20, 12:00 Thai League 1 Ratchaburi — Pattani FC",
+      "typ": "1 LIVE",
+      "kurs": "1.19",
+      "procent": 92.4,
+      "kwota": 4817.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 20, 12:00 Thai League 1 Ratchaburi — Pattani FC",
-      "typ": "2 HT",
-      "kurs": "9.6",
-      "procent": 92.9,
-      "kwota": 540.0,
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 20, 11:00 Thai League 1 Buriram Utd — Lamphun Warrior",
+      "typ": "1 LIVE",
+      "kurs": "1.09",
+      "procent": 92.1,
+      "kwota": 16110.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 20, 12:00 Thai League 2 Uttaradit FC — DP Kanchanaburi",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.91",
+      "procent": 90.8,
+      "kwota": 150.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -97,18 +87,8 @@
       "mecz": "Dec 20, 13:00 Qatari Stars Cup Al Ahli (QAT) — Al Waab Sports Club",
       "typ": "O 3.5",
       "kurs": "2.32",
-      "procent": 91.5,
+      "procent": 90.3,
       "kwota": 140.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 20, 12:00 Thai League 2 Muangthong Utd — Kasetsart FC",
-      "typ": "1",
-      "kurs": "1.4",
-      "procent": 91.1,
-      "kwota": 108.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -123,13 +103,43 @@
       "alert": false
     },
     {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 20, 11:30 Thai League 2 Satun United FC — Chainat Hornbill",
+      "typ": "1 LIVE",
+      "kurs": "2.18",
+      "procent": 85.3,
+      "kwota": 407.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 20, 16:00 Bahraini King's Cup Al Riffa — Manama Club",
       "typ": "1",
-      "kurs": "1.27",
+      "kurs": "1.26",
       "procent": 85.2,
       "kwota": 128.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 20, 16:00 Saudi Super Cup Al Nassr — Al-Kholood Club",
+      "typ": "U 1.5",
+      "kurs": "9.2",
+      "procent": 85.2,
+      "kwota": 101.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 20, 10:30 Indian I-League Real Kashmir FC — Rajasthan United",
+      "typ": "1 LIVE",
+      "kurs": "1.04",
+      "procent": 83.4,
+      "kwota": 2374.0,
+      "przyrost": 605.0,
       "alert": false
     },
     {
@@ -139,47 +149,17 @@
       "kurs": "1.3",
       "procent": 83.1,
       "kwota": 277.0,
-      "przyrost": 46.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 20, 10:30 Indian I-League Real Kashmir FC — Rajasthan United",
-      "typ": "1 LIVE",
-      "kurs": "1.58",
-      "procent": 81.7,
-      "kwota": 1769.0,
-      "przyrost": 1118.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 20, 12:00 Thai League 2 Muangthong Utd — Kasetsart FC",
-      "typ": "O 2.5",
-      "kurs": "1.5",
-      "procent": 79.8,
-      "kwota": 95.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 20, 11:00 Thai League 2 Police Tero — Phrae United",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.98",
+      "typ": "1 LIVE",
+      "kurs": "1.41",
       "procent": 78.0,
-      "kwota": 104.0,
+      "kwota": 252.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 20, 11:00 Thai League 2 Police Tero — Phrae United",
-      "typ": "2 LIVE",
-      "kurs": "1.4",
-      "procent": 76.3,
-      "kwota": 817.0,
-      "przyrost": 706.0,
       "alert": false
     },
     {
@@ -193,43 +173,113 @@
       "alert": false
     },
     {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 20, 16:00 Bahraini King's Cup East Riffa — Al Najma (BRN)",
+      "typ": "U 3.5",
+      "kurs": "1.34",
+      "procent": 75.2,
+      "kwota": 128.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 20, 12:00 Thai League 1 Ratchaburi — Pattani FC",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.43",
+      "procent": 73.1,
+      "kwota": 242.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 20, 10:30 Indian I-League Real Kashmir FC — Rajasthan United",
       "typ": "O 2.5 LIVE",
-      "kurs": "2.24",
-      "procent": 69.8,
-      "kwota": 249.0,
-      "przyrost": 39.0,
+      "kurs": "2.16",
+      "procent": 65.5,
+      "kwota": 295.0,
+      "przyrost": 46.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 20, 11:30 Thai League 2 Satun United FC — Chainat Hornbill",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.26",
+      "procent": 65.5,
+      "kwota": 81.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 20, 11:00 Thai League 1 Chonburi — Ayutthaya United",
+      "typ": "1 LIVE",
+      "kurs": "1.42",
+      "procent": 62.7,
+      "kwota": 1291.0,
+      "przyrost": 817.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 20, 11:00 Thai League 2 Police Tero — Phrae United",
+      "typ": "2 LIVE",
+      "kurs": "9.2",
+      "procent": 62.6,
+      "kwota": 920.0,
+      "przyrost": 103.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 20, 12:00 Thai League 2 Uttaradit FC — DP Kanchanaburi",
+      "typ": "2 LIVE",
+      "kurs": "2.3",
+      "procent": 58.6,
+      "kwota": 264.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 20, 12:00 Thai League 2 Muangthong Utd — Kasetsart FC",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.73",
+      "procent": 56.1,
+      "kwota": 102.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 20, 11:00 Thai League 1 Buriram Utd — Lamphun Warrior",
       "typ": "U 2.5 LIVE",
-      "kurs": "1.58",
-      "procent": 60.4,
-      "kwota": 568.0,
-      "przyrost": 300.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 20, 11:00 Thai League 1 Chonburi — Ayutthaya United",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.27",
-      "procent": 59.3,
-      "kwota": 948.0,
-      "przyrost": 487.0,
+      "kurs": "2.16",
+      "procent": 54.4,
+      "kwota": 761.0,
+      "przyrost": 193.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 20, 11:00 Vietnamese V-League Truong Tuoi Dong Nai — Song Lam Nghe An",
       "typ": "U 2.5 LIVE",
-      "kurs": "1.83",
-      "procent": 54.8,
-      "kwota": 1218.0,
-      "przyrost": 1123.0,
+      "kurs": "3.25",
+      "procent": 53.0,
+      "kwota": 1241.0,
+      "przyrost": 23.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 20, 11:00 Thai League 1 Chonburi — Ayutthaya United",
+      "typ": "O 2.5 LIVE",
+      "kurs": "2.1",
+      "procent": 52.3,
+      "kwota": 1063.0,
+      "przyrost": 413.0,
       "alert": false
     }
   ]
