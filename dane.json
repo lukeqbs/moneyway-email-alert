@@ -1,32 +1,22 @@
 {
-  "aktualizacja_utc": "2026-12-20 08:22",
-  "liczba_zdarzen": 17,
+  "aktualizacja_utc": "2026-12-20 09:02",
+  "liczba_zdarzen": 19,
   "zdarzenia": [
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 20, 12:00 Thai League 1 Ratchaburi — Pattani FC",
       "typ": "1",
-      "kurs": "1.28",
-      "procent": 99.7,
-      "kwota": 1196.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 20, 11:00 Thai League 1 Buriram Utd — Lamphun Warrior",
-      "typ": "1",
-      "kurs": "1.26",
-      "procent": 97.7,
-      "kwota": 561.0,
-      "przyrost": 0.0,
+      "kurs": "1.27",
+      "procent": 99.8,
+      "kwota": 2014.0,
+      "przyrost": 818.0,
       "alert": false
     },
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 21, 00:00 Guatemalan Liga Nacional CSD Municipal — Xelaju",
       "typ": "U 1.5",
-      "kurs": "4.3",
+      "kurs": "4.1",
       "procent": 97.3,
       "kwota": 111.0,
       "przyrost": 0.0,
@@ -53,6 +43,16 @@
       "alert": false
     },
     {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 20, 11:00 Thai League 1 Buriram Utd — Lamphun Warrior",
+      "typ": "1",
+      "kurs": "1.27",
+      "procent": 96.9,
+      "kwota": 599.0,
+      "przyrost": 38.0,
+      "alert": false
+    },
+    {
       "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 20, 12:00 Thai League 1 Ratchaburi — Pattani FC",
       "typ": "2 HT",
@@ -63,20 +63,30 @@
       "alert": false
     },
     {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 20, 10:30 Indian I-League Real Kashmir FC — Rajasthan United",
+      "typ": "O 1.5",
+      "kurs": "1.27",
+      "procent": 96.1,
+      "kwota": 96.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 20, 16:00 Other Competitions Soccer Al Jazira — Al Gharafa",
       "typ": "1 HT",
       "kurs": "2.08",
       "procent": 95.1,
       "kwota": 124.0,
-      "przyrost": 14.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 20, 11:00 Thai League 1 Buriram Utd — Lamphun Warrior",
       "typ": "1 HT",
-      "kurs": "1.67",
+      "kurs": "1.7",
       "procent": 94.8,
       "kwota": 107.0,
       "przyrost": 0.0,
@@ -86,7 +96,7 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 20, 16:00 CAF Confederation Cup Al Ahly Cairo — Raja Casablanca",
       "typ": "1",
-      "kurs": "1.32",
+      "kurs": "1.33",
       "procent": 94.6,
       "kwota": 1903.0,
       "przyrost": 0.0,
@@ -97,9 +107,19 @@
       "mecz": "Dec 20, 12:45 UAE Division 1 Al Orooba — Gulf United",
       "typ": "2",
       "kurs": "7.6",
-      "procent": 89.8,
-      "kwota": 177.0,
-      "przyrost": 91.0,
+      "procent": 92.6,
+      "kwota": 251.0,
+      "przyrost": 74.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 20, 13:00 Qatari Stars Cup Al Ahli (QAT) — Al Waab Sports Club",
+      "typ": "O 3.5",
+      "kurs": "2.36",
+      "procent": 90.1,
+      "kwota": 119.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -107,28 +127,8 @@
       "mecz": "Dec 20, 12:00 Thai League 2 Muangthong Utd — Kasetsart FC",
       "typ": "O 3.5",
       "kurs": "2.32",
-      "procent": 83.7,
+      "procent": 83.5,
       "kwota": 87.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 20, 08:30 Indonesian Super League Bhayangkara FC — Pusamania Borneo FC",
-      "typ": "U 3.5",
-      "kurs": "1.44",
-      "procent": 80.0,
-      "kwota": 346.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 20, 07:30 Hong Kong 1st Division League Kui Tan SC — South China",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.13",
-      "procent": 78.5,
-      "kwota": 3307.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -136,39 +136,59 @@
       "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 20, 09:00 South African Premier Division Amazulu — Kruger United FC",
       "typ": "X HT",
-      "kurs": "2.12",
-      "procent": 78.4,
-      "kwota": 93.0,
-      "przyrost": 0.0,
+      "kurs": "2.2",
+      "procent": 80.0,
+      "kwota": 103.0,
+      "przyrost": 10.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 20, 07:30 Hong Kong 1st Division League Kui Tan SC — South China",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.51",
+      "procent": 78.9,
+      "kwota": 4572.0,
+      "przyrost": 1265.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 20, 09:00 South African Premier Division Amazulu — Kruger United FC",
       "typ": "U 3.5",
-      "kurs": "1.27",
-      "procent": 76.7,
+      "kurs": "1.25",
+      "procent": 72.3,
       "kwota": 139.0,
-      "przyrost": 2.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 20, 11:00 Thai League 1 Buriram Utd — Lamphun Warrior",
       "typ": "U 3.5",
-      "kurs": "1.75",
-      "procent": 63.9,
-      "kwota": 188.0,
-      "przyrost": 0.0,
+      "kurs": "1.7",
+      "procent": 71.6,
+      "kwota": 285.0,
+      "przyrost": 97.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
       "mecz": "Dec 20, 07:30 Hong Kong 1st Division League Kui Tan SC — South China",
       "typ": "1 LIVE",
-      "kurs": "1.21",
+      "kurs": "1.13",
+      "procent": 66.8,
+      "kwota": 4195.0,
+      "przyrost": 2340.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 20, 08:30 Indonesian Super League Bhayangkara FC — Pusamania Borneo FC",
+      "typ": "O 2.5 LIVE",
+      "kurs": "3.2",
       "procent": 51.4,
-      "kwota": 1855.0,
+      "kwota": 1328.0,
       "przyrost": 0.0,
       "alert": false
     }
