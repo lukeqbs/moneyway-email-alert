@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-20 21:27",
-  "liczba_zdarzen": 8,
+  "aktualizacja_utc": "2026-12-20 22:09",
+  "liczba_zdarzen": 9,
   "zdarzenia": [
     {
       "rynek": "1X2 HT (Pre)",
@@ -13,13 +13,23 @@
       "alert": false
     },
     {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 21, 00:00 Aruban Division di Honor SV Bubali — SV River Plate",
+      "typ": "O 2.5",
+      "kurs": "1.16",
+      "procent": 99.6,
+      "kwota": 104.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 21, 00:00 Guatemalan Liga Nacional CSD Municipal — Xelaju",
       "typ": "U 1.5",
-      "kurs": "3.8",
-      "procent": 97.4,
+      "kurs": "3.75",
+      "procent": 94.9,
       "kwota": 117.0,
-      "przyrost": 2.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -47,9 +57,9 @@
       "mecz": "Dec 21, 00:00 Aruban Division di Honor SV Bubali — SV River Plate",
       "typ": "1",
       "kurs": "1.47",
-      "procent": 76.0,
-      "kwota": 121.0,
-      "przyrost": 0.0,
+      "procent": 76.4,
+      "kwota": 124.0,
+      "przyrost": 3.0,
       "alert": false
     },
     {
@@ -57,19 +67,9 @@
       "mecz": "Dec 21, 13:00 Qatari Stars Cup Umm Salal — Al Shamal",
       "typ": "1",
       "kurs": "1.54",
-      "procent": 74.3,
-      "kwota": 1085.0,
-      "przyrost": 3.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 21, 00:00 Guatemalan Liga Nacional CSD Municipal — Xelaju",
-      "typ": "1",
-      "kurs": "1.44",
-      "procent": 69.3,
-      "kwota": 121.0,
-      "przyrost": 44.0,
+      "procent": 75.2,
+      "kwota": 1136.0,
+      "przyrost": 51.0,
       "alert": false
     },
     {
@@ -80,6 +80,16 @@
       "procent": 56.4,
       "kwota": 118.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 21, 00:00 Guatemalan Liga Nacional CSD Municipal — Xelaju",
+      "typ": "1",
+      "kurs": "1.48",
+      "procent": 55.4,
+      "kwota": 162.0,
+      "przyrost": 41.0,
       "alert": false
     }
   ]
