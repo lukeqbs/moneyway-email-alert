@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-20 04:13",
-  "liczba_zdarzen": 23,
+  "aktualizacja_utc": "2026-12-20 04:51",
+  "liczba_zdarzen": 25,
   "zdarzenia": [
     {
       "rynek": "1X2 (Pre)",
@@ -16,7 +16,7 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 21, 00:00 Guatemalan Liga Nacional CSD Municipal — Xelaju",
       "typ": "U 1.5",
-      "kurs": "4.1",
+      "kurs": "4.2",
       "procent": 97.3,
       "kwota": 111.0,
       "przyrost": 0.0,
@@ -76,10 +76,10 @@
       "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 20, 16:00 Other Competitions Soccer Al Jazira — Al Gharafa",
       "typ": "1 HT",
-      "kurs": "2.2",
-      "procent": 96.2,
-      "kwota": 102.0,
-      "przyrost": 0.0,
+      "kurs": "2.16",
+      "procent": 96.5,
+      "kwota": 110.0,
+      "przyrost": 8.0,
       "alert": false
     },
     {
@@ -93,16 +93,6 @@
       "alert": false
     },
     {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 20, 06:00 Australian A-League Women Sydney FC (W) — Central Coast Mariners (W)",
-      "typ": "U 3.5",
-      "kurs": "1.5",
-      "procent": 90.9,
-      "kwota": 306.0,
-      "przyrost": 31.0,
-      "alert": false
-    },
-    {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 20, 06:00 Australian A-League Women Sydney FC (W) — Central Coast Mariners (W)",
       "typ": "X",
@@ -113,122 +103,152 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (Pre)",
+      "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 20, 06:00 Australian A-League Women Sydney FC (W) — Central Coast Mariners (W)",
-      "typ": "U 2.5",
-      "kurs": "2.28",
-      "procent": 87.3,
-      "kwota": 325.0,
-      "przyrost": 80.0,
+      "typ": "U 3.5",
+      "kurs": "1.54",
+      "procent": 87.4,
+      "kwota": 308.0,
+      "przyrost": 2.0,
       "alert": false
     },
     {
       "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 20, 09:00 South African Premier Division Amazulu — Kruger United FC",
       "typ": "X HT",
-      "kurs": "1.05",
+      "kurs": "1.81",
       "procent": 86.9,
       "kwota": 93.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 20, 06:00 Australian A-League Women Sydney FC (W) — Central Coast Mariners (W)",
+      "typ": "U 2.5",
+      "kurs": "2.36",
+      "procent": 78.5,
+      "kwota": 338.0,
+      "przyrost": 13.0,
+      "alert": false
+    },
+    {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 20, 05:30 Hong Kong 1st Division League Leaper FC — Central & West DR & SA",
       "typ": "1",
-      "kurs": "4.7",
-      "procent": 84.0,
+      "kurs": "4.8",
+      "procent": 78.4,
       "kwota": 165.0,
-      "przyrost": 42.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 20, 07:30 Hong Kong 1st Division League Kui Tan SC — South China",
+      "typ": "2",
+      "kurs": "1.98",
+      "procent": 78.1,
+      "kwota": 270.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 20, 05:00 Japanese Football League Azul Claro Numazu — Iwate Grulla Morioka",
       "typ": "2",
-      "kurs": "3.25",
-      "procent": 83.3,
-      "kwota": 498.0,
-      "przyrost": 64.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 20, 09:00 South African Premier Division Amazulu — Kruger United FC",
-      "typ": "U 3.5",
-      "kurs": "1.23",
-      "procent": 76.6,
-      "kwota": 137.0,
-      "przyrost": 0.0,
+      "kurs": "3.05",
+      "procent": 78.0,
+      "kwota": 646.0,
+      "przyrost": 148.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 20, 04:00 Japanese Football League FC Tiamo Hirakata — ReinMeer Aomori",
       "typ": "U 2.5 LIVE",
-      "kurs": "1.85",
-      "procent": 75.7,
-      "kwota": 732.0,
-      "przyrost": 0.0,
+      "kurs": "1.95",
+      "procent": 77.3,
+      "kwota": 1310.0,
+      "przyrost": 578.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 20, 04:00 Japanese Football League Minebea Mitsumi FC — Briobecca Urayasu SC",
-      "typ": "2 LIVE",
-      "kurs": "1.68",
-      "procent": 64.8,
-      "kwota": 421.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 20, 04:00 Japanese Football League Okinawa SV — Criacao Shinjuku",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.5",
-      "procent": 63.3,
-      "kwota": 180.0,
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 20, 09:00 South African Premier Division Amazulu — Kruger United FC",
+      "typ": "U 3.5",
+      "kurs": "1.22",
+      "procent": 76.6,
+      "kwota": 137.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 20, 05:30 Hong Kong 1st Division League Leaper FC — Central & West DR & SA",
+      "mecz": "Dec 20, 07:30 Hong Kong 1st Division League Kui Tan SC — South China",
       "typ": "U 3.5",
-      "kurs": "2.24",
-      "procent": 58.2,
-      "kwota": 96.0,
-      "przyrost": 12.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 20, 04:00 Japanese Football League Okinawa SV — Criacao Shinjuku",
-      "typ": "1 LIVE",
-      "kurs": "1.91",
-      "procent": 57.5,
-      "kwota": 285.0,
+      "kurs": "1.67",
+      "procent": 73.3,
+      "kwota": 138.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 20, 05:00 Japanese Football League Azul Claro Numazu — Iwate Grulla Morioka",
-      "typ": "U 3.5",
-      "kurs": "1.41",
-      "procent": 54.3,
-      "kwota": 84.0,
-      "przyrost": 11.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 20, 04:00 Japanese Football League Minebea Mitsumi FC — Briobecca Urayasu SC",
       "typ": "O 2.5 LIVE",
-      "kurs": "1.44",
-      "procent": 52.7,
-      "kwota": 393.0,
+      "kurs": "1.34",
+      "procent": 69.7,
+      "kwota": 1070.0,
+      "przyrost": 677.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 20, 04:00 Japanese Football League Okinawa SV — Criacao Shinjuku",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.66",
+      "procent": 65.7,
+      "kwota": 311.0,
+      "przyrost": 131.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 20, 04:00 Japanese Football League Okinawa SV — Criacao Shinjuku",
+      "typ": "1 LIVE",
+      "kurs": "1.26",
+      "procent": 61.4,
+      "kwota": 368.0,
+      "przyrost": 83.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 20, 05:30 Hong Kong 1st Division League Leaper FC — Central & West DR & SA",
+      "typ": "U 3.5",
+      "kurs": "2.2",
+      "procent": 58.8,
+      "kwota": 106.0,
+      "przyrost": 10.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 20, 04:00 Japanese Football League FC Tiamo Hirakata — ReinMeer Aomori",
+      "typ": "2 LIVE",
+      "kurs": "6.8",
+      "procent": 58.0,
+      "kwota": 453.0,
+      "przyrost": 333.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 20, 05:00 Japanese Football League Azul Claro Numazu — Iwate Grulla Morioka",
+      "typ": "U 3.5",
+      "kurs": "1.4",
+      "procent": 54.3,
+      "kwota": 84.0,
       "przyrost": 0.0,
       "alert": false
     }
