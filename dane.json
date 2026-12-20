@@ -1,15 +1,15 @@
 {
-  "aktualizacja_utc": "2026-12-19 23:37",
-  "liczba_zdarzen": 21,
+  "aktualizacja_utc": "2026-12-20 00:00",
+  "liczba_zdarzen": 20,
   "zdarzenia": [
     {
       "rynek": "1X2 (LIVE)",
       "mecz": "Dec 19, 22:30 Argentinian Matches River Plate — Belgrano",
       "typ": "1 LIVE",
-      "kurs": "1.16",
-      "procent": 89.4,
-      "kwota": 36420.0,
-      "przyrost": 10856.0,
+      "kurs": "1.57",
+      "procent": 91.0,
+      "kwota": 45513.0,
+      "przyrost": 9093.0,
       "alert": true
     },
     {
@@ -24,9 +24,9 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 20, 01:00 Nicaraguan Primera Division Managua FC — Real Esteli FC",
+      "mecz": "Dec 20, 08:30 Indonesian Super League Bhayangkara FC — Pusamania Borneo FC",
       "typ": "U 1.5",
-      "kurs": "3.35",
+      "kurs": "4.1",
       "procent": 97.2,
       "kwota": 184.0,
       "przyrost": 0.0,
@@ -34,11 +34,21 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 20, 08:30 Indonesian Super League Bhayangkara FC — Pusamania Borneo FC",
+      "mecz": "Dec 20, 11:00 Thai League 2 Police Tero — Phrae United",
       "typ": "U 1.5",
-      "kurs": "4.1",
+      "kurs": "3.2",
       "procent": 97.2,
-      "kwota": 184.0,
+      "kwota": 165.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 20, 12:00 Thai League 2 Muangthong Utd — Kasetsart FC",
+      "typ": "U 1.5",
+      "kurs": "4.9",
+      "procent": 97.2,
+      "kwota": 134.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -76,10 +86,10 @@
       "rynek": "1X2 (LIVE)",
       "mecz": "Dec 19, 22:30 Aruban Division di Honor SV Sporting Aruba — SV La Fama",
       "typ": "1 LIVE",
-      "kurs": "1.01",
-      "procent": 96.0,
-      "kwota": 652.0,
-      "przyrost": 423.0,
+      "kurs": "1.8",
+      "procent": 96.4,
+      "kwota": 738.0,
+      "przyrost": 86.0,
       "alert": false
     },
     {
@@ -87,9 +97,9 @@
       "mecz": "Dec 20, 01:30 Salvadoran Primera Division CD Fas — Internacional Santa Tecla",
       "typ": "X",
       "kurs": "3.1",
-      "procent": 95.3,
+      "procent": 93.6,
       "kwota": 660.0,
-      "przyrost": 35.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -129,27 +139,27 @@
       "kurs": "3.4",
       "procent": 86.0,
       "kwota": 259.0,
-      "przyrost": 8.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 19, 23:00 Colombian Cup Once Caldas — America de Cali S.A",
       "typ": "U 2.5 LIVE",
-      "kurs": "1.31",
-      "procent": 80.4,
-      "kwota": 9968.0,
-      "przyrost": 7338.0,
+      "kurs": "1.7",
+      "procent": 82.6,
+      "kwota": 13376.0,
+      "przyrost": 3408.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 19, 23:00 Colombian Cup Once Caldas — America de Cali S.A",
-      "typ": "1 LIVE",
-      "kurs": "2.44",
-      "procent": 78.5,
-      "kwota": 14916.0,
-      "przyrost": 8145.0,
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 20, 00:00 Honduras Liga Nacional CD Olimpia — CD Marathon",
+      "typ": "X",
+      "kurs": "3.6",
+      "procent": 79.4,
+      "kwota": 755.0,
+      "przyrost": 136.0,
       "alert": false
     },
     {
@@ -163,43 +173,23 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 20, 00:00 Honduras Liga Nacional CD Olimpia — CD Marathon",
-      "typ": "X",
-      "kurs": "3.65",
-      "procent": 76.2,
-      "kwota": 619.0,
-      "przyrost": 77.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 20, 09:00 South African Premier Division Amazulu — Kruger United FC",
-      "typ": "1",
-      "kurs": "1.87",
-      "procent": 74.1,
-      "kwota": 624.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 19, 22:30 Argentinian Matches River Plate — Belgrano",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.75",
-      "procent": 69.6,
-      "kwota": 7178.0,
-      "przyrost": 2316.0,
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 19, 23:00 Colombian Cup Once Caldas — America de Cali S.A",
+      "typ": "1 LIVE",
+      "kurs": "1.37",
+      "procent": 71.8,
+      "kwota": 20690.0,
+      "przyrost": 5774.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 20, 00:00 Honduras Liga Nacional CD Olimpia — CD Marathon",
       "typ": "O 3.5",
-      "kurs": "3.85",
-      "procent": 59.7,
-      "kwota": 80.0,
-      "przyrost": 0.0,
+      "kurs": "3.9",
+      "procent": 60.7,
+      "kwota": 84.0,
+      "przyrost": 4.0,
       "alert": false
     },
     {
@@ -209,7 +199,7 @@
       "kurs": "1.58",
       "procent": 56.0,
       "kwota": 100.0,
-      "przyrost": 30.0,
+      "przyrost": 0.0,
       "alert": false
     }
   ]
