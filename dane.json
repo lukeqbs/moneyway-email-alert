@@ -1,25 +1,15 @@
 {
-  "aktualizacja_utc": "2026-12-20 17:43",
-  "liczba_zdarzen": 18,
+  "aktualizacja_utc": "2026-12-20 18:26",
+  "liczba_zdarzen": 12,
   "zdarzenia": [
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 20, 16:00 Saudi Super Cup Al Nassr — Al-Kholood Club",
-      "typ": "1 LIVE",
-      "kurs": "1.01",
-      "procent": 93.3,
-      "kwota": 38819.0,
-      "przyrost": 16249.0,
-      "alert": true
-    },
     {
       "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 21, 13:00 Qatari Stars Cup Umm Salal — Al Shamal",
       "typ": "1 HT",
-      "kurs": "2.1",
+      "kurs": "2.12",
       "procent": 100.0,
-      "kwota": 580.0,
-      "przyrost": 0.0,
+      "kwota": 591.0,
+      "przyrost": 11.0,
       "alert": false
     },
     {
@@ -33,23 +23,23 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 20, 19:00 Bolivian Liga de Futbol Profesional Balompie Boliviano — Mineros Potosi",
-      "typ": "1",
-      "kurs": "1.25",
-      "procent": 93.7,
-      "kwota": 551.0,
-      "przyrost": 13.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 20, 19:00 Bolivian Liga de Futbol Profesional Balompie Boliviano — Mineros Potosi",
       "typ": "O 3.5",
-      "kurs": "1.55",
-      "procent": 93.5,
-      "kwota": 1122.0,
-      "przyrost": 594.0,
+      "kurs": "1.42",
+      "procent": 93.9,
+      "kwota": 1317.0,
+      "przyrost": 195.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 20, 19:00 Bolivian Liga de Futbol Profesional Balompie Boliviano — Mineros Potosi",
+      "typ": "1",
+      "kurs": "1.16",
+      "procent": 84.2,
+      "kwota": 628.0,
+      "przyrost": 77.0,
       "alert": false
     },
     {
@@ -63,93 +53,53 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 20, 16:00 CAF Confederation Cup AS Real Bamako — Black Bulls",
-      "typ": "2 LIVE",
-      "kurs": "1.04",
-      "procent": 77.4,
-      "kwota": 8481.0,
-      "przyrost": 8094.0,
-      "alert": false
-    },
-    {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 21, 13:00 Qatari Stars Cup Umm Salal — Al Shamal",
       "typ": "1",
-      "kurs": "1.64",
-      "procent": 74.7,
-      "kwota": 1019.0,
-      "przyrost": 916.0,
+      "kurs": "1.65",
+      "procent": 75.2,
+      "kwota": 1058.0,
+      "przyrost": 39.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 20, 19:00 Bolivian Liga de Futbol Profesional Balompie Boliviano — Mineros Potosi",
       "typ": "O 2.5",
-      "kurs": "1.2",
-      "procent": 70.4,
-      "kwota": 137.0,
-      "przyrost": 4.0,
+      "kurs": "1.17",
+      "procent": 74.6,
+      "kwota": 169.0,
+      "przyrost": 32.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 20, 16:00 Other Competitions Soccer Al Jazira — Al Gharafa",
-      "typ": "1 LIVE",
-      "kurs": "1.14",
-      "procent": 69.8,
-      "kwota": 2629.0,
-      "przyrost": 1502.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 20, 16:00 Bahraini King's Cup East Riffa — Al Najma (BRN)",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.02",
-      "procent": 67.4,
-      "kwota": 1640.0,
-      "przyrost": 26.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 20, 16:00 CAF Confederation Cup Al Ahly Cairo — Raja Casablanca",
-      "typ": "1 LIVE",
-      "kurs": "2.86",
-      "procent": 64.4,
-      "kwota": 4247.0,
-      "przyrost": 1149.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 20, 16:00 Moroccan Botola Pro 1 HUSA Agadir — CODM Meknes",
-      "typ": "1 LIVE",
-      "kurs": "1.12",
-      "procent": 64.4,
-      "kwota": 2406.0,
-      "przyrost": 535.0,
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 21, 15:30 Qatari Stars Cup Lusail — Al Gharafa",
+      "typ": "O 1.5",
+      "kurs": "1.1",
+      "procent": 66.1,
+      "kwota": 68.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 20, 19:00 CAF Confederation Cup USM Alger — Club Sportif Sfaxien",
       "typ": "O 2.5",
-      "kurs": "2.88",
-      "procent": 59.3,
-      "kwota": 63.0,
-      "przyrost": 0.0,
+      "kurs": "2.96",
+      "procent": 62.2,
+      "kwota": 71.0,
+      "przyrost": 8.0,
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 20, 16:00 Saudi Super Cup Al Nassr — Al-Kholood Club",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.91",
-      "procent": 57.8,
-      "kwota": 7747.0,
-      "przyrost": 4899.0,
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 20, 19:00 CAF Confederation Cup USM Alger — Club Sportif Sfaxien",
+      "typ": "1",
+      "kurs": "1.81",
+      "procent": 60.2,
+      "kwota": 100.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -163,23 +113,13 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 20, 16:00 CAF Confederation Cup Al Ahly Cairo — Raja Casablanca",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.8",
-      "procent": 55.6,
-      "kwota": 2550.0,
-      "przyrost": 2345.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
+      "rynek": "1X2 (LIVE)",
       "mecz": "Dec 20, 18:00 Moroccan Botola Pro 1 Club R Zemamra — Kawkab Marrakech",
-      "typ": "X",
-      "kurs": "2.9",
-      "procent": 52.4,
-      "kwota": 218.0,
-      "przyrost": 21.0,
+      "typ": "2 LIVE",
+      "kurs": "3.05",
+      "procent": 52.8,
+      "kwota": 1311.0,
+      "przyrost": 0.0,
       "alert": false
     }
   ]
