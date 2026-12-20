@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-20 20:33",
-  "liczba_zdarzen": 11,
+  "aktualizacja_utc": "2026-12-20 21:27",
+  "liczba_zdarzen": 8,
   "zdarzenia": [
     {
       "rynek": "1X2 HT (Pre)",
@@ -18,8 +18,8 @@
       "typ": "U 1.5",
       "kurs": "3.8",
       "procent": 97.4,
-      "kwota": 115.0,
-      "przyrost": 0.0,
+      "kwota": 117.0,
+      "przyrost": 2.0,
       "alert": false
     },
     {
@@ -33,23 +33,23 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 20, 19:00 Bolivian Liga de Futbol Profesional Balompie Boliviano — Mineros Potosi",
-      "typ": "1 LIVE",
-      "kurs": "1.11",
-      "procent": 82.0,
-      "kwota": 7325.0,
-      "przyrost": 4620.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 21, 15:30 Qatari Stars Cup Lusail — Al Gharafa",
       "typ": "O 1.5",
       "kurs": "1.09",
       "procent": 76.5,
       "kwota": 114.0,
-      "przyrost": 46.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 21, 00:00 Aruban Division di Honor SV Bubali — SV River Plate",
+      "typ": "1",
+      "kurs": "1.47",
+      "procent": 76.0,
+      "kwota": 121.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -58,28 +58,18 @@
       "typ": "1",
       "kurs": "1.54",
       "procent": 74.3,
-      "kwota": 1082.0,
-      "przyrost": 14.0,
+      "kwota": 1085.0,
+      "przyrost": 3.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 21, 00:00 Guatemalan Liga Nacional CSD Municipal — Xelaju",
       "typ": "1",
-      "kurs": "1.43",
-      "procent": 64.3,
-      "kwota": 77.0,
-      "przyrost": 14.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 20, 19:00 Bolivian Liga de Futbol Profesional Balompie Boliviano — Mineros Potosi",
-      "typ": "O 2.5 LIVE",
-      "kurs": "4.3",
-      "procent": 58.1,
-      "kwota": 3209.0,
-      "przyrost": 2482.0,
+      "kurs": "1.44",
+      "procent": 69.3,
+      "kwota": 121.0,
+      "przyrost": 44.0,
       "alert": false
     },
     {
@@ -90,26 +80,6 @@
       "procent": 56.4,
       "kwota": 118.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 21, 15:30 Qatari Stars Cup Lusail — Al Gharafa",
-      "typ": "1",
-      "kurs": "1.19",
-      "procent": 52.9,
-      "kwota": 53.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 20, 19:00 CAF Confederation Cup USM Alger — Club Sportif Sfaxien",
-      "typ": "1 LIVE",
-      "kurs": "1.13",
-      "procent": 51.7,
-      "kwota": 5753.0,
-      "przyrost": 3838.0,
       "alert": false
     }
   ]
