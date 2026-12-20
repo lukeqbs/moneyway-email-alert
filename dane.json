@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-20 22:52",
-  "liczba_zdarzen": 11,
+  "aktualizacja_utc": "2026-12-20 23:28",
+  "liczba_zdarzen": 12,
   "zdarzenia": [
     {
       "rynek": "1X2 HT (Pre)",
@@ -16,10 +16,10 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 21, 00:00 Aruban Division di Honor SV Bubali — SV River Plate",
       "typ": "O 2.5",
-      "kurs": "1.16",
-      "procent": 99.6,
-      "kwota": 114.0,
-      "przyrost": 10.0,
+      "kurs": "1.25",
+      "procent": 99.3,
+      "kwota": 126.0,
+      "przyrost": 12.0,
       "alert": false
     },
     {
@@ -30,16 +30,6 @@
       "procent": 93.0,
       "kwota": 96.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 21, 00:00 Aruban Division di Honor SV Bubali — SV River Plate",
-      "typ": "1",
-      "kurs": "1.5",
-      "procent": 77.1,
-      "kwota": 149.0,
-      "przyrost": 25.0,
       "alert": false
     },
     {
@@ -56,30 +46,50 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 21, 13:00 Qatari Stars Cup Umm Salal — Al Shamal",
       "typ": "1",
-      "kurs": "1.57",
+      "kurs": "1.52",
       "procent": 74.5,
       "kwota": 1170.0,
-      "przyrost": 34.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 21, 00:00 Guatemalan Liga Nacional CSD Municipal — Xelaju",
+      "typ": "U 2.5",
+      "kurs": "1.91",
+      "procent": 73.2,
+      "kwota": 188.0,
+      "przyrost": 126.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 21, 00:00 Guatemalan Liga Nacional CSD Municipal — Xelaju",
+      "typ": "U 3.5",
+      "kurs": "1.33",
+      "procent": 67.1,
+      "kwota": 114.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 21, 00:00 Guatemalan Liga Nacional CSD Municipal — Xelaju",
       "typ": "1",
-      "kurs": "1.46",
-      "procent": 63.0,
-      "kwota": 272.0,
-      "przyrost": 110.0,
+      "kurs": "1.53",
+      "procent": 66.4,
+      "kwota": 356.0,
+      "przyrost": 84.0,
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 21, 00:00 Guatemalan Liga Nacional CSD Municipal — Xelaju",
-      "typ": "O 1.5",
-      "kurs": "1.34",
-      "procent": 62.3,
-      "kwota": 194.0,
-      "przyrost": 188.0,
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 21, 00:00 Aruban Division di Honor SV Bubali — SV River Plate",
+      "typ": "1",
+      "kurs": "1.65",
+      "procent": 58.9,
+      "kwota": 184.0,
+      "przyrost": 35.0,
       "alert": false
     },
     {
@@ -93,23 +103,23 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (Pre)",
+      "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 21, 00:00 Guatemalan Liga Nacional CSD Municipal — Xelaju",
-      "typ": "U 2.5",
-      "kurs": "1.99",
-      "procent": 50.6,
-      "kwota": 62.0,
-      "przyrost": 0.0,
+      "typ": "O 1.5",
+      "kurs": "1.35",
+      "procent": 56.1,
+      "kwota": 204.0,
+      "przyrost": 10.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 21, 15:30 Qatari Stars Cup Lusail — Al Gharafa",
       "typ": "1",
-      "kurs": "1.19",
+      "kurs": "1.18",
       "procent": 50.4,
       "kwota": 102.0,
-      "przyrost": 11.0,
+      "przyrost": 0.0,
       "alert": false
     }
   ]
