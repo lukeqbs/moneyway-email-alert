@@ -1,15 +1,25 @@
 {
-  "aktualizacja_utc": "2026-12-21 15:58",
-  "liczba_zdarzen": 30,
+  "aktualizacja_utc": "2026-12-21 16:40",
+  "liczba_zdarzen": 29,
   "zdarzenia": [
     {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 21, 15:30 Qatari Stars Cup Al Mesaimeer — Al Arabi (QAT)",
+      "typ": "2 LIVE",
+      "kurs": "1.03",
+      "procent": 88.7,
+      "kwota": 18087.0,
+      "przyrost": 11885.0,
+      "alert": true
+    },
+    {
       "rynek": "1X2 (Pre)",
-      "mecz": "Dec 22, 10:00 Vietnamese V-League Hoang Anh Gia Lai — Hong Linh Ha Tinh",
+      "mecz": "Dec 21, 17:00 Saudi Professional League Al-Ittihad — Al-Shabab (KSA)",
       "typ": "1",
-      "kurs": "1.63",
-      "procent": 93.3,
-      "kwota": 2235.0,
-      "przyrost": 1478.0,
+      "kurs": "2.38",
+      "procent": 85.8,
+      "kwota": 22568.0,
+      "przyrost": 19010.0,
       "alert": true
     },
     {
@@ -23,13 +33,23 @@
       "alert": false
     },
     {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 21, 17:00 Saudi Professional League Al-Ittihad — Al-Shabab (KSA)",
+      "typ": "O 1.5",
+      "kurs": "1.16",
+      "procent": 97.8,
+      "kwota": 1004.0,
+      "przyrost": 532.0,
+      "alert": false
+    },
+    {
       "rynek": "1X2 (LIVE)",
       "mecz": "Dec 21, 14:45 Saudi Professional League Al Riyadh SC — Al-Hilal",
       "typ": "2 LIVE",
       "kurs": "1.11",
       "procent": 97.1,
-      "kwota": 96415.0,
-      "przyrost": 0.0,
+      "kwota": 97196.0,
+      "przyrost": 781.0,
       "alert": false
     },
     {
@@ -37,108 +57,38 @@
       "mecz": "Dec 21, 15:30 Qatari Stars Cup Lusail — Al Gharafa",
       "typ": "1 LIVE",
       "kurs": "1.21",
-      "procent": 97.1,
-      "kwota": 15723.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 21, 17:00 Saudi Professional League Al-Ittihad — Al-Shabab (KSA)",
-      "typ": "O 1.5",
-      "kurs": "1.16",
-      "procent": 96.6,
-      "kwota": 472.0,
-      "przyrost": 230.0,
+      "procent": 96.3,
+      "kwota": 16036.0,
+      "przyrost": 313.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
-      "mecz": "Dec 21, 16:00 Bahraini King's Cup Al-Ittifaq Maqaba — Al Khalidiyah",
-      "typ": "2",
-      "kurs": "1.62",
-      "procent": 93.0,
-      "kwota": 497.0,
-      "przyrost": 133.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 21, 15:00 Other Competitions Soccer Ebony — PAC Academy",
-      "typ": "2 LIVE",
-      "kurs": "3.1",
-      "procent": 84.3,
-      "kwota": 9248.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 21, 15:10 Omani Professional League Al Shabab — Saham",
-      "typ": "1 LIVE",
-      "kurs": "1.31",
-      "procent": 84.2,
-      "kwota": 1015.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 22, 15:00 Ethiopian Higher League Yeka FC — Yirgachefe Buna",
-      "typ": "U 1.5",
-      "kurs": "1.1",
-      "procent": 81.4,
-      "kwota": 82.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 21, 14:30 Cameroonese Elite One Aigle Royal du Moungo — Dynamo Douala",
-      "typ": "2 LIVE",
-      "kurs": "1.38",
-      "procent": 81.1,
-      "kwota": 1579.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 21, 17:00 Saudi Professional League Al-Ittihad — Al-Shabab (KSA)",
+      "mecz": "Dec 22, 10:00 Vietnamese V-League Hoang Anh Gia Lai — Hong Linh Ha Tinh",
       "typ": "1",
-      "kurs": "2.28",
-      "procent": 80.4,
-      "kwota": 3558.0,
-      "przyrost": 563.0,
+      "kurs": "2.0",
+      "procent": 92.0,
+      "kwota": 3232.0,
+      "przyrost": 997.0,
       "alert": false
     },
     {
-      "rynek": "O/U 3.5 (Pre)",
+      "rynek": "1X2 (LIVE)",
       "mecz": "Dec 21, 16:00 Bahraini King's Cup Al-Ittifaq Maqaba — Al Khalidiyah",
-      "typ": "U 3.5",
-      "kurs": "1.52",
-      "procent": 79.7,
-      "kwota": 1008.0,
+      "typ": "2 LIVE",
+      "kurs": "1.57",
+      "procent": 91.3,
+      "kwota": 3504.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 21, 15:30 Qatari Stars Cup Al Mesaimeer — Al Arabi (QAT)",
-      "typ": "2 LIVE",
-      "kurs": "1.16",
-      "procent": 77.6,
-      "kwota": 6202.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 21, 15:30 Qatari Stars Cup Al Mesaimeer — Al Arabi (QAT)",
-      "typ": "U 2.5 LIVE",
-      "kurs": "4.0",
-      "procent": 76.7,
-      "kwota": 485.0,
+      "mecz": "Dec 21, 16:00 Bahraini King's Cup Al-Muharraq — Al Ahli (BRN)",
+      "typ": "1 LIVE",
+      "kurs": "1.34",
+      "procent": 88.6,
+      "kwota": 3287.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -146,9 +96,39 @@
       "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 21, 15:15 Saudi U21 Elite League Al Akhdoud U21 — AL Taawon Buraidah U21",
       "typ": "O 2.5 LIVE",
-      "kurs": "1.62",
-      "procent": 74.7,
-      "kwota": 91.0,
+      "kurs": "1.45",
+      "procent": 82.5,
+      "kwota": 834.0,
+      "przyrost": 743.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 22, 15:00 Ethiopian Higher League Yeka FC — Yirgachefe Buna",
+      "typ": "U 1.5",
+      "kurs": "1.12",
+      "procent": 81.4,
+      "kwota": 82.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 21, 15:10 Omani Professional League Al Shabab — Saham",
+      "typ": "1 LIVE",
+      "kurs": "1.02",
+      "procent": 80.9,
+      "kwota": 2819.0,
+      "przyrost": 1804.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 21, 15:15 Saudi U21 Elite League Al Akhdoud U21 — AL Taawon Buraidah U21",
+      "typ": "2 LIVE",
+      "kurs": "1.02",
+      "procent": 80.4,
+      "kwota": 779.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -156,20 +136,50 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 22, 18:00 Egyptian Premier Ghazl El Mahallah — Al Mokawloon",
       "typ": "X",
-      "kurs": "2.66",
+      "kurs": "2.64",
       "procent": 73.3,
       "kwota": 280.0,
-      "przyrost": 67.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 21, 17:00 Saudi Professional League Al-Ittihad — Al-Shabab (KSA)",
+      "typ": "U 2.5",
+      "kurs": "2.96",
+      "procent": 73.2,
+      "kwota": 197.0,
+      "przyrost": 89.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 21, 15:00 Other Competitions Soccer Dormaa Unity — Wamanafo Mighty Royals",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.59",
+      "procent": 72.7,
+      "kwota": 302.0,
+      "przyrost": 104.0,
       "alert": false
     },
     {
       "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 21, 17:00 Saudi Professional League Al-Ittihad — Al-Shabab (KSA)",
       "typ": "1 HT",
-      "kurs": "2.7",
-      "procent": 73.2,
+      "kurs": "2.8",
+      "procent": 72.2,
       "kwota": 184.0,
-      "przyrost": 131.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 21, 15:10 Omani Professional League Fanja — Sur Club",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.02",
+      "procent": 70.8,
+      "kwota": 868.0,
+      "przyrost": 591.0,
       "alert": false
     },
     {
@@ -183,53 +193,53 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 21, 15:00 Other Competitions Soccer Dormaa Unity — Wamanafo Mighty Royals",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.18",
-      "procent": 64.6,
-      "kwota": 198.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 21, 17:00 Saudi Professional League Al-Ittihad — Al-Shabab (KSA)",
-      "typ": "U 2.5",
-      "kurs": "2.9",
-      "procent": 64.4,
-      "kwota": 108.0,
-      "przyrost": 43.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 21, 16:00 Bahraini King's Cup Al-Muharraq — Al Ahli (BRN)",
-      "typ": "O 1.5",
-      "kurs": "1.27",
-      "procent": 62.0,
-      "kwota": 76.0,
-      "przyrost": 20.0,
-      "alert": false
-    },
-    {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 21, 15:00 Other Competitions Soccer Dormaa Unity — Wamanafo Mighty Royals",
-      "typ": "1 LIVE",
-      "kurs": "1.9",
-      "procent": 61.6,
-      "kwota": 434.0,
+      "mecz": "Dec 21, 15:00 Other Competitions Soccer Ebony — PAC Academy",
+      "typ": "2 LIVE",
+      "kurs": "2.42",
+      "procent": 68.3,
+      "kwota": 10855.0,
+      "przyrost": 1607.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 21, 16:00 Bahraini King's Cup Al-Ittifaq Maqaba — Al Khalidiyah",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.43",
+      "procent": 67.0,
+      "kwota": 936.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (Pre)",
+      "rynek": "O/U 2.5 (LIVE)",
+      "mecz": "Dec 21, 15:30 Qatari Stars Cup Al Mesaimeer — Al Arabi (QAT)",
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.16",
+      "procent": 66.7,
+      "kwota": 1538.0,
+      "przyrost": 1391.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 22, 10:00 Vietnamese V-League Hoang Anh Gia Lai — Hong Linh Ha Tinh",
+      "typ": "U 3.5",
+      "kurs": "1.19",
+      "procent": 62.9,
+      "kwota": 98.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 21, 16:00 Bahraini King's Cup Al-Muharraq — Al Ahli (BRN)",
-      "typ": "O 2.5",
-      "kurs": "1.8",
-      "procent": 60.4,
-      "kwota": 115.0,
-      "przyrost": 59.0,
+      "typ": "O 2.5 LIVE",
+      "kurs": "1.62",
+      "procent": 59.5,
+      "kwota": 736.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -237,9 +247,19 @@
       "mecz": "Dec 22, 15:00 Egyptian Premier Abo Qair Semads — Wadi Degla",
       "typ": "2",
       "kurs": "2.28",
-      "procent": 59.4,
+      "procent": 59.3,
       "kwota": 250.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 21, 15:00 Other Competitions Soccer Dormaa Unity — Wamanafo Mighty Royals",
+      "typ": "1 LIVE",
+      "kurs": "2.54",
+      "procent": 58.2,
+      "kwota": 488.0,
+      "przyrost": 54.0,
       "alert": false
     },
     {
@@ -253,53 +273,23 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 21, 16:00 Bahraini King's Cup Al-Ittifaq Maqaba — Al Khalidiyah",
-      "typ": "U 2.5",
-      "kurs": "2.32",
-      "procent": 55.4,
-      "kwota": 222.0,
-      "przyrost": 153.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 21, 16:00 Bahraini King's Cup Al-Muharraq — Al Ahli (BRN)",
-      "typ": "U 3.5",
-      "kurs": "1.47",
-      "procent": 52.1,
-      "kwota": 141.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 21, 16:00 Bahraini King's Cup Al-Ittifaq Maqaba — Al Khalidiyah",
-      "typ": "O 1.5",
-      "kurs": "1.23",
-      "procent": 52.0,
-      "kwota": 121.0,
-      "przyrost": 0.0,
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 21, 15:10 Omani Professional League Fanja — Sur Club",
+      "typ": "X LIVE",
+      "kurs": "1.66",
+      "procent": 50.1,
+      "kwota": 2378.0,
+      "przyrost": 1326.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 21, 17:00 Saudi Professional League Al-Ittihad — Al-Shabab (KSA)",
-      "typ": "U 3.5",
-      "kurs": "1.78",
-      "procent": 51.6,
-      "kwota": 154.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 21, 15:10 Omani Professional League Fanja — Sur Club",
-      "typ": "O 2.5 LIVE",
-      "kurs": "10.5",
-      "procent": 50.4,
-      "kwota": 282.0,
-      "przyrost": 0.0,
+      "typ": "O 3.5",
+      "kurs": "2.22",
+      "procent": 50.1,
+      "kwota": 183.0,
+      "przyrost": 39.0,
       "alert": false
     }
   ]
