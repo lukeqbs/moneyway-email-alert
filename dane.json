@@ -1,25 +1,25 @@
 {
-  "aktualizacja_utc": "2026-12-21 05:40",
-  "liczba_zdarzen": 12,
+  "aktualizacja_utc": "2026-12-21 06:37",
+  "liczba_zdarzen": 15,
   "zdarzenia": [
     {
       "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 21, 13:00 Qatari Stars Cup Umm Salal — Al Shamal",
       "typ": "1 HT",
-      "kurs": "2.2",
+      "kurs": "2.22",
       "procent": 100.0,
       "kwota": 671.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 21, 08:30 Indonesian Liga 3 Pasuruan United — Perseden Denpasar",
-      "typ": "1",
-      "kurs": "3.25",
-      "procent": 95.4,
-      "kwota": 188.0,
-      "przyrost": 49.0,
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 21, 10:00 Indian I-League Bengaluru United — Chanmari FC",
+      "typ": "U 2.5",
+      "kurs": "1.99",
+      "procent": 97.8,
+      "kwota": 486.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -27,9 +27,19 @@
       "mecz": "Dec 21, 12:35 Saudi 1st Division Al-Ula FC — Al Taee",
       "typ": "1",
       "kurs": "1.15",
-      "procent": 93.3,
-      "kwota": 110.0,
-      "przyrost": 0.0,
+      "procent": 96.6,
+      "kwota": 220.0,
+      "przyrost": 110.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 21, 08:30 Indonesian Liga 3 Pasuruan United — Perseden Denpasar",
+      "typ": "1",
+      "kurs": "2.62",
+      "procent": 92.8,
+      "kwota": 230.0,
+      "przyrost": 42.0,
       "alert": false
     },
     {
@@ -39,17 +49,17 @@
       "kurs": "1.61",
       "procent": 91.9,
       "kwota": 122.0,
-      "przyrost": 2.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 21, 08:30 Indonesian Liga 3 Persipani Paniai — Persekabpas Pasuruan",
       "typ": "1",
-      "kurs": "6.0",
-      "procent": 84.1,
-      "kwota": 252.0,
-      "przyrost": 83.0,
+      "kurs": "4.6",
+      "procent": 85.3,
+      "kwota": 351.0,
+      "przyrost": 99.0,
       "alert": false
     },
     {
@@ -67,9 +77,9 @@
       "mecz": "Dec 21, 11:00 Vietnamese V-League Bac Ninh FC — Thanh Hoa",
       "typ": "1",
       "kurs": "2.3",
-      "procent": 80.7,
-      "kwota": 93.0,
-      "przyrost": 0.0,
+      "procent": 81.0,
+      "kwota": 103.0,
+      "przyrost": 10.0,
       "alert": false
     },
     {
@@ -86,9 +96,19 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 21, 13:00 Qatari Stars Cup Umm Salal — Al Shamal",
       "typ": "1",
-      "kurs": "1.89",
-      "procent": 69.2,
+      "kurs": "1.88",
+      "procent": 68.5,
       "kwota": 1308.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 21, 08:30 Indonesian Liga 3 Persikota Tangerang — Persekat Kabupaten Tegal",
+      "typ": "U 1.5",
+      "kurs": "3.8",
+      "procent": 63.9,
+      "kwota": 65.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -109,6 +129,16 @@
       "kurs": "1.25",
       "procent": 61.3,
       "kwota": 187.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 22, 15:00 Egyptian Premier Abo Qair Semads — Wadi Degla",
+      "typ": "2",
+      "kurs": "2.26",
+      "procent": 56.8,
+      "kwota": 62.0,
       "przyrost": 0.0,
       "alert": false
     },
