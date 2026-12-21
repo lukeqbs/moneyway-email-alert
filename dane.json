@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-21 20:19",
-  "liczba_zdarzen": 11,
+  "aktualizacja_utc": "2026-12-21 21:07",
+  "liczba_zdarzen": 12,
   "zdarzenia": [
     {
       "rynek": "1X2 (Pre)",
@@ -34,6 +34,16 @@
     },
     {
       "rynek": "1X2 (Pre)",
+      "mecz": "Dec 22, 12:15 Saudi 1st Division Al-Raed (KSA) — Al-Jndal",
+      "typ": "1",
+      "kurs": "2.04",
+      "procent": 93.6,
+      "kwota": 109.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
       "mecz": "Dec 24, 15:00 Egyptian Premier Al Ittihad (EGY) — ZED FC",
       "typ": "X",
       "kurs": "2.82",
@@ -46,10 +56,10 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 22, 10:00 Vietnamese V-League Hoang Anh Gia Lai — Hong Linh Ha Tinh",
       "typ": "1",
-      "kurs": "3.05",
-      "procent": 81.6,
-      "kwota": 4351.0,
-      "przyrost": 167.0,
+      "kurs": "3.0",
+      "procent": 81.5,
+      "kwota": 4360.0,
+      "przyrost": 9.0,
       "alert": false
     },
     {
@@ -99,7 +109,7 @@
       "kurs": "2.32",
       "procent": 60.0,
       "kwota": 260.0,
-      "przyrost": 10.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
