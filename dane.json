@@ -1,5 +1,5 @@
 {
-  "aktualizacja_utc": "2026-12-21 19:35",
+  "aktualizacja_utc": "2026-12-21 20:19",
   "liczba_zdarzen": 11,
   "zdarzenia": [
     {
@@ -39,17 +39,17 @@
       "kurs": "2.82",
       "procent": 93.1,
       "kwota": 93.0,
-      "przyrost": -1.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 22, 10:00 Vietnamese V-League Hoang Anh Gia Lai — Hong Linh Ha Tinh",
       "typ": "1",
-      "kurs": "2.62",
-      "procent": 84.9,
-      "kwota": 4184.0,
-      "przyrost": 0.0,
+      "kurs": "3.05",
+      "procent": 81.6,
+      "kwota": 4351.0,
+      "przyrost": 167.0,
       "alert": false
     },
     {
@@ -69,16 +69,6 @@
       "kurs": "1.7",
       "procent": 72.8,
       "kwota": 1000.0,
-      "przyrost": 146.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 22, 18:00 Egyptian Premier Ghazl El Mahallah — Al Mokawloon",
-      "typ": "X",
-      "kurs": "2.62",
-      "procent": 63.1,
-      "kwota": 280.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -94,12 +84,22 @@
     },
     {
       "rynek": "1X2 (Pre)",
+      "mecz": "Dec 22, 18:00 Egyptian Premier Ghazl El Mahallah — Al Mokawloon",
+      "typ": "X",
+      "kurs": "2.62",
+      "procent": 60.3,
+      "kwota": 280.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
       "mecz": "Dec 22, 15:00 Egyptian Premier Abo Qair Semads — Wadi Degla",
       "typ": "2",
       "kurs": "2.32",
-      "procent": 59.0,
-      "kwota": 250.0,
-      "przyrost": 0.0,
+      "procent": 60.0,
+      "kwota": 260.0,
+      "przyrost": 10.0,
       "alert": false
     },
     {
