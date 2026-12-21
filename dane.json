@@ -1,14 +1,34 @@
 {
-  "aktualizacja_utc": "2026-12-21 03:31",
-  "liczba_zdarzen": 8,
+  "aktualizacja_utc": "2026-12-21 04:40",
+  "liczba_zdarzen": 11,
   "zdarzenia": [
     {
       "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 21, 13:00 Qatari Stars Cup Umm Salal — Al Shamal",
       "typ": "1 HT",
-      "kurs": "2.02",
+      "kurs": "2.22",
       "procent": 100.0,
-      "kwota": 591.0,
+      "kwota": 671.0,
+      "przyrost": 80.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 21, 08:30 Indonesian Liga 3 Pasuruan United — Perseden Denpasar",
+      "typ": "1",
+      "kurs": "3.3",
+      "procent": 99.3,
+      "kwota": 139.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 21, 08:30 Indonesian Liga 3 Persipani Paniai — Persekabpas Pasuruan",
+      "typ": "1",
+      "kurs": "6.0",
+      "procent": 98.3,
+      "kwota": 169.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -16,9 +36,19 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 21, 12:35 Saudi 1st Division Al-Ula FC — Al Taee",
       "typ": "1",
-      "kurs": "1.14",
+      "kurs": "1.15",
       "procent": 93.3,
       "kwota": 110.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 21, 16:00 Bahraini King's Cup Al-Ittifaq Maqaba — Al Khalidiyah",
+      "typ": "2",
+      "kurs": "1.61",
+      "procent": 92.8,
+      "kwota": 120.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -27,18 +57,8 @@
       "mecz": "Dec 21, 12:35 Saudi 1st Division Al-Ula FC — Al Taee",
       "typ": "O 1.5",
       "kurs": "1.11",
-      "procent": 82.7,
+      "procent": 82.3,
       "kwota": 227.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 21, 15:10 Omani Professional League Fanja — Sur Club",
-      "typ": "O 3.5",
-      "kurs": "4.1",
-      "procent": 79.1,
-      "kwota": 141.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -46,8 +66,8 @@
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 21, 15:30 Qatari Stars Cup Lusail — Al Gharafa",
       "typ": "O 1.5",
-      "kurs": "1.09",
-      "procent": 76.5,
+      "kurs": "1.11",
+      "procent": 74.0,
       "kwota": 114.0,
       "przyrost": 0.0,
       "alert": false
@@ -56,9 +76,19 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 21, 13:00 Qatari Stars Cup Umm Salal — Al Shamal",
       "typ": "1",
-      "kurs": "1.54",
-      "procent": 74.6,
-      "kwota": 1202.0,
+      "kurs": "1.89",
+      "procent": 70.3,
+      "kwota": 1308.0,
+      "przyrost": 106.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 21, 15:10 Omani Professional League Fanja — Sur Club",
+      "typ": "O 3.5",
+      "kurs": "4.5",
+      "procent": 62.9,
+      "kwota": 141.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -66,10 +96,10 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 21, 15:30 Qatari Stars Cup Lusail — Al Gharafa",
       "typ": "1",
-      "kurs": "1.17",
-      "procent": 63.5,
-      "kwota": 184.0,
-      "przyrost": 0.0,
+      "kurs": "1.26",
+      "procent": 61.3,
+      "kwota": 187.0,
+      "przyrost": 3.0,
       "alert": false
     },
     {
