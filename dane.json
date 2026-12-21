@@ -1,37 +1,7 @@
 {
-  "aktualizacja_utc": "2026-12-21 17:22",
-  "liczba_zdarzen": 16,
+  "aktualizacja_utc": "2026-12-21 18:02",
+  "liczba_zdarzen": 12,
   "zdarzenia": [
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 21, 15:30 Qatari Stars Cup Lusail — Al Gharafa",
-      "typ": "1 LIVE",
-      "kurs": "1.21",
-      "procent": 96.6,
-      "kwota": 19451.0,
-      "przyrost": 3415.0,
-      "alert": true
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 21, 15:30 Qatari Stars Cup Al Mesaimeer — Al Arabi (QAT)",
-      "typ": "2 LIVE",
-      "kurs": "1.03",
-      "procent": 92.4,
-      "kwota": 32943.0,
-      "przyrost": 14856.0,
-      "alert": true
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 21, 16:00 Bahraini King's Cup Al-Muharraq — Al Ahli (BRN)",
-      "typ": "1 LIVE",
-      "kurs": "1.5",
-      "procent": 91.4,
-      "kwota": 9370.0,
-      "przyrost": 6083.0,
-      "alert": true
-    },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 22, 15:00 Ethiopian Higher League Yeka FC — Yirgachefe Buna",
@@ -44,21 +14,31 @@
     },
     {
       "rynek": "1X2 (Pre)",
+      "mecz": "Dec 24, 15:00 Egyptian Premier Al Ittihad (EGY) — ZED FC",
+      "typ": "X",
+      "kurs": "2.82",
+      "procent": 93.1,
+      "kwota": 93.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
       "mecz": "Dec 22, 10:00 Vietnamese V-League Hoang Anh Gia Lai — Hong Linh Ha Tinh",
       "typ": "1",
       "kurs": "2.08",
-      "procent": 91.5,
-      "kwota": 3561.0,
-      "przyrost": 329.0,
+      "procent": 91.7,
+      "kwota": 3977.0,
+      "przyrost": 416.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 21, 17:00 Saudi Professional League Al-Ittihad — Al-Shabab (KSA)",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.05",
-      "procent": 89.3,
-      "kwota": 6476.0,
+      "mecz": "Dec 21, 16:30 Gambian GFA League 1st Division TMT FC — BK Milan",
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.02",
+      "procent": 83.9,
+      "kwota": 308.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -70,16 +50,6 @@
       "procent": 81.4,
       "kwota": 82.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 21, 16:00 Bahraini King's Cup Al-Ittifaq Maqaba — Al Khalidiyah",
-      "typ": "2 LIVE",
-      "kurs": "1.98",
-      "procent": 77.5,
-      "kwota": 6061.0,
-      "przyrost": 2557.0,
       "alert": false
     },
     {
@@ -96,19 +66,9 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 22, 08:30 Indonesian Super League Dewa United FC — Bali Utd Pusam",
       "typ": "1",
-      "kurs": "1.76",
+      "kurs": "1.77",
       "procent": 69.2,
       "kwota": 802.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 21, 17:00 Saudi Professional League Al-Ittihad — Al-Shabab (KSA)",
-      "typ": "1 LIVE",
-      "kurs": "2.24",
-      "procent": 68.2,
-      "kwota": 33838.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -133,16 +93,6 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 21, 16:00 Bahraini King's Cup Al-Ittifaq Maqaba — Al Khalidiyah",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.1",
-      "procent": 58.4,
-      "kwota": 2150.0,
-      "przyrost": 1214.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 23, 12:50 UAE Arabian Gulf League Al-Ittihad Kalba — Bani Yas",
       "typ": "O 2.5",
@@ -154,12 +104,22 @@
     },
     {
       "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 21, 16:30 Gambian GFA League 1st Division TMT FC — BK Milan",
+      "mecz": "Dec 21, 17:00 Saudi Professional League Al-Ittihad — Al-Shabab (KSA)",
       "typ": "1 LIVE",
-      "kurs": "2.14",
-      "procent": 53.8,
-      "kwota": 66.0,
-      "przyrost": 0.0,
+      "kurs": "4.9",
+      "procent": 52.8,
+      "kwota": 48219.0,
+      "przyrost": 14381.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (LIVE)",
+      "mecz": "Dec 21, 16:30 Gambian GFA League 1st Division TMT FC — BK Milan",
+      "typ": "X LIVE",
+      "kurs": "1.54",
+      "procent": 50.5,
+      "kwota": 97.0,
+      "przyrost": 50.0,
       "alert": false
     }
   ]
