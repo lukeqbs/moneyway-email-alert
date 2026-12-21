@@ -1,75 +1,15 @@
 {
-  "aktualizacja_utc": "2026-12-21 00:07",
-  "liczba_zdarzen": 11,
+  "aktualizacja_utc": "2026-12-21 01:35",
+  "liczba_zdarzen": 2,
   "zdarzenia": [
     {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 21, 13:00 Qatari Stars Cup Umm Salal — Al Shamal",
-      "typ": "1 HT",
-      "kurs": "2.04",
-      "procent": 100.0,
-      "kwota": 591.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 21, 00:00 Aruban Division di Honor SV Bubali — SV River Plate",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.37",
-      "procent": 91.3,
-      "kwota": 448.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 21, 15:30 Qatari Stars Cup Lusail — Al Gharafa",
-      "typ": "O 1.5",
-      "kurs": "1.09",
-      "procent": 76.5,
-      "kwota": 114.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 21, 00:00 Guatemalan Liga Nacional CSD Municipal — Xelaju",
-      "typ": "1",
-      "kurs": "1.5",
-      "procent": 76.3,
-      "kwota": 909.0,
-      "przyrost": 553.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 21, 00:00 Guatemalan Liga Nacional CSD Municipal — Xelaju",
-      "typ": "1 LIVE",
-      "kurs": "1.52",
-      "procent": 76.1,
-      "kwota": 910.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 21, 15:10 Omani Professional League Fanja — Sur Club",
-      "typ": "O 3.5",
-      "kurs": "4.3",
-      "procent": 75.7,
-      "kwota": 115.0,
-      "przyrost": 19.0,
-      "alert": false
-    },
-    {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 21, 13:00 Qatari Stars Cup Umm Salal — Al Shamal",
       "typ": "1",
-      "kurs": "1.52",
-      "procent": 74.5,
-      "kwota": 1170.0,
-      "przyrost": 0.0,
+      "kurs": "1.59",
+      "procent": 74.6,
+      "kwota": 1202.0,
+      "przyrost": 32.0,
       "alert": false
     },
     {
@@ -79,36 +19,6 @@
       "kurs": "1.16",
       "procent": 63.5,
       "kwota": 184.0,
-      "przyrost": 82.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 23, 12:50 UAE Arabian Gulf League Al-Ittihad Kalba — Bani Yas",
-      "typ": "O 2.5",
-      "kurs": "1.7",
-      "procent": 56.4,
-      "kwota": 118.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 21, 00:00 Guatemalan Liga Nacional CSD Municipal — Xelaju",
-      "typ": "U 2.5",
-      "kurs": "1.91",
-      "procent": 53.0,
-      "kwota": 292.0,
-      "przyrost": 104.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 21, 00:00 Guatemalan Liga Nacional CSD Municipal — Xelaju",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.84",
-      "procent": 51.1,
-      "kwota": 302.0,
       "przyrost": 0.0,
       "alert": false
     }
