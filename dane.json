@@ -1,14 +1,24 @@
 {
-  "aktualizacja_utc": "2026-12-21 18:55",
+  "aktualizacja_utc": "2026-12-21 19:35",
   "liczba_zdarzen": 11,
   "zdarzenia": [
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 24, 15:35 UAE Arabian Gulf League Al Sharjah — Al Ain",
       "typ": "2",
-      "kurs": "1.81",
+      "kurs": "1.82",
       "procent": 100.0,
       "kwota": 479.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 22, 12:15 Saudi 1st Division Al-Zulfi SC — Al-Akhdoud",
+      "typ": "1",
+      "kurs": "1.49",
+      "procent": 98.8,
+      "kwota": 294.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -28,18 +38,18 @@
       "typ": "X",
       "kurs": "2.82",
       "procent": 93.1,
-      "kwota": 94.0,
-      "przyrost": 1.0,
+      "kwota": 93.0,
+      "przyrost": -1.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 22, 10:00 Vietnamese V-League Hoang Anh Gia Lai — Hong Linh Ha Tinh",
       "typ": "1",
-      "kurs": "2.42",
-      "procent": 90.9,
+      "kurs": "2.62",
+      "procent": 84.9,
       "kwota": 4184.0,
-      "przyrost": 207.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -57,27 +67,17 @@
       "mecz": "Dec 22, 08:30 Indonesian Super League Dewa United FC — Bali Utd Pusam",
       "typ": "1",
       "kurs": "1.7",
-      "procent": 70.1,
-      "kwota": 854.0,
-      "przyrost": 52.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 21, 17:00 Saudi Professional League Al-Ittihad — Al-Shabab (KSA)",
-      "typ": "2 LIVE",
-      "kurs": "1.09",
-      "procent": 69.5,
-      "kwota": 154609.0,
-      "przyrost": 114816.0,
+      "procent": 72.8,
+      "kwota": 1000.0,
+      "przyrost": 146.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 22, 18:00 Egyptian Premier Ghazl El Mahallah — Al Mokawloon",
       "typ": "X",
-      "kurs": "2.64",
-      "procent": 69.5,
+      "kurs": "2.62",
+      "procent": 63.1,
       "kwota": 280.0,
       "przyrost": 0.0,
       "alert": false
@@ -86,7 +86,7 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 22, 10:00 Vietnamese V-League Hoang Anh Gia Lai — Hong Linh Ha Tinh",
       "typ": "U 3.5",
-      "kurs": "1.18",
+      "kurs": "1.19",
       "procent": 62.9,
       "kwota": 98.0,
       "przyrost": 0.0,
