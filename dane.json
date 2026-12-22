@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-21 23:42",
-  "liczba_zdarzen": 16,
+  "aktualizacja_utc": "2026-12-22 00:15",
+  "liczba_zdarzen": 19,
   "zdarzenia": [
     {
       "rynek": "1X2 (Pre)",
@@ -19,17 +19,27 @@
       "kurs": "1.53",
       "procent": 99.7,
       "kwota": 292.0,
-      "przyrost": 93.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 22, 00:30 Aruban Division di Honor SV Estrella — SV Racing Club Aruba",
       "typ": "O 1.5",
-      "kurs": "1.01",
-      "procent": 98.6,
-      "kwota": 660.0,
-      "przyrost": 263.0,
+      "kurs": "1.05",
+      "procent": 98.7,
+      "kwota": 706.0,
+      "przyrost": 46.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 22, 15:00 Egyptian Premier Asyut Petroleum — ENPPI",
+      "typ": "2",
+      "kurs": "2.04",
+      "procent": 98.7,
+      "kwota": 122.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -47,8 +57,18 @@
       "mecz": "Dec 22, 12:15 Saudi 1st Division Al-Zulfi SC — Al-Akhdoud",
       "typ": "1",
       "kurs": "1.49",
-      "procent": 97.6,
+      "procent": 96.9,
       "kwota": 302.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 22, 00:30 Aruban Division di Honor SV Estrella — SV Racing Club Aruba",
+      "typ": "O 2.5",
+      "kurs": "1.2",
+      "procent": 94.0,
+      "kwota": 301.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -58,18 +78,18 @@
       "typ": "X",
       "kurs": "2.82",
       "procent": 93.1,
-      "kwota": 93.0,
-      "przyrost": 0.0,
+      "kwota": 94.0,
+      "przyrost": 1.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 22, 00:30 Aruban Division di Honor SV Estrella — SV Racing Club Aruba",
       "typ": "2",
-      "kurs": "1.18",
-      "procent": 92.4,
-      "kwota": 518.0,
-      "przyrost": 268.0,
+      "kurs": "1.19",
+      "procent": 92.5,
+      "kwota": 526.0,
+      "przyrost": 8.0,
       "alert": false
     },
     {
@@ -79,6 +99,16 @@
       "kurs": "1.77",
       "procent": 84.0,
       "kwota": 432.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 22, 00:30 Aruban Division di Honor SV Estrella — SV Racing Club Aruba",
+      "typ": "U 3.5",
+      "kurs": "2.82",
+      "procent": 81.8,
+      "kwota": 107.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -97,19 +127,19 @@
       "mecz": "Dec 22, 10:00 Vietnamese V-League Hoang Anh Gia Lai — Hong Linh Ha Tinh",
       "typ": "1",
       "kurs": "3.0",
-      "procent": 79.1,
-      "kwota": 4398.0,
-      "przyrost": 0.0,
+      "procent": 78.9,
+      "kwota": 4401.0,
+      "przyrost": 3.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 22, 08:30 Indonesian Super League Dewa United FC — Bali Utd Pusam",
       "typ": "1",
-      "kurs": "1.7",
-      "procent": 73.4,
-      "kwota": 1109.0,
-      "przyrost": 26.0,
+      "kurs": "1.71",
+      "procent": 72.7,
+      "kwota": 1111.0,
+      "przyrost": 2.0,
       "alert": false
     },
     {
