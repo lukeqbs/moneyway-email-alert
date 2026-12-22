@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-22 03:16",
-  "liczba_zdarzen": 16,
+  "aktualizacja_utc": "2026-12-22 04:02",
+  "liczba_zdarzen": 17,
   "zdarzenia": [
     {
       "rynek": "1X2 (Pre)",
@@ -10,16 +10,6 @@
       "procent": 100.0,
       "kwota": 479.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 22, 08:30 Bangladesh Cup Brothers Union — Fortis FC Limited",
-      "typ": "O 3.5",
-      "kurs": "1.65",
-      "procent": 98.8,
-      "kwota": 468.0,
-      "przyrost": 176.0,
       "alert": false
     },
     {
@@ -33,11 +23,21 @@
       "alert": false
     },
     {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 22, 08:30 Bangladesh Cup Brothers Union — Fortis FC Limited",
+      "typ": "O 3.5",
+      "kurs": "1.69",
+      "procent": 95.9,
+      "kwota": 468.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 22, 12:15 Saudi 1st Division Al-Zulfi SC — Al-Akhdoud",
       "typ": "1",
-      "kurs": "1.51",
-      "procent": 95.9,
+      "kurs": "1.49",
+      "procent": 95.4,
       "kwota": 304.0,
       "przyrost": 0.0,
       "alert": false
@@ -46,40 +46,50 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 22, 08:30 Bangladesh Cup Dhaka Abahani — Rahmatganj MFS",
       "typ": "1",
-      "kurs": "1.73",
-      "procent": 95.4,
-      "kwota": 178.0,
-      "przyrost": 0.0,
+      "kurs": "1.65",
+      "procent": 94.7,
+      "kwota": 202.0,
+      "przyrost": 24.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 22, 15:00 Egyptian Premier Asyut Petroleum — ENPPI",
       "typ": "2",
-      "kurs": "2.04",
+      "kurs": "2.02",
       "procent": 93.6,
       "kwota": 141.0,
-      "przyrost": 8.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 24, 15:00 Egyptian Premier Al Ittihad (EGY) — ZED FC",
       "typ": "X",
-      "kurs": "2.8",
+      "kurs": "2.66",
       "procent": 93.6,
       "kwota": 102.0,
-      "przyrost": 8.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 22, 12:15 Saudi 1st Division Al-Raed (KSA) — Al-Jndal",
       "typ": "1",
-      "kurs": "1.76",
-      "procent": 84.2,
-      "kwota": 440.0,
-      "przyrost": 8.0,
+      "kurs": "1.85",
+      "procent": 89.7,
+      "kwota": 715.0,
+      "przyrost": 275.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 22, 12:15 Saudi 1st Division Al-Raed (KSA) — Al-Jndal",
+      "typ": "U 2.5",
+      "kurs": "1.96",
+      "procent": 89.5,
+      "kwota": 143.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -97,29 +107,29 @@
       "mecz": "Dec 22, 10:00 Vietnamese V-League Hoang Anh Gia Lai — Hong Linh Ha Tinh",
       "typ": "1",
       "kurs": "2.96",
-      "procent": 77.3,
-      "kwota": 4404.0,
-      "przyrost": 1.0,
+      "procent": 77.5,
+      "kwota": 4478.0,
+      "przyrost": 74.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 22, 08:30 Indonesian Super League Dewa United FC — Bali Utd Pusam",
       "typ": "1",
-      "kurs": "1.72",
-      "procent": 73.3,
-      "kwota": 1404.0,
-      "przyrost": 290.0,
+      "kurs": "1.7",
+      "procent": 74.1,
+      "kwota": 1702.0,
+      "przyrost": 298.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 22, 18:00 Egyptian Premier Ghazl El Mahallah — Al Mokawloon",
       "typ": "X",
-      "kurs": "2.64",
-      "procent": 66.9,
-      "kwota": 470.0,
-      "przyrost": 0.0,
+      "kurs": "2.62",
+      "procent": 67.9,
+      "kwota": 491.0,
+      "przyrost": 21.0,
       "alert": false
     },
     {
@@ -146,7 +156,7 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 22, 12:45 Omani Professional League Samail — Oman FC",
       "typ": "2",
-      "kurs": "1.7",
+      "kurs": "1.69",
       "procent": 52.9,
       "kwota": 55.0,
       "przyrost": 0.0,
@@ -156,10 +166,10 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 22, 15:00 Egyptian Premier Abo Qair Semads — Wadi Degla",
       "typ": "O 2.5",
-      "kurs": "2.62",
+      "kurs": "2.66",
       "procent": 51.5,
       "kwota": 63.0,
-      "przyrost": 2.0,
+      "przyrost": 0.0,
       "alert": false
     }
   ]
