@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-22 04:57",
-  "liczba_zdarzen": 17,
+  "aktualizacja_utc": "2026-12-22 05:40",
+  "liczba_zdarzen": 23,
   "zdarzenia": [
     {
       "rynek": "1X2 (Pre)",
@@ -26,10 +26,10 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 22, 08:30 Bangladesh Cup Brothers Union — Fortis FC Limited",
       "typ": "O 3.5",
-      "kurs": "1.59",
+      "kurs": "1.61",
       "procent": 95.4,
       "kwota": 545.0,
-      "przyrost": 77.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -59,17 +59,17 @@
       "kurs": "1.74",
       "procent": 93.4,
       "kwota": 1174.0,
-      "przyrost": 459.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 22, 15:00 Egyptian Premier Asyut Petroleum — ENPPI",
-      "typ": "2",
-      "kurs": "2.04",
-      "procent": 92.6,
-      "kwota": 145.0,
-      "przyrost": 4.0,
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 22, 08:30 Indonesian Super League Dewa United FC — Bali Utd Pusam",
+      "typ": "O 2.5",
+      "kurs": "1.5",
+      "procent": 90.9,
+      "kwota": 124.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -84,11 +84,41 @@
     },
     {
       "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 22, 10:00 Vietnamese V-League Hoang Anh Gia Lai — Hong Linh Ha Tinh",
+      "typ": "O 1.5",
+      "kurs": "1.54",
+      "procent": 87.2,
+      "kwota": 99.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 22, 15:00 Egyptian Premier Asyut Petroleum — ENPPI",
+      "typ": "2",
+      "kurs": "2.04",
+      "procent": 86.9,
+      "kwota": 149.0,
+      "przyrost": 4.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 22, 15:00 Ethiopian Higher League Yeka FC — Yirgachefe Buna",
       "typ": "U 1.5",
       "kurs": "1.13",
       "procent": 81.4,
       "kwota": 82.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 HT (Pre)",
+      "mecz": "Dec 22, 15:00 Egyptian Premier Abo Qair Semads — Wadi Degla",
+      "typ": "X HT",
+      "kurs": "2.04",
+      "procent": 79.8,
+      "kwota": 94.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -107,9 +137,9 @@
       "mecz": "Dec 22, 10:00 Vietnamese V-League Hoang Anh Gia Lai — Hong Linh Ha Tinh",
       "typ": "1",
       "kurs": "3.0",
-      "procent": 77.2,
-      "kwota": 4498.0,
-      "przyrost": 20.0,
+      "procent": 76.7,
+      "kwota": 4499.0,
+      "przyrost": 1.0,
       "alert": false
     },
     {
@@ -117,19 +147,19 @@
       "mecz": "Dec 22, 08:30 Indonesian Super League Dewa United FC — Bali Utd Pusam",
       "typ": "1",
       "kurs": "1.7",
-      "procent": 74.8,
-      "kwota": 1845.0,
-      "przyrost": 143.0,
+      "procent": 75.7,
+      "kwota": 1937.0,
+      "przyrost": 92.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 22, 08:30 Bangladesh Cup Dhaka Abahani — Rahmatganj MFS",
       "typ": "1",
-      "kurs": "1.73",
+      "kurs": "1.72",
       "procent": 70.4,
       "kwota": 208.0,
-      "przyrost": 6.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -137,8 +167,28 @@
       "mecz": "Dec 22, 18:00 Egyptian Premier Ghazl El Mahallah — Al Mokawloon",
       "typ": "X",
       "kurs": "2.64",
-      "procent": 67.9,
+      "procent": 67.6,
       "kwota": 491.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 22, 11:00 Thai League 1 Rayong FC — Sisaket United",
+      "typ": "U 2.5",
+      "kurs": "2.22",
+      "procent": 59.9,
+      "kwota": 107.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 22, 11:00 Vietnamese V-League Ninh Binh — Viettel FC",
+      "typ": "1",
+      "kurs": "1.89",
+      "procent": 59.8,
+      "kwota": 68.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -146,10 +196,20 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 22, 10:00 Vietnamese V-League Hoang Anh Gia Lai — Hong Linh Ha Tinh",
       "typ": "O 3.5",
-      "kurs": "5.5",
-      "procent": 61.0,
-      "kwota": 158.0,
-      "przyrost": 100.0,
+      "kurs": "5.4",
+      "procent": 59.3,
+      "kwota": 186.0,
+      "przyrost": 28.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 22, 11:00 Thai League 1 Rayong FC — Sisaket United",
+      "typ": "U 1.5",
+      "kurs": "4.5",
+      "procent": 56.6,
+      "kwota": 71.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
@@ -169,7 +229,7 @@
       "kurs": "2.7",
       "procent": 54.4,
       "kwota": 71.0,
-      "przyrost": 8.0,
+      "przyrost": 0.0,
       "alert": false
     }
   ]
