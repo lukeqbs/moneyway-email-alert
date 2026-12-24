@@ -1,15 +1,35 @@
 {
-  "aktualizacja_utc": "2026-12-24 17:39",
-  "liczba_zdarzen": 30,
+  "aktualizacja_utc": "2026-12-24 22:12",
+  "liczba_zdarzen": 16,
   "zdarzenia": [
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 25, 06:00 Vietnamese U19 TT TT II Ninh Bình U19 — PVF CAND U19",
+      "typ": "1",
+      "kurs": "1.72",
+      "procent": 100.0,
+      "kwota": 362.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 27, 16:00 Moroccan Botola Pro 1 US Amal Tiznit — Raja Casablanca",
+      "typ": "2",
+      "kurs": "1.8",
+      "procent": 100.0,
+      "kwota": 164.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 25, 12:50 UAE Arabian Gulf League Al Jazira — Al Dhafra",
       "typ": "1",
-      "kurs": "1.24",
-      "procent": 98.6,
-      "kwota": 161.0,
-      "przyrost": 0.0,
+      "kurs": "1.23",
+      "procent": 99.1,
+      "kwota": 282.0,
+      "przyrost": 121.0,
       "alert": false
     },
     {
@@ -19,16 +39,6 @@
       "kurs": "3.55",
       "procent": 95.3,
       "kwota": 147.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 24, 16:30 Bahraini 2nd Division Qalali — Al Budaiya",
-      "typ": "2 LIVE",
-      "kurs": "1.03",
-      "procent": 94.9,
-      "kwota": 2954.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -53,132 +63,62 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 24, 16:00 Israeli Ladies Premier League FC Kiryat Gat (W) — Hapoel Jerusalem (W)",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.1",
-      "procent": 93.3,
-      "kwota": 2478.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 24, 18:00 Egyptian Premier Ceramica Cleopatra — Al Ahly Cairo",
+      "mecz": "Dec 25, 12:30 Egyptian 2nd Division El Seka Elhadeed — Pharco FC",
       "typ": "U 3.5",
-      "kurs": "1.31",
-      "procent": 91.1,
-      "kwota": 2805.0,
+      "kurs": "1.12",
+      "procent": 84.7,
+      "kwota": 114.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 24, 18:00 Moroccan Botola Pro 1 Raja Casablanca — Wydad Casablanca",
-      "typ": "O 1.5",
-      "kurs": "1.64",
-      "procent": 90.7,
-      "kwota": 255.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 24, 15:30 Burkina Faso Premiere Division CFFEB FC — FocuSport",
-      "typ": "2 LIVE",
-      "kurs": "1.67",
-      "procent": 90.0,
-      "kwota": 1488.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 24, 16:45 Kuwaiti Emir Cup Kuwait SC — Al Fahaheel FC",
-      "typ": "1 LIVE",
-      "kurs": "1.14",
-      "procent": 87.8,
-      "kwota": 16438.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 24, 18:00 Egyptian Premier Petrojet — Modern Sport FC",
-      "typ": "O 1.5",
-      "kurs": "1.46",
-      "procent": 85.6,
-      "kwota": 582.0,
-      "przyrost": 431.0,
       "alert": false
     },
     {
       "rynek": "O/U 1.5 (Pre)",
       "mecz": "Dec 25, 07:00 Hong Kong Senior Shield Wofoo Tai Po — Eastern AA",
       "typ": "O 1.5",
-      "kurs": "1.24",
+      "kurs": "1.17",
       "procent": 84.4,
       "kwota": 146.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 24, 16:00 Malian Premiere Division AS Bakary Djan — Centre Sportif Bamako",
-      "typ": "1 LIVE",
-      "kurs": "1.02",
-      "procent": 83.1,
-      "kwota": 1448.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 24, 16:00 Bahraini 2nd Division Buri FC — Bahrain SC",
-      "typ": "2 LIVE",
-      "kurs": "1.15",
-      "procent": 81.9,
-      "kwota": 4223.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
       "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 24, 18:00 Egyptian Premier Petrojet — Modern Sport FC",
+      "mecz": "Dec 25, 12:15 Vietnamese V-League Cong An Ha Noi — Bac Ninh FC",
       "typ": "U 3.5",
-      "kurs": "1.26",
-      "procent": 80.2,
-      "kwota": 631.0,
-      "przyrost": 468.0,
+      "kurs": "1.61",
+      "procent": 82.3,
+      "kwota": 99.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
-      "mecz": "Dec 24, 18:00 Egyptian Premier Ceramica Cleopatra — Al Ahly Cairo",
+      "mecz": "Dec 25, 10:00 Israeli Liga Alef AS Nordia Jerusalem — Sderot FC",
       "typ": "2",
-      "kurs": "1.93",
-      "procent": 79.4,
-      "kwota": 8812.0,
+      "kurs": "1.46",
+      "procent": 80.4,
+      "kwota": 99.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 24, 18:00 Egyptian Premier Petrojet — Modern Sport FC",
-      "typ": "U 2.5",
-      "kurs": "1.67",
-      "procent": 78.9,
-      "kwota": 841.0,
-      "przyrost": 484.0,
       "alert": false
     },
     {
       "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 25, 12:15 Vietnamese V-League Cong An Ha Noi — Bac Ninh FC",
       "typ": "1 HT",
-      "kurs": "1.72",
+      "kurs": "1.76",
       "procent": 76.7,
       "kwota": 125.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 25, 13:00 Tunisian Ligue Professionelle 1 CA Bizertin — Progres Sakiet Eddaier",
+      "typ": "1",
+      "kurs": "2.6",
+      "procent": 76.1,
+      "kwota": 314.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -194,36 +134,6 @@
     },
     {
       "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 24, 18:00 Egyptian Premier Ceramica Cleopatra — Al Ahly Cairo",
-      "typ": "O 2.5",
-      "kurs": "2.18",
-      "procent": 74.5,
-      "kwota": 2236.0,
-      "przyrost": 2208.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 24, 16:00 Jordanian Cup Al Hussein U21 — Shabab Al Ordon U21",
-      "typ": "1 LIVE",
-      "kurs": "3.0",
-      "procent": 71.9,
-      "kwota": 5226.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 24, 16:00 Bahraini 2nd Division Buri FC — Bahrain SC",
-      "typ": "O 2.5 LIVE",
-      "kurs": "5.2",
-      "procent": 65.6,
-      "kwota": 684.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 26, 13:00 Tunisian Ligue Professionelle 1 ES Hammam Sousse — Avenir S Marsa",
       "typ": "O 2.5",
       "kurs": "2.86",
@@ -233,72 +143,22 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 24, 16:00 Jordanian Cup Al Hussein U21 — Shabab Al Ordon U21",
-      "typ": "U 2.5 LIVE",
-      "kurs": "1.01",
-      "procent": 63.6,
-      "kwota": 2521.0,
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 27, 18:00 Egyptian Premier Pyramids — Zamalek",
+      "typ": "U 2.5",
+      "kurs": "1.66",
+      "procent": 60.4,
+      "kwota": 88.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 24, 16:00 Malian Premiere Division AS Bakary Djan — Centre Sportif Bamako",
-      "typ": "O 2.5 LIVE",
-      "kurs": "2.48",
-      "procent": 62.7,
-      "kwota": 673.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (LIVE)",
-      "mecz": "Dec 24, 16:45 Kuwaiti Emir Cup Kuwait SC — Al Fahaheel FC",
-      "typ": "O 2.5 LIVE",
-      "kurs": "1.72",
-      "procent": 57.7,
-      "kwota": 2187.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 24, 18:00 Moroccan Botola Pro 1 Raja Casablanca — Wydad Casablanca",
-      "typ": "U 3.5",
-      "kurs": "1.17",
-      "procent": 57.0,
-      "kwota": 74.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 24, 18:00 Egyptian Premier Ceramica Cleopatra — Al Ahly Cairo",
-      "typ": "O 1.5",
-      "kurs": "1.4",
-      "procent": 54.1,
-      "kwota": 904.0,
-      "przyrost": 834.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (LIVE)",
-      "mecz": "Dec 24, 16:00 Israeli Ladies Premier League FC Kiryat Gat (W) — Hapoel Jerusalem (W)",
-      "typ": "2 LIVE",
-      "kurs": "1.25",
-      "procent": 52.6,
-      "kwota": 805.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Dec 24, 18:00 Egyptian Premier Ceramica Cleopatra — Al Ahly Cairo",
-      "typ": "1 HT",
-      "kurs": "5.2",
-      "procent": 52.5,
-      "kwota": 109.0,
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 26, 13:00 Tunisian Ligue Professionelle 1 Ben Guerdane — Sportive De Tunis",
+      "typ": "O 2.5",
+      "kurs": "2.7",
+      "procent": 56.9,
+      "kwota": 62.0,
       "przyrost": 0.0,
       "alert": false
     }
