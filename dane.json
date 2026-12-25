@@ -1,15 +1,25 @@
 {
-  "aktualizacja_utc": "2026-12-24 22:12",
-  "liczba_zdarzen": 16,
+  "aktualizacja_utc": "2026-12-25 02:34",
+  "liczba_zdarzen": 19,
   "zdarzenia": [
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 25, 12:50 UAE Arabian Gulf League Al Jazira — Al Dhafra",
+      "typ": "1",
+      "kurs": "1.21",
+      "procent": 97.2,
+      "kwota": 1529.0,
+      "przyrost": 1247.0,
+      "alert": true
+    },
     {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 25, 06:00 Vietnamese U19 TT TT II Ninh Bình U19 — PVF CAND U19",
       "typ": "1",
-      "kurs": "1.72",
+      "kurs": "1.49",
       "procent": 100.0,
-      "kwota": 362.0,
-      "przyrost": 0.0,
+      "kwota": 368.0,
+      "przyrost": 6.0,
       "alert": false
     },
     {
@@ -18,37 +28,17 @@
       "typ": "2",
       "kurs": "1.8",
       "procent": 100.0,
-      "kwota": 164.0,
-      "przyrost": 0.0,
+      "kwota": 166.0,
+      "przyrost": 2.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
-      "mecz": "Dec 25, 12:50 UAE Arabian Gulf League Al Jazira — Al Dhafra",
-      "typ": "1",
-      "kurs": "1.23",
-      "procent": 99.1,
-      "kwota": 282.0,
-      "przyrost": 121.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 25, 13:00 Tunisian Ligue Professionelle 1 CA Bizertin — Progres Sakiet Eddaier",
-      "typ": "O 2.5",
-      "kurs": "3.55",
-      "procent": 95.3,
-      "kwota": 147.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 25, 13:00 Tunisian Ligue Professionelle 1 Stade Tunisien — JS Omrane",
-      "typ": "1",
-      "kurs": "1.51",
-      "procent": 94.4,
-      "kwota": 281.0,
+      "mecz": "Dec 25, 10:00 Azerbaijan 1st Division Zaqatala — FK Sahdag Qusar",
+      "typ": "2",
+      "kurs": "1.17",
+      "procent": 98.4,
+      "kwota": 248.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -63,32 +53,62 @@
       "alert": false
     },
     {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 25, 13:00 Tunisian Ligue Professionelle 1 Stade Tunisien — JS Omrane",
+      "typ": "1",
+      "kurs": "1.48",
+      "procent": 92.7,
+      "kwota": 297.0,
+      "przyrost": 16.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 27, 02:00 Costa Rican Primera Division CS Cartagines — LD Alajuelense",
+      "typ": "U 3.5",
+      "kurs": "1.08",
+      "procent": 92.5,
+      "kwota": 2483.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 25, 10:00 Azerbaijan 1st Division Zaqatala — FK Sahdag Qusar",
+      "typ": "U 3.5",
+      "kurs": "1.38",
+      "procent": 92.1,
+      "kwota": 2013.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 25, 13:00 Tunisian Ligue Professionelle 1 CA Bizertin — Progres Sakiet Eddaier",
+      "typ": "O 2.5",
+      "kurs": "3.5",
+      "procent": 86.9,
+      "kwota": 147.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 25, 12:30 Egyptian 2nd Division El Seka Elhadeed — Pharco FC",
       "typ": "U 3.5",
-      "kurs": "1.12",
+      "kurs": "1.14",
       "procent": 84.7,
       "kwota": 114.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 25, 07:00 Hong Kong Senior Shield Wofoo Tai Po — Eastern AA",
-      "typ": "O 1.5",
-      "kurs": "1.17",
-      "procent": 84.4,
-      "kwota": 146.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 25, 12:15 Vietnamese V-League Cong An Ha Noi — Bac Ninh FC",
-      "typ": "U 3.5",
-      "kurs": "1.61",
-      "procent": 82.3,
-      "kwota": 99.0,
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 25, 10:00 Azerbaijan 1st Division Zaqatala — FK Sahdag Qusar",
+      "typ": "U 2.5",
+      "kurs": "1.51",
+      "procent": 81.6,
+      "kwota": 245.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -96,10 +116,20 @@
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 25, 10:00 Israeli Liga Alef AS Nordia Jerusalem — Sderot FC",
       "typ": "2",
-      "kurs": "1.46",
-      "procent": 80.4,
-      "kwota": 99.0,
-      "przyrost": 0.0,
+      "kurs": "1.47",
+      "procent": 81.5,
+      "kwota": 135.0,
+      "przyrost": 36.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 25, 07:00 Hong Kong Senior Shield Wofoo Tai Po — Eastern AA",
+      "typ": "O 1.5",
+      "kurs": "1.19",
+      "procent": 77.9,
+      "kwota": 306.0,
+      "przyrost": 160.0,
       "alert": false
     },
     {
@@ -109,16 +139,6 @@
       "kurs": "1.76",
       "procent": 76.7,
       "kwota": 125.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 25, 13:00 Tunisian Ligue Professionelle 1 CA Bizertin — Progres Sakiet Eddaier",
-      "typ": "1",
-      "kurs": "2.6",
-      "procent": 76.1,
-      "kwota": 314.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -133,12 +153,32 @@
       "alert": false
     },
     {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 25, 12:15 Vietnamese V-League Cong An Ha Noi — Bac Ninh FC",
+      "typ": "U 3.5",
+      "kurs": "1.63",
+      "procent": 72.2,
+      "kwota": 99.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 25, 13:00 Tunisian Ligue Professionelle 1 CA Bizertin — Progres Sakiet Eddaier",
+      "typ": "U 1.5",
+      "kurs": "2.04",
+      "procent": 65.2,
+      "kwota": 86.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 26, 13:00 Tunisian Ligue Professionelle 1 ES Hammam Sousse — Avenir S Marsa",
+      "mecz": "Dec 25, 07:00 Hong Kong Senior Shield Wofoo Tai Po — Eastern AA",
       "typ": "O 2.5",
-      "kurs": "2.86",
-      "procent": 65.6,
-      "kwota": 68.0,
+      "kurs": "1.59",
+      "procent": 64.0,
+      "kwota": 174.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -149,16 +189,6 @@
       "kurs": "1.66",
       "procent": 60.4,
       "kwota": 88.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 26, 13:00 Tunisian Ligue Professionelle 1 Ben Guerdane — Sportive De Tunis",
-      "typ": "O 2.5",
-      "kurs": "2.7",
-      "procent": 56.9,
-      "kwota": 62.0,
       "przyrost": 0.0,
       "alert": false
     }
