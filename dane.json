@@ -1,12 +1,12 @@
 {
-  "aktualizacja_utc": "2026-12-28 23:16",
-  "liczba_zdarzen": 22,
+  "aktualizacja_utc": "2026-12-29 04:48",
+  "liczba_zdarzen": 25,
   "zdarzenia": [
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 31, 15:10 Saudi Professional League Al-Kholood Club — Al-Hazm (KSA)",
       "typ": "O 2.5",
-      "kurs": "1.66",
+      "kurs": "1.67",
       "procent": 99.1,
       "kwota": 260.0,
       "przyrost": 0.0,
@@ -14,11 +14,11 @@
     },
     {
       "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 31, 17:00 Saudi Professional League Al-Ittihad — Al-Taawoun Buraidah",
+      "mecz": "Dec 29, 12:30 Egyptian 2nd Division Telecom Egypt SC — El Entag El Harby",
       "typ": "O 2.5",
-      "kurs": "1.53",
-      "procent": 99.1,
-      "kwota": 101.0,
+      "kurs": "2.74",
+      "procent": 98.9,
+      "kwota": 216.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -26,9 +26,19 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 29, 12:45 Saudi 1st Division Al-Akhdoud — Al Orubah",
       "typ": "O 2.5",
-      "kurs": "1.93",
+      "kurs": "1.96",
       "procent": 98.6,
       "kwota": 161.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 29, 15:15 Omani Professional League Bahla — Al Msnaa",
+      "typ": "O 1.5",
+      "kurs": "1.39",
+      "procent": 98.2,
+      "kwota": 106.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -44,10 +54,20 @@
     },
     {
       "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 29, 12:45 UAE U19 AL Wasl U19 — Al Jazira Club U19",
+      "typ": "O 3.5",
+      "kurs": "1.11",
+      "procent": 98.0,
+      "kwota": 326.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 29, 07:30 Indian Mumbai Elite League Mumbai Port Trust — Mumbai Soccer Prodigies",
       "typ": "O 3.5",
-      "kurs": "1.84",
-      "procent": 98.0,
+      "kurs": "1.97",
+      "procent": 97.9,
       "kwota": 187.0,
       "przyrost": 0.0,
       "alert": false
@@ -84,22 +104,22 @@
     },
     {
       "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 31, 13:10 Saudi Professional League Al-Ettifaq — Al-Feiha",
-      "typ": "O 2.5",
-      "kurs": "1.74",
-      "procent": 96.1,
-      "kwota": 274.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 29, 12:45 UAE U19 AL Nasr U19 — Al Hamriyah U19",
       "typ": "O 2.5",
       "kurs": "1.2",
       "procent": 95.9,
       "kwota": 284.0,
       "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 31, 13:10 Saudi Professional League Al-Ettifaq — Al-Feiha",
+      "typ": "O 2.5",
+      "kurs": "1.74",
+      "procent": 95.6,
+      "kwota": 276.0,
+      "przyrost": 2.0,
       "alert": false
     },
     {
@@ -113,13 +133,23 @@
       "alert": false
     },
     {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 29, 15:15 Omani Professional League Bahla — Al Msnaa",
+      "typ": "O 3.5",
+      "kurs": "4.0",
+      "procent": 94.1,
+      "kwota": 442.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
       "rynek": "1X2 (Pre)",
       "mecz": "Dec 29, 17:30 Israeli Premier League Hapoel Kiryat Shmona — Hapoel Jerusalem",
       "typ": "2",
       "kurs": "3.2",
-      "procent": 93.6,
-      "kwota": 166.0,
-      "przyrost": 3.0,
+      "procent": 93.7,
+      "kwota": 168.0,
+      "przyrost": 2.0,
       "alert": false
     },
     {
@@ -146,19 +176,29 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 29, 08:30 Bangladesh Cup Bashundhara Kings — PWD Sports Club",
       "typ": "O 3.5",
-      "kurs": "1.58",
-      "procent": 92.3,
-      "kwota": 1839.0,
-      "przyrost": 0.0,
+      "kurs": "1.85",
+      "procent": 90.7,
+      "kwota": 1838.0,
+      "przyrost": -1.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 29, 17:30 Israeli Premier League Hapoel Kiryat Shmona — Hapoel Jerusalem",
       "typ": "O 2.5",
-      "kurs": "2.0",
+      "kurs": "2.06",
       "procent": 88.7,
-      "kwota": 246.0,
+      "kwota": 247.0,
+      "przyrost": 1.0,
+      "alert": false
+    },
+    {
+      "rynek": "1X2 (Pre)",
+      "mecz": "Dec 29, 08:30 Bangladesh Cup Bashundhara Kings — PWD Sports Club",
+      "typ": "1",
+      "kurs": "1.12",
+      "procent": 86.6,
+      "kwota": 397.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -167,19 +207,19 @@
       "mecz": "Dec 29, 18:00 Friendly Matches CD Tropezon — SD Rayo Cantabria",
       "typ": "O 1.5",
       "kurs": "1.1",
-      "procent": 85.5,
-      "kwota": 127.0,
-      "przyrost": 0.0,
+      "procent": 86.4,
+      "kwota": 136.0,
+      "przyrost": 9.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Dec 29, 12:25 Saudi 1st Division Al Bukayriyah — Al Najma Club",
       "typ": "O 2.5",
-      "kurs": "1.79",
-      "procent": 78.7,
-      "kwota": 120.0,
-      "przyrost": 0.0,
+      "kurs": "1.81",
+      "procent": 82.1,
+      "kwota": 149.0,
+      "przyrost": 29.0,
       "alert": false
     },
     {
@@ -187,9 +227,9 @@
       "mecz": "Dec 29, 12:45 Saudi 1st Division Al-Akhdoud — Al Orubah",
       "typ": "U 1.5",
       "kurs": "3.8",
-      "procent": 77.9,
-      "kwota": 110.0,
-      "przyrost": 0.0,
+      "procent": 78.5,
+      "kwota": 114.0,
+      "przyrost": 4.0,
       "alert": false
     },
     {
@@ -203,22 +243,12 @@
       "alert": false
     },
     {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 29, 15:00 Egyptian Premier Wadi Degla — Asyut Petroleum",
-      "typ": "1",
-      "kurs": "1.65",
-      "procent": 71.9,
-      "kwota": 90.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Dec 29, 18:00 Egyptian Premier ZED FC — Smouha",
-      "typ": "X",
-      "kurs": "2.62",
-      "procent": 64.4,
-      "kwota": 189.0,
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 29, 07:30 Indian Mumbai Elite League Mumbai Port Trust — Mumbai Soccer Prodigies",
+      "typ": "U 1.5",
+      "kurs": "7.2",
+      "procent": 63.7,
+      "kwota": 76.0,
       "przyrost": 0.0,
       "alert": false
     }
