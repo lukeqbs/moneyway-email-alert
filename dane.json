@@ -1,17 +1,7 @@
 {
-  "aktualizacja_utc": "2026-12-30 22:30",
-  "liczba_zdarzen": 20,
+  "aktualizacja_utc": "2026-12-31 02:57",
+  "liczba_zdarzen": 18,
   "zdarzenia": [
-    {
-      "rynek": "1X2 HT (Pre)",
-      "mecz": "Jan 1, 12:50 Saudi Professional League Abha — Al-Fateh (KSA)",
-      "typ": "X HT",
-      "kurs": "2.24",
-      "procent": 100.0,
-      "kwota": 311.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Jan 2, 18:00 Moroccan Botola Pro 1 Club R Zemamra — Moghreb Tetouan",
@@ -56,19 +46,29 @@
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Jan 2, 13:30 Saudi Professional League Al Faisaly ( KSA ) — Al Riyadh SC",
       "typ": "O 2.5",
-      "kurs": "1.67",
+      "kurs": "1.7",
       "procent": 98.0,
       "kwota": 302.0,
-      "przyrost": 33.0,
+      "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "O/U 2.5 (Pre)",
       "mecz": "Jan 1, 15:00 Egyptian Cup Al Ahly Cairo — Petrojet",
       "typ": "O 2.5",
-      "kurs": "1.69",
+      "kurs": "1.7",
       "procent": 97.6,
       "kwota": 409.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 1.5 (Pre)",
+      "mecz": "Dec 31, 05:15 Australian A-League Women Central Coast Mariners (W) — Melbourne City (W)",
+      "typ": "O 1.5",
+      "kurs": "1.31",
+      "procent": 96.4,
+      "kwota": 133.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -83,23 +83,13 @@
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
-      "mecz": "Dec 31, 13:00 Egyptian Cup Zamalek — ENPPI",
-      "typ": "O 1.5",
-      "kurs": "1.49",
-      "procent": 95.9,
-      "kwota": 99.0,
+      "rynek": "O/U 2.5 (Pre)",
+      "mecz": "Dec 31, 15:10 Saudi Professional League Al-Kholood Club — Al-Hazm (KSA)",
+      "typ": "O 2.5",
+      "kurs": "1.69",
+      "procent": 94.5,
+      "kwota": 305.0,
       "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
-      "mecz": "Jan 1, 16:30 Saudi Professional League Al Nassr — Al-Hilal",
-      "typ": "2",
-      "kurs": "2.02",
-      "procent": 95.7,
-      "kwota": 746.0,
-      "przyrost": 107.0,
       "alert": false
     },
     {
@@ -113,42 +103,32 @@
       "alert": false
     },
     {
-      "rynek": "O/U 2.5 (Pre)",
-      "mecz": "Dec 31, 13:10 Saudi Professional League Al-Ettifaq — Al-Feiha",
-      "typ": "O 2.5",
-      "kurs": "1.65",
-      "procent": 93.7,
-      "kwota": 363.0,
-      "przyrost": 60.0,
-      "alert": false
-    },
-    {
-      "rynek": "1X2 (Pre)",
+      "rynek": "1X2 HT (Pre)",
       "mecz": "Dec 31, 05:15 Australian A-League Women Central Coast Mariners (W) — Melbourne City (W)",
-      "typ": "2",
-      "kurs": "1.77",
-      "procent": 85.8,
-      "kwota": 88.0,
+      "typ": "2 HT",
+      "kurs": "2.44",
+      "procent": 93.2,
+      "kwota": 95.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
       "rynek": "1X2 (Pre)",
-      "mecz": "Dec 31, 13:10 Saudi Professional League Al-Ettifaq — Al-Feiha",
-      "typ": "1",
-      "kurs": "1.95",
-      "procent": 83.9,
-      "kwota": 392.0,
+      "mecz": "Jan 1, 16:30 Saudi Professional League Al Nassr — Al-Hilal",
+      "typ": "2",
+      "kurs": "2.02",
+      "procent": 91.8,
+      "kwota": 746.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "O/U 1.5 (Pre)",
+      "rynek": "O/U 2.5 (LIVE)",
       "mecz": "Dec 31, 02:00 Costa Rican Primera Division CS Cartagines — Deportivo Saprissa",
-      "typ": "O 1.5",
-      "kurs": "1.57",
-      "procent": 80.0,
-      "kwota": 376.0,
+      "typ": "U 2.5 LIVE",
+      "kurs": "1.39",
+      "procent": 84.4,
+      "kwota": 5679.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -156,19 +136,9 @@
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 31, 12:30 Egyptian 2nd Division Team FC — Dayrout",
       "typ": "O 3.5",
-      "kurs": "4.5",
+      "kurs": "4.6",
       "procent": 76.8,
       "kwota": 128.0,
-      "przyrost": 0.0,
-      "alert": false
-    },
-    {
-      "rynek": "O/U 3.5 (Pre)",
-      "mecz": "Dec 31, 02:00 Costa Rican Primera Division CS Cartagines — Deportivo Saprissa",
-      "typ": "U 3.5",
-      "kurs": "1.2",
-      "procent": 71.6,
-      "kwota": 200.0,
       "przyrost": 0.0,
       "alert": false
     },
@@ -178,27 +148,37 @@
       "typ": "O 1.5",
       "kurs": "1.46",
       "procent": 67.2,
-      "kwota": 150.0,
-      "przyrost": 0.0,
+      "kwota": 152.0,
+      "przyrost": 2.0,
       "alert": false
     },
     {
       "rynek": "O/U 3.5 (Pre)",
       "mecz": "Dec 31, 13:10 Saudi Professional League Al-Ettifaq — Al-Feiha",
       "typ": "U 3.5",
-      "kurs": "1.56",
-      "procent": 64.1,
+      "kurs": "1.55",
+      "procent": 61.4,
       "kwota": 71.0,
       "przyrost": 0.0,
       "alert": false
     },
     {
-      "rynek": "1X2 HT (Pre)",
+      "rynek": "1X2 (LIVE)",
       "mecz": "Dec 31, 02:00 Costa Rican Primera Division CS Cartagines — Deportivo Saprissa",
-      "typ": "1 HT",
-      "kurs": "4.2",
-      "procent": 55.5,
-      "kwota": 76.0,
+      "typ": "2 LIVE",
+      "kurs": "1.43",
+      "procent": 59.7,
+      "kwota": 5054.0,
+      "przyrost": 0.0,
+      "alert": false
+    },
+    {
+      "rynek": "O/U 3.5 (Pre)",
+      "mecz": "Dec 31, 05:15 Australian A-League Women Central Coast Mariners (W) — Melbourne City (W)",
+      "typ": "U 3.5",
+      "kurs": "1.39",
+      "procent": 57.2,
+      "kwota": 103.0,
       "przyrost": 0.0,
       "alert": false
     }
